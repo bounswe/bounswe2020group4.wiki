@@ -34,7 +34,7 @@
 
 ***
 
-| 	Task No.|  Person  |    Task     |Deadline   |    
+|Task No.|Person|Task|Deadline|    
 |--------------|-----------|-----------|-------------------------|
 |1|Eylül Yalçınkaya|Slack and Trello creation|17.02.2020 Monday @23.59|
 |2|Burak Çuhadar|Readme and Wiki Home Page Creation|17.02.2020 Monday @23.59|
@@ -43,5 +43,5 @@
 |5|Everyone|Research on Wiki & Github|17.02.2020 Monday @23.59|
 |6|Everyone|Creating personal wiki pages|17.02.2020 Monday @23.59|
 |7|Everyone|Updating personal effort document|17.02.2020 Monday @23.59|
-|8|TBA|Writing Git research page|17.02.2020 Monday @23.59|7
+|8|Mehmet Erdinç Oğuz|Writing Git research page|17.02.2020 Monday @23.59|7
 
