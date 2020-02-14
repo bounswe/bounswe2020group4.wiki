@@ -14,3 +14,7 @@
 
 ### Meeting Notes
 * [1<sup>st</sup> Meeting - 14.02.2020](https://github.com/bounswe/bounswe2020group4/wiki/Meeting-Notes-%231-(14.02.2020))
+
+***
+
+### [Communication Plan](https://github.com/bounswe/bounswe2020group4/wiki/Communication-Plan)
