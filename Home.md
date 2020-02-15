@@ -1,1 +1,1 @@
-Welcome to our wiki page! We are group 4 of the course CMPE352.
+Welcome to our wiki page! We are group 4 of CMPE352 course.
