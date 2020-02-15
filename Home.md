@@ -1,1 +1,1 @@
-Welcome to the bounswe2020group4 wiki!
+Welcome to our wiki page! We are group 4 of the course CMPE352.
