@@ -1,5 +1,6 @@
 ## Personal
 Computer Engineering Student at Boğaziçi University
+
 Part-Time Web Developer at Insider.
 ## Links
 [LinkedIn](https://www.linkedin.com/in/koraycetin/)  
