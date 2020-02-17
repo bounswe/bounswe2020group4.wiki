@@ -71,3 +71,14 @@ _Salih Kasım Benli_
 _Salih Kasım Benli_
 
 ***
+
+## [Public-APIS](https://github.com/public-apis/public-apis) ##
+
+**A collective list of free APIs for use in software and web development. Contains a lot of categories of APIs.**
+
+* A great variety of categories.
+* Has an API for the project itself (see [Public-API for Public-APIs](https://github.com/davemachado/public-api).
+* All APIs are also explicitly explained in _README_ section
+* Well explained "How to Contribute" section.
+
+ _Mehmet Erdinç Oğuz_
