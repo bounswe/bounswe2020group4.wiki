@@ -16,7 +16,7 @@
 
 ### Research
 * [Favourite GitHub Repos](https://github.com/bounswe/bounswe2020group4/wiki/Favourite-GitHub-Repos)
-* [GitHub Tutorial](https://github.com/bounswe/bounswe2020group4/wiki/GitHub-Tutorial)
+* [Git Tutorial](https://github.com/bounswe/bounswe2020group4/wiki/GitHub-Tutorial)
 
 ***
 
