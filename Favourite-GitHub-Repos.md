@@ -50,3 +50,24 @@ _Burak Çuhadar_
 _Berke Özdemir_
 
 ***
+
+## [React Native](https://github.com/facebook/react-native)
+
+**React Native is the sibling of [React](https://reactjs.org) that helps developers to create cross-platform mobile applications with ease. React Native compiles JavaScript code into Swift or Objective C and Kotlin or Java or C# platforms to make the apps run on iOS, Android and Windows Mobile respectively. It is really useful for the most of the apps.**
+
+* Active community.
+* Reduces developer costs which makes it so popular.
+* Easy to learn so that people like to use and contribute it.
+* Especially useful for the developers that have web development background.
+
+_Salih Kasım Benli_
+
+***
+
+## [Expo](https://github.com/expo/expo)
+
+**Expo is a tool built on top of [React Native](https://facebook.github.io/react-native/) to make it more useful. It allows developers without Mac to test their applications on iOS devices, supports progressive web applications, updated frequently. More than %30 of the React Native projects are created with Expo.**
+
+_Salih Kasım Benli_
+
+***
