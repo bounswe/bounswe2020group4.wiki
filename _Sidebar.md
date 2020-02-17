@@ -9,6 +9,8 @@
 * [Eylül Yalçınkaya](https://github.com/bounswe/bounswe2020group4/wiki/Eylül-Yalçınkaya)
 * [Emre Girgin](https://github.com/bounswe/bounswe2020group4/wiki/Emre-Girgin)
 
+* [Berke Özdemir](https://github.com/bounswe/bounswe2020group4/wiki/Berke-%C3%96zdemir)
+
 ***
 
 ### Research
