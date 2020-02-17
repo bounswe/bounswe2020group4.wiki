@@ -37,3 +37,19 @@ _Burak Çuhadar_
  _Emre Girgin_
 
 ***
+
+***
+
+
+## [Angular](https://github.com/angular/angular)
+
+**Angular is a development platform for building mobile and desktop web applications using TypeScript/JavaScript and other languages. It is an app-design framework and development platform for creating efficient and sophisticated single-page apps.**
+
+* Community is active in both asking and answering questions under the issues page.
+* Updated frequently.
+* Extensive tutorials exist for contributors.
+* Readme file has links to external resources for developers using the framework
+
+_Berke Özdemir_
+
+***
