@@ -72,7 +72,7 @@ _Salih Kasım Benli_
 
 ***
 
-## [Public-APIS](https://github.com/public-apis/public-apis) ##
+## [Public-APIs](https://github.com/public-apis/public-apis) ##
 
 **A collective list of free APIs for use in software and web development. Contains a lot of categories of APIs.**
 
