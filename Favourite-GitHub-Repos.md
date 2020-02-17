@@ -77,7 +77,7 @@ _Salih Kasım Benli_
 **A collective list of free APIs for use in software and web development. Contains a lot of categories of APIs.**
 
 * A great variety of categories.
-* Has an API for the project itself (see [Public-API for Public-APIs](https://github.com/davemachado/public-api).
+* Has an API for the project itself (see [Public-API for Public-APIs](https://github.com/davemachado/public-api)).
 * All APIs are also explicitly explained in _README_ section
 * Well explained "How to Contribute" section.
 
