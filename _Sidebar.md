@@ -7,6 +7,7 @@
 * [Mehmet Erdinç Oğuz](https://github.com/bounswe/bounswe2020group4/wiki/Mehmet-Erdinç-Oğuz)
 * [Koray Cetin](https://github.com/bounswe/bounswe2020group4/wiki/Koray-Cetin)
 * [Eylül Yalçınkaya](https://github.com/bounswe/bounswe2020group4/wiki/Eylül-Yalçınkaya)
+* [Emre Girgin](https://github.com/bounswe/bounswe2020group4/wiki/Emre-Girgin)
 
 ***
 
