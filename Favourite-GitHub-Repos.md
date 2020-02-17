@@ -72,6 +72,19 @@ _Salih Kasım Benli_
 
 ***
 
+## [Every Programmer Should Know](https://github.com/mtdvio/every-programmer-should-know)
+
+**A collection of things all programmers should know.**
+
+* The topics vary from numbers to security and philosophy, career and even mental health. The approach of the community is minimalistic: the repository is not meant to be "the biggest list of stuff", but rather a comprehensible list of most valuable information.
+* Well arranged; easy to understand & explore.
+* Not the biggest or most active community, but considering the minimalistic approach, the smaller amount of contributors might be better to keep the collection concise.
+* Includes very interesting information even to non-programmers.
+
+_Katariina Korolainen_
+
+***
+
 ## [Public-APIs](https://github.com/public-apis/public-apis) ##
 
 **A collective list of free APIs for use in software and web development. Contains a lot of categories of APIs.**
