@@ -38,9 +38,6 @@ _Burak Çuhadar_
 
 ***
 
-***
-
-
 ## [Angular](https://github.com/angular/angular)
 
 **Angular is a development platform for building mobile and desktop web applications using TypeScript/JavaScript and other languages. It is an app-design framework and development platform for creating efficient and sophisticated single-page apps.**
