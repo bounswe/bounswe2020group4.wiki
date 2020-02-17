@@ -10,6 +10,7 @@
 * [Emre Girgin](https://github.com/bounswe/bounswe2020group4/wiki/Emre-Girgin)
 
 * [Berke Özdemir](https://github.com/bounswe/bounswe2020group4/wiki/Berke-%C3%96zdemir)
+* [Katariina Korolainen](https://github.com/bounswe/bounswe2020group4/wiki/Katariina-Korolainen)
 
 ***
 
