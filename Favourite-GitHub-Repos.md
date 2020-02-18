@@ -57,8 +57,8 @@ _Berke Özdemir_
 
 * Active community.
 * Reduces developer costs which makes it so popular.
-* Easy to learn so that people like to use and contribute it.
-* Especially useful for the developers that have web development background.
+* Easy to learn so that people like to use and contribute it. Especially useful for the developers that have web development background.
+* Has a showcase.
 
 _Salih Kasım Benli_
 
@@ -67,6 +67,8 @@ _Salih Kasım Benli_
 ## [Expo](https://github.com/expo/expo)
 
 **Expo is a tool built on top of [React Native](https://facebook.github.io/react-native/) to make it more useful. It allows developers without Mac to test their applications on iOS devices, supports progressive web applications, updated frequently. More than %30 of the React Native projects are created with Expo.**
+
+* Good documentation.
 
 _Salih Kasım Benli_
 
