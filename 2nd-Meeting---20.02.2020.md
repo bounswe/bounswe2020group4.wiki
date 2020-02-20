@@ -10,18 +10,28 @@ Every group member has participated.
 ***
 
 ### Agenda
-1. Decided on a meeting time. Thursday 9am  CMPE Lounge
+1. Decision of meeting time
 2. Review of assignment #2
 3. Creating and assigning action items.
 
+***
+
 ### Discussion:
--TODO
+1. Assignment #2 is reviewed.
+2. Decided on meeting time: Thursday 9am  CMPE Lounge
+3. Sample requirement documentations are examined.
+4. Action items include:
+* Configuring Trello Board
+* Research on W3C Activity Streams protocol
+* Requirement elicitation from the project description
 
+***
+|Task No.|Person|Task|Deadline|    
+|--------------|-----------|-----------|-------------------------|
+|1|Koray Çetin|Configuring Trello Board|24.02.2020 Monday @23.59|
+|2|Mehmet Erdinç Oğuz|Research on W3C Activity Streams protocol|24.02.2020 Monday @23.59|
+|3|Eylül Yalçınkaya, Salih Kasım Benli, Katariina Korolainen|Extracting requirements from project description|21.02.2020 Friday @23.59|
+|4|Emre Girgin, Çağrı|Categorizing requirements|22.02.2020 Saturday @23.59|
+|5|Burak Çuhadar, Berke Özdemir, Berkay|Formalizing requirements and preparing glossary|24.02.2020 Monday @23.59|
+|6|Everyone|Documenting questions identified during the elicitation phase|24.02.2020 Monday @23.59|
 
-tasks: (TODO: create table)
-- w3c activity streams research: erdinç
-- creating trello tasks: koray
-- extracting requirements from project description: eylül, katarina, salih. Friday 24.00
-- categorizing requirements: çağrı, emre saturday 24.00
-- formalizing requirements and preparing glossary: berkay, burak, berke monday 24.00
-- prepare questions: everyone
