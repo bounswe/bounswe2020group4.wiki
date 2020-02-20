@@ -1,1 +1,1 @@
-will be filled out
+- Decided on a meeting time. Thursday 9am.
