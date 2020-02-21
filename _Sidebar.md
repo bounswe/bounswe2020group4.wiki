@@ -27,3 +27,4 @@
 ***
 
 ### [Communication Plan](https://github.com/bounswe/bounswe2020group4/wiki/Communication-Plan)
+### [Questions about the project](https://github.com/bounswe/bounswe2020group4/wiki/Questions-about-the-project)
