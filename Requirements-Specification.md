@@ -1,81 +1,108 @@
-* Searching products **(Functional - System - Search - Searching Mechanism)** 
-  - should utilize all information available in product pages & vendor profiles
-  - includes semantic search (search for similar products)
+#  Glossary
 
-* Filtering products by: **(Functional - System - Searching - Filtering Mechanism)** 
-  - average customer review
-  - brand
-  - vendor
-  - price range
-  - Product specified features (size, color, technical features, ...)
-  - (other?)
+# Requirements
+## 1. Functional Requirements
+<details>
+<summary> 1.1 System Requirements </summary>
 
-* Sorting products by: **(Functional - System - Searching - Sorting Mechanism )** 
-  - popularity (bestsellers)
-  - time of release (new arrivals)
-  - price
-  - customer review
-  - number of comments
-  - rating
-  - (other?)
+* 1.1.1 Search
+    * 1.1.1.1 Searching Mechanism
+        * 1.1.1.1.1 Searching Products should utilize all information available in product pages & vendor profiles
+        * 1.1.1.1.2 includes semantic search (search for similar products)
+    * 1.1.1.2 Filtering Mechanism
+        * 1.1.1.2.1 Products shall be filtered by
+            * average customer review,
+            * brand,
+            * vendor,
+            * price range,
+            * product specified features (size, color, technical features, ...).
+    * 1.1.1.3 Sorting Mechanism
+        * 1.1.1.3.1 System should support sorting products by 
+            * popularity (bestsellers), 
+            * time of release (new arrivals), 
+            * price, 
+            * customer review, 
+            * number of comments, 
+            * rating.
+* 1.1.2 Interactions
+    * 1.1.2.1 Commenting on products  
+    * 1.1.2.2 Rating products 
+    * 1.1.2.3 Direct messaging with vendors 
+* 1.1.3 Interface
+    * 1.1.3.1 Discovering categories 
+    * 1.1.3.2 System interface language shall be English. 
+    * 1.1.3.3 The system shall support Turkish characters. 
+* 1.1.4 Product
+    * 1.1.4.1 Customers should be able to create private lists that they can name, edit, delete, add products to, e.g. to keep track of changes in their price
+    * 1.1.4.2 The same product can be sold by different vendors, in this case, product data should be distinguished.
+* 1.1.5 Order Process 
+    * 1.1.5.1 Customers need to have an _orders page_ to follow their orders:  
+        * products can be either active (not yet delivered) or completed (delivered)
+        * for both types, there should be at least order date, product price, cargo information, and delivery date
+        * options for canceling active orders or returning completed ones
+        * for each case (active, canceled, completed, returned), the total amount of money spent should be available
+    * 1.1.5.2 Vendors should be able to follow all their order processes as customers (see the list above). In addition, vendors should also be able to  
+        * communicate with platform admins about a certain product/order
+        * cancel an order (e.g. if out of stock) during _order processing stage_
+* 1.1.6 Notifications
+    * 1.1.6.1 Notifications for both customers & vendors (- e.g. a customer can choose to be notified if product prices change (at all), or when the price of a chosen product goes below their price limit)
+* 1.1.7 Recommendation 
+    * 1.1.7.1 The platform should recommend certain products to the users based on their interactions on the platform.  
 
-* Commenting on products  **(Functional - System - Interactions )** 
-* Rating products **(Functional - System - Interactions )** 
-* Discovering categories **(Functional - System - Interface )** 
-* Direct messaging with vendors **(Functional - System - Interactions)** **(Functional - User - Social Interactions)**   
+</details>
 
-* Customers should be able to create private lists that they can **(Functional - System - Product)**
-  - name
-  - edit
-  - delete
-  - add products to, e.g. to keep track of changes in their price
-* Customers may create their own wishlist. **(Functional - User - User Types - Customer)**
+<details>
+<summary> 1.2 User Requirements </summary>
 
-* Customers need to have an _orders page_ to follow their orders **(Functional - System - Order Process)**
-  - products can be either active (not yet delivered) or completed (delivered)
-  - for both types, there should be at least order date, product price, cargo information, and delivery date
-  - options for canceling active orders or returning completed ones
-  - for each case (active, canceled, completed, returned), the total amount of money spent should be available
-* Customers can keep track of their orders. **(Functional - User - User Type - Customer)**
+* 1.2.1 User Types
+    * 1.2.1.1 Customer
+        * 1.2.1.1.1 Customers may create their own wishlist.
+        * 1.2.1.1.2 Customers can keep track of their orders.
+    * 1.2.1.2 Vendor
+        * 1.2.1.2.1 Vendors can keep track of their orders.
+        * 1.2.1.2.2 Vendors specify their store location through Google Maps
+    * 1.2.1.3 Guest User
+        * 1.2.1.3.1 Guests can search for products, view the prices and read user comments about products 
+    * 1.2.1.4 Admin
+* 1.2.2 Social Interactions
+    * 1.2.2.1 Direct messaging with vendors 
+    * 1.2.2.2 Vendors can communicate with platform admins about a certain product/order
+* 1.2.3 Sign up
+    * 1.2.3.1 Users sign up providing data according to their user type(vendor or customer)
+    * 1.2.3.2 E-mail addresses shall be unique.
+    * 1.2.3.3 User passwords shall be in the specified form.
+    * 1.2.3.4 Using google account for signing up/in is a plus 
+    * 1.2.3.5 During registration, the email address should be verified 
 
-* Vendors should be able to follow all their order processes as customers (see the list above). In addition, vendors should also be able to  **(Functional - System - Order Process)**
-  - communicate with platform admins about a certain product/order
-  - cancel an order (e.g. if out of stock) during _order processing stage_ 
-* Vendors can keep track of their orders. **(Functional - User - User Type - Vendors)**
-* Vendors can communicate with platform admins about a certain product/order **(Functional - User - Social Interactions)**
+</details>
 
-* The same product can be sold by different vendors, in this case, product data should be distinguished. **(Functional - System - Product)** 
-* Users sign up providing data according to their user type(vendor or customer) **(Functional - User - Sign Up)** 
-* E-mail addresses shall be unique. **(Functional - User - Sign up)**
-* User passwords shall be in the specified form. **(Functional - User - Sign up)**
-* Using google account for signing up/in is a plus **(Functional - User - Sign up/Sign in)**
-* Vendors specify their store location through Google Maps **(Functional - User - User Types - Vendor)**
-* During registration, the email address should be verified **(Functional - User - Sign up)**
-* Guests can search for products, view the prices and read user comments about products **(Functional - System - Searching)** **(Functional - User - User Types - Guest User)**
-* 4 types of users: vendor, customer, guest, and admin **(Functional - User - User Types)** *User types ın altında her user tipi için bir sub başlık olacak. Her user'ın unique özellikleri o sub başlıklarda belirtilecek.*
+## 2. Nonfunctional Requirements
+<details>
+<summary> 2.1 Availability and Accessibility </summary>
 
-* Notifications for both customers & vendors
-  - e.g. a customer can choose to be notified if product prices change (at all), or when the price of a chosen product goes below their price limit **(Functional - System Requirements - Notifications)**
+* 2.1.1 A web application and a native Android application. The mobile app should not be a PWA or hybrid application like Angular & Ionic combination or Cordova.
+* 2.1.2 Deployable to a configurable server, Amazon EC2 or Digital Ocean.
+* 2.1.3 [Dockerized](https://en.wikipedia.org/wiki/Docker_(software))
+* 2.1.4 Open-source software with appropriate use permissions may be used, as long as it is properly attributed and documented, and unless otherwise specified.
 
-* A recommendation system. The platform should recommend certain products to the users based on their interactions on the platform.  **(Functional - System Requirements - Recommendation)**
+</details>
 
-* Support [W3C Activity Streams protocol](https://www.w3.org/TR/activitystreams-core/) so that the activities on the platform are expressed as a stream **(Non-Functional - Annotations)**
-  - including the actions taken by vendors e.g. adding a new product, discounts 
+<details>
+<summary> 2.2 Annotations </summary>
 
-* A web application and a native Android application. The mobile app should not be a PWA or hybrid application like Angular & Ionic combination or Cordova.**(Non-Functional - Availability and Accessibility)**
+* 2.2.1 Support [W3C Activity Streams protocol](https://www.w3.org/TR/activitystreams-core/) so that the activities on the platform are expressed as a stream - including the actions taken by vendors e.g. adding a new product, discounts 
+* 2.2.2 Follow [W3C standards](https://www.w3.org/standards/) and the standards of the used packages.
 
-* Deployable to a configurable server, Amazon EC2 or Digital Ocean. **(Non-Functional - Availability and Accessibility)**
+</details>
 
-* [Dockerized](https://en.wikipedia.org/wiki/Docker_(software)) **(Non-Functional - Availability and Accessibility)**
+<details>
+<summary> 2.3 Security and Privacy </summary>
 
-* Follow [W3C standards](https://www.w3.org/standards/) and the standards of the used packages. **(Non-Functional - Annotations)**
+* 2.3.1 Follow rules defined by [GPDR](https://gdpr-info.eu) and [KVKK](https://kvkk.gov.tr). The personal information, contact information, copyrighted contents, license issues and everything related to these paradigms should be respected and considered.
 
-* Follow rules defined by [GPDR](https://gdpr-info.eu) and [KVKK](https://kvkk.gov.tr). The personal information, contact information, copyrighted contents, license issues and everything related to these paradigms should be respected and considered. **(Non-Functional - Security and Privacy)**
+</details>
 
-* Open-source software with appropriate use permissions may be used, as long as it is properly attributed and documented, and unless otherwise specified. **(Non-Functional - Availability and Accessibility)**
 
-* System interface language shall be English. **(Functional - System - Interface)**
-* The system shall support Turkish characters. **(Functional - System - Interface)**
 
 **Extracting** <br>
 _Eylül Yalçınkaya_
