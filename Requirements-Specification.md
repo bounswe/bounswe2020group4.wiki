@@ -72,23 +72,26 @@
 
 * 1.2.1 User Types
     * 1.2.1.1 Customer
-        * 1.2.1.1.1 Customers may create their own wishlist.
-        * 1.2.1.1.2 Customers can keep track of their orders.
+        * 1.2.1.1.1 Customers shall be able to create their own wishlist.
+        * 1.2.1.1.2 Customers shall be able to keep track of their orders.
     * 1.2.1.2 Vendor
-        * 1.2.1.2.1 Vendors can keep track of their orders.
-        * 1.2.1.2.2 Vendors specify their store location through Google Maps
+        * 1.2.1.2.1 Vendors shall be able to keep track of their orders.
+        * 1.2.1.2.2 Vendors shall specify their store location through Google Maps.
     * 1.2.1.3 Guest User
-        * 1.2.1.3.1 Guests can search for products, view the prices and read user comments about products 
+        * 1.2.1.3.1 Guests shall be able to search for products.
+        * 1.2.1.3.2 Guests shall be able to view the prices.
+        * 1.2.1.3.3 Guests shall be able to read user comments about products.
     * 1.2.1.4 Admin
+        * 1.2.1.4.1 Admins shall be able to ban customers or vendors.
 * 1.2.2 Social Interactions
-    * 1.2.2.1 Direct messaging with vendors 
-    * 1.2.2.2 Vendors can communicate with platform admins about a certain product/order
+    * 1.2.2.1 Users shall message with vendors directly. 
+    * 1.2.2.2 Vendors shall be able to communicate with platform admins about a certain product/order.
 * 1.2.3 Sign up
-    * 1.2.3.1 Users sign up providing data according to their user type(vendor or customer)
-    * 1.2.3.2 E-mail addresses shall be unique.
-    * 1.2.3.3 User passwords shall be in the specified form.
-    * 1.2.3.4 Using google account for signing up/in is a plus 
-    * 1.2.3.5 During registration, the email address should be verified 
+    * 1.2.3.1 Users shall provide data according to their user type(vendor or customer).
+    * 1.2.3.2 E-mail addresses should be unique.
+    * 1.2.3.3 User passwords should be in the specified form.
+    * 1.2.3.4 Using google account for signing up/in shall be a plus.
+    * 1.2.3.5 During registration, the email address should be verified.
 
 </details>
 
