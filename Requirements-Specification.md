@@ -7,40 +7,38 @@
 
 * 1.1.1 Search
     * 1.1.1.1 Searching Mechanism
-        * 1.1.1.1.1 Searching Products should utilize all information available in product pages & vendor profiles
-        * 1.1.1.1.2 includes semantic search (search for similar products)
+        * 1.1.1.1.1 Searching products shall utilize all information available in product pages & vendor profiles.
+        * 1.1.1.1.2 Searching Mechanism shall include semantic search(search for similar products)
     * 1.1.1.2 Filtering Mechanism
-        * 1.1.1.2.1 Products shall be filtered by
-            * average customer review,
-            * brand,
-            * vendor,
-            * price range,
-            * product specified features (size, color, technical features, ...).
+        * 1.1.1.2.1 Products shall be filtered by average customer review.
+        * 1.1.1.2.2 Products shall be filtered by brand.
+        * 1.1.1.2.3 Products shall be filtered by vendor.
+        * 1.1.1.2.4 Products shall be filtered by price range.
+        * 1.1.1.2.5 Products shall be filtered by product specified features(size, color, technical features, ...).
     * 1.1.1.3 Sorting Mechanism
-        * 1.1.1.3.1 System should support sorting products by 
-            * popularity (bestsellers), 
-            * time of release (new arrivals), 
-            * price, 
-            * customer review, 
-            * number of comments, 
-            * rating.
+        * 1.1.1.3.1 System shall sort products by popularity (bestsellers).
+        * 1.1.1.3.2 System shall sort products by time of release (new arrivals). 
+        * 1.1.1.3.3 System shall sort products by price.
+        * 1.1.1.3.4 System shall sort products by customer review.
+        * 1.1.1.3.5 System shall sort products by number of comments.
+        * 1.1.1.3.6 System shall sort products by rating.
 * 1.1.2 Interactions
-    * 1.1.2.1 Commenting on products  
-    * 1.1.2.2 Rating products 
-    * 1.1.2.3 Direct messaging with vendors 
+    * 1.1.2.1 Users shall comment on products.  
+    * 1.1.2.2 Users shall rate products.
+    * 1.1.2.3 Users shall message with vendors directly.
 * 1.1.3 Interface
-    * 1.1.3.1 Discovering categories 
+    * 1.1.3.1 System shall have categories for discovering new products.
     * 1.1.3.2 System interface language shall be English. 
-    * 1.1.3.3 The system shall support Turkish characters. 
+    * 1.1.3.3 System shall support Turkish characters. 
 * 1.1.4 Product
-    * 1.1.4.1 Customers should be able to create private lists that they can name, edit, delete, add products to, e.g. to keep track of changes in their price
-    * 1.1.4.2 The same product can be sold by different vendors, in this case, product data should be distinguished.
+    * 1.1.4.1 Customers shall be able to create private lists that they can name, edit, delete, add products to, e.g. to keep track of changes in their price.
+    * 1.1.4.2 When same product is sold by different vendors, product data shall be distinguished.
 * 1.1.5 Order Process 
-    * 1.1.5.1 Customers need to have an _orders page_ to follow their orders:  
-        * products can be either active (not yet delivered) or completed (delivered)
-        * for both types, there should be at least order date, product price, cargo information, and delivery date
-        * options for canceling active orders or returning completed ones
-        * for each case (active, canceled, completed, returned), the total amount of money spent should be available
+    * 1.1.5.1 Orders page 
+        * Products shall be seen as either active(not yet delivered) or completed(delivered).
+        * For both active or completed cases, there shall be product information, order date, product price, cargo information, and delivery date.
+        * There shall be options for canceling active orders or returning completed ones.
+        * For each case(active, cancelled, completed, returned), the total amount of money spent shall be available.
     * 1.1.5.2 Vendors should be able to follow all their order processes as customers (see the list above). In addition, vendors should also be able to  
         * communicate with platform admins about a certain product/order
         * cancel an order (e.g. if out of stock) during _order processing stage_
