@@ -1,5 +1,17 @@
 #  Glossary
 
+* **Customer**: A logged in user with the special privileges of creating wish-lists, ordering products and tracking orders.
+* **Guest user:** A non-logged in user with ability to search,display and read comments on products.
+* **Notification:** Message sent by the platform to notify users of an event. (i.e. item price changes, direct messages etc.)
+* **Order processing stage:** Time-frame between a customer ordering product and them receiving it.
+* **Orders Page:** A special page that allows customers to track their orders and interact with their orders.(i.e cancel an order, message a vendor etc.)
+* **Platform:** The software product as a whole.
+* **Product:** Each of the items that are available for sale via the platform.
+* **User:** People that interact with the platform.
+* **Vendor:** Class of users that are offering products in exchange of money.
+* **Wish-list:** An interface customers to keep track of the products they are interested in.
+
+
 # Requirements
 ## 1. Functional Requirements
 <details>
