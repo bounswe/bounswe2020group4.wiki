@@ -99,10 +99,11 @@
 <details>
 <summary> 2.1 Availability and Accessibility </summary>
 
-* 2.1.1 A web application and a native Android application. The mobile app should not be a PWA or hybrid application like Angular & Ionic combination or Cordova.
-* 2.1.2 Deployable to a configurable server, Amazon EC2 or Digital Ocean.
-* 2.1.3 [Dockerized](https://en.wikipedia.org/wiki/Docker_(software))
-* 2.1.4 Open-source software with appropriate use permissions may be used, as long as it is properly attributed and documented, and unless otherwise specified.
+* 2.1.1 There shall be a web application and native Android/iOS applications. 
+* 2.1.2 The mobile app should not be a PWA or hybrid application like Angular & Ionic combination or Cordova.
+* 2.1.3 Deployable to a configurable server, Amazon EC2 or Digital Ocean.
+* 2.1.4 Platform shall be [Dockerized](https://en.wikipedia.org/wiki/Docker_(software)).
+* 2.1.5 Open-source software with appropriate use permissions shall be used, as long as it is properly attributed and documented, and unless otherwise specified.
 
 </details>
 
