@@ -12,5 +12,6 @@ _Burak Çuhadar_
 * What kind of information can we get by looking user's interaction inside the website? (for the  recommendation system, for example) How detailed are we allowed to collect the data?
 * What are the purposes of admin? Do they function like "help center"?
 * Which one should we prefer when recommending a similar product to the user, the ones that is the same product from different vendors, or similar(but not the same) products from any vendor?
+* What about the online sellers, do they still need to show their location?
 
 _Mehmet Erdinç Oğuz_
