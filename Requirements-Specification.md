@@ -127,3 +127,11 @@ _Çağrı Çiftçi_
 _Olcayto Türker_
 
 _Emre Girgin_
+
+**Writing categorized Requirements formally & Glossary** <br>
+_Berkay Alkan_
+
+_Berke Özdemir_
+
+_Burak Çuhadar_
+
