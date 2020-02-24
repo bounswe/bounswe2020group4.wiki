@@ -58,10 +58,12 @@
         * 1.1.5.2.4 Vendors shall be able to cancel an order(e.g. if out of stock) during _order processing stage_.
         * 1.1.5.2.5 Vendors shall be able to see all orders and the total earnings.
 * 1.1.6 Notifications
-    * 1.1.6.1 Customers shall be able to choose notified if the price of a chosen products price changes.
+    * 1.1.6.1 Customers shall be able to choose notified if the price of a chosen product changes.
     * 1.1.6.2 Customers shall be able to choose notified if a product that is out of stock is available again.
+    * 1.1.6.3 Customers shall be notified when the order is delivered.
+    * 1.1.6.4 Vendors shall be notified if an order is cancelled.
 * 1.1.7 Recommendation 
-    * 1.1.7.1 The platform should recommend certain products to the users based on their interactions on the platform.  
+    * 1.1.7.1 The platform shall recommend certain products to the users based on their interactions on the platform.  
 
 </details>
 
