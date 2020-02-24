@@ -12,6 +12,7 @@
 * [Salih Kasım Benli](https://github.com/bounswe/bounswe2020group4/wiki/Salih-Kasım-Benli)
 * [Berke Özdemir](https://github.com/bounswe/bounswe2020group4/wiki/Berke-%C3%96zdemir)
 * [Katariina Korolainen](https://github.com/bounswe/bounswe2020group4/wiki/Katariina-Korolainen)
+* [Berkay Alkan](https://github.com/bounswe/bounswe2020group4/wiki/Berkay-Alkan)
 
 ***
 
