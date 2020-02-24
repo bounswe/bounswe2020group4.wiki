@@ -22,6 +22,7 @@
 * [Favourite GitHub Repos](https://github.com/bounswe/bounswe2020group4/wiki/Favourite-GitHub-Repos)
 * [Git Tutorial](https://github.com/bounswe/bounswe2020group4/wiki/Git-Tutorial)
 * [W3C Standards](https://github.com/bounswe/bounswe2020group4/wiki/W3C-Standards)
+* [W3C Activity Streams Standards](https://github.com/bounswe/bounswe2020group4/wiki/W3C-Activity-Streams)
 
 ***
 
