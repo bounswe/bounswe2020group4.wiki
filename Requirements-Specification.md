@@ -20,7 +20,7 @@
 * 1.1.1 Search
     * 1.1.1.1 Searching Mechanism
         * 1.1.1.1.1 Searching products shall utilize all information available in product pages & vendor profiles.
-        * 1.1.1.1.2 Searching Mechanism shall include semantic search(search for similar products)
+        * 1.1.1.1.2 Searching Mechanism shall include semantic search (search for similar products).
     * 1.1.1.2 Filtering Mechanism
         * 1.1.1.2.1 Products shall be filtered by average customer review.
         * 1.1.1.2.2 Products shall be filtered by brand.
@@ -110,15 +110,16 @@
 <details>
 <summary> 2.2 Annotations </summary>
 
-* 2.2.1 Support [W3C Activity Streams protocol](https://www.w3.org/TR/activitystreams-core/) so that the activities on the platform are expressed as a stream - including the actions taken by vendors e.g. adding a new product, discounts 
-* 2.2.2 Follow [W3C standards](https://www.w3.org/standards/) and the standards of the used packages.
+* 2.2.1 System shall support [W3C Activity Streams protocol](https://www.w3.org/TR/activitystreams-core/) so that the activities on the platform are expressed as a stream - including the actions taken by vendors e.g. adding a new product, discounts. 
+* 2.2.2 System shall follow [W3C standards](https://www.w3.org/standards/) and the standards of the used packages.
 
 </details>
 
 <details>
 <summary> 2.3 Security and Privacy </summary>
 
-* 2.3.1 Follow rules defined by [GPDR](https://gdpr-info.eu) and [KVKK](https://kvkk.gov.tr). The personal information, contact information, copyrighted contents, license issues and everything related to these paradigms should be respected and considered.
+* 2.3.1 System shall follow rules defined by [GPDR](https://gdpr-info.eu) and [KVKK](https://kvkk.gov.tr). 
+* 2.3.2 The personal information, contact information, copyrighted contents, license issues and everything related to these paradigms should be respected and considered.
 
 </details>
 
