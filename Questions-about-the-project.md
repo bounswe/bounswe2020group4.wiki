@@ -5,5 +5,6 @@ _Salih Kasım Benli_
 
 
 * What kind of information the users should provide when they are registering?
+* What are the exact privelegs of admins?
 
 _Burak Çuhadar_
