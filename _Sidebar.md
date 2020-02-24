@@ -1,5 +1,6 @@
 ###  [Home](https://github.com/bounswe/bounswe2020group4/wiki)
 * [Labels Guide](https://github.com/bounswe/bounswe2020group4/wiki/Labels-Guide)
+* [Requirements Specification](https://github.com/bounswe/bounswe2020group4/wiki/Requirements-Specification)
 ***
 
 ###  Group Members
