@@ -8,3 +8,11 @@ _Salih Kasım Benli_
 * What are the exact privileges of admins?
 
 _Burak Çuhadar_
+
+* What kind of information can we get by looking user's interaction inside the website? (for the  recommendation system, for example) How detailed are we allowed to collect the data?
+
+* What are the purposes of admin? Do they act like "help center"?
+
+* Which one should we prefer when recommending a similar product to the user, the ones that is the same product from different vendors, or similar(but not the same) products from any vendor?
+
+_Mehmet Erdinç Oğuz_
