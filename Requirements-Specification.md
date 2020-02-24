@@ -46,16 +46,20 @@
     * 1.1.4.1 Customers shall be able to create private lists that they can name, edit, delete, add products to, e.g. to keep track of changes in their price.
     * 1.1.4.2 When same product is sold by different vendors, product data shall be distinguished.
 * 1.1.5 Order Process 
-    * 1.1.5.1 Orders page 
-        * Products shall be seen as either active(not yet delivered) or completed(delivered).
-        * For both active or completed cases, there shall be product information, order date, product price, cargo information, and delivery date.
-        * There shall be options for canceling active orders or returning completed ones.
-        * For each case(active, cancelled, completed, returned), the total amount of money spent shall be available.
-    * 1.1.5.2 Vendors should be able to follow all their order processes as customers (see the list above). In addition, vendors should also be able to  
-        * communicate with platform admins about a certain product/order
-        * cancel an order (e.g. if out of stock) during _order processing stage_
+    * 1.1.5.1 User's Orders Page 
+        * 1.1.5.1.1 Orders shall be seen as either active(not yet delivered) or completed(delivered).
+        * 1.1.5.1.2 For both active or completed cases, there shall be product information, order date, product price, cargo information, and delivery date.
+        * 1.1.5.1.3 There shall be options for canceling active orders or returning completed ones.
+        * 1.1.5.1.4 For each case(active, cancelled, completed, returned), the total amount of money spent shall be available.
+    * 1.1.5.2 Vendor's Orders Page
+        * 1.1.5.2.1 Orders shall be seen as either active(not yet delivered) or completed(delivered).
+        * 1.1.5.2.2 For both active or completed cases, there shall be product information, order date, product price, cargo information, and delivery date.  
+        * 1.1.5.2.3 Vendors shall be able to communicate with platform admins about a certain product/order.
+        * 1.1.5.2.4 Vendors shall be able to cancel an order(e.g. if out of stock) during _order processing stage_.
+        * 1.1.5.2.5 Vendors shall be able to see all orders and the total earnings.
 * 1.1.6 Notifications
-    * 1.1.6.1 Notifications for both customers & vendors (- e.g. a customer can choose to be notified if product prices change (at all), or when the price of a chosen product goes below their price limit)
+    * 1.1.6.1 Customers shall be able to choose notified if the price of a chosen products price changes.
+    * 1.1.6.2 Customers shall be able to choose notified if a product that is out of stock is available again.
 * 1.1.7 Recommendation 
     * 1.1.7.1 The platform should recommend certain products to the users based on their interactions on the platform.  
 
