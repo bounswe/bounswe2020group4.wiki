@@ -15,3 +15,8 @@ _Burak Çuhadar_
 * What about the online sellers, do they still need to show their location?
 
 _Mehmet Erdinç Oğuz_
+
+* Do we able to change the requirements as the project goes on?
+* Can vendors buy stuff like a customer using the same account ?
+
+_Emre Girgin_
