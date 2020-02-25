@@ -17,6 +17,6 @@ _Burak Çuhadar_
 _Mehmet Erdinç Oğuz_
 
 * Do we able to change the requirements as the project goes on?
-* Can vendors buy stuff like a customer using the same account ?
+* Can vendors buy products like a customer, using the same account ?
 
 _Emre Girgin_
