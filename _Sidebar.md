@@ -9,7 +9,7 @@
 * [Burak Çuhadar](https://github.com/bounswe/bounswe2020group4/wiki/Burak-%C3%87uhadar)
 * [Mehmet Erdinç Oğuz](https://github.com/bounswe/bounswe2020group4/wiki/Mehmet-Erdinç-Oğuz)
 * [Koray Cetin](https://github.com/bounswe/bounswe2020group4/wiki/Koray-Cetin)
-* [Eylül Yalçınkaya](https://github.com/bounswe/bounswe2020group4/wiki/Eylül-Yalçınkaya)
+* [Eylül Yalçınkaya(Communicator)](https://github.com/bounswe/bounswe2020group4/wiki/Eylül-Yalçınkaya)
 * [Emre Girgin](https://github.com/bounswe/bounswe2020group4/wiki/Emre-Girgin)
 * [Salih Kasım Benli](https://github.com/bounswe/bounswe2020group4/wiki/Salih-Kasım-Benli)
 * [Berke Özdemir](https://github.com/bounswe/bounswe2020group4/wiki/Berke-%C3%96zdemir)
