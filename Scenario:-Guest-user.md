@@ -1,6 +1,6 @@
 **Guest user**: a non-logged in user. Guest user can
   * search & display products (_& vendors?_)
-  * see their prices
+  * see product prices
   * read comments
   * (_create an account_)
 
@@ -20,5 +20,5 @@
 
 **ACTIONS TO REACH THE GOAL**
 
- 1. Sasha opens the e-commerce app.
+ 1. Sasha opens the e-commerce app on her phone.
  2. 
