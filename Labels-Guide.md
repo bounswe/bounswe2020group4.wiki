@@ -18,6 +18,9 @@
 * _High_: The assignees should allocate a good amount of time. Good luck with that!
 * _Medium_: It may take a couple of hours.
 * _Low_: It can be done in minutes.
+### Task
+* _Assignment_: This issue is opened by regarding the tasks given in the assignment.
+* _Feedback Response_: This issue is related to fixing some feature or work according to feedback given by instructors.
 ### Others
 * _Duplicate_: If a closed or already opened issue is created again by mistake, then it should be labeled as `Duplicate` before it is closed/deleted.
 * _Group Work_: Assignees must work together to accomplish this issue or each of the assignees must accomplish that task separately, then it is a `Group Work`
