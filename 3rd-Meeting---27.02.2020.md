@@ -44,7 +44,7 @@
 |1|Mehmet Erdinç Oğuz|Creating issues derived during meeting|04.03.2020 Wednesday @23.59|Not completed yet|
 |2|Çağrı Çiftçi, Burak Çuhadar|Fixing requirements according to the feedback|01.03.2020 Sunday @23.59|Not completed yet|
 |3|Eylül Yalçınkaya|Creating this week’s meeting notes|28.02.2020 Friday @23.59|27.02.2020 Thursday @16.00|
-|4|Eylül Yalçınkaya|Fixing the communication plan|28.02.2020 Friday @23.59|Not completed yet|
+|4|Eylül Yalçınkaya|Fixing the communication plan|28.02.2020 Friday @23.59|28.02.2020 Friday @14.00|
 |5|Ali Berke Özdemir|Creating next week’s meeting agenda|04.03.2020 Wednesday @23.59|Not completed yet|
 |6|Berkay Alkan, Muhammed Olcayto Türker|Creating a scenario with a customer and web application|01.03.2020 Sunday @23.59|Not completed yet|
 |7|Emre Girgin, Salih Kasım Benli|Creating a scenario with a vendor and web application|01.03.2020 Sunday @23.59|Not completed yet|
