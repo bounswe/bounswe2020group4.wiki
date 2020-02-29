@@ -111,7 +111,7 @@
 </details>
 
 <details>
-<summary> 2.2 Annotations </summary>
+<summary> 2.2 Standards </summary>
 
 * 2.2.1 System shall support [W3C Activity Streams protocol](https://www.w3.org/TR/activitystreams-core/) so that the activities on the platform are expressed as a stream - including the actions taken by vendors e.g. adding a new product, discounts. 
 * 2.2.2 System shall follow [W3C standards](https://www.w3.org/standards/) and the standards of the used packages.
