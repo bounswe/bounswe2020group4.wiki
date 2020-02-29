@@ -34,11 +34,13 @@ Sasha has decided to find a cheap & great racket. She has managed to find one an
  7. Sasha decides to buy the racket.  
  8. The platform responds with a message saying that she should create an account or log in if she already has an account.
 
-# **Acceptance Criteria**
- 1. 1.1.1.1.1
- 2. 1.1.1.3.1
- 3. 1.1.1.3.3
- 4. 1.1.2.1
- 5. 1.1.2.2
-# **Mock-up**
+## **Acceptance Criteria**
+
+ **1.** _1.1.1.1.1_
+ **2.** _1.1.1.3.1_
+ **3.** _1.1.1.3.3_
+ **4.** _1.1.2.1_
+ **5.** _1.1.2.2_
+
+## **Mock-up**
 
