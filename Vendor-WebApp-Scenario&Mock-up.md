@@ -29,3 +29,12 @@ Since some products run out of stocks, he wants to cancel to orders of those pro
 * He re-enables the products which their new batches arrived. (eg. back in stock again) (1.1.5.2.6)
 * If a customer chose to be notified when this product gets available, that customer is notified. (1.1.6.2) 
 * He confirms the orders of the products available. (1.1.5.2.0)
+
+### Mock-up
+
+https://ibb.co/n8qv31s
+https://ibb.co/bJSdmHb
+https://ibb.co/n8KnJhd
+https://ibb.co/q7XBfZb
+https://ibb.co/NLGNWnb
+https://ibb.co/8K7Zfh9
