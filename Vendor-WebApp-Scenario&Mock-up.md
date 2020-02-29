@@ -32,10 +32,21 @@ Since some products run out of stocks, he wants to cancel to orders of those pro
 
 ### Mock-up
 
-
+Ahmet logs in to the platform.
 ![Login and Sign Up](https://i.ibb.co/WpNwDzW/1-login.png)
+***
+
+To see his products, click to _Your Products_ link on the header.
 ![Dashboard](https://i.ibb.co/zJyfx86/2Page-22.png)
+***
+Ahmet observes the orders. He can cancel or confirm an order on this page.
 ![Vendor's Order Page](https://i.ibb.co/sJX6YLx/3Page-3.png)
+***
+Ahmet can disable a product which is out of stock.
 ![Particular Product Page - Disable](https://i.ibb.co/gmHypns/4-product-page.png)
+***
+Ahmet can re-enable a product.
 ![Particular Product Page - Enable](https://i.ibb.co/sFX1sJz/5product-enable.png)
+***
+When Ahmet re-enables a product, the customers who added that product to his favorite list, got notified.
 ![Customer Notification](https://i.ibb.co/NVyBJ4K/6customer-notification.png)
