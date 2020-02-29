@@ -17,7 +17,7 @@ Sasha, age 33, a married housewife with 2 kids. Lives in Istanbul with her husba
 ## **Preconditions**
 Sasha has heard of the e-commerce platform and downloaded its app. Her son plays tennis and needs a new children's racket.
 
-## **Goal & its acceptance criteria**
+## **Goals**
 Sasha has decided to find a cheap & great racket. She has managed to find one and decides to create an account to make the purchase (--> user type changed from Guest to Customer)
 ***
 
