@@ -1,14 +1,14 @@
 #  Glossary
 
-* **Customer**: A logged in user with the special privileges of creating wish-lists, ordering products and tracking orders.
-* **Guest user:** A non-logged in user with ability to search,display and read comments on products.
-* **Notification:** Message sent by the platform to notify users of an event. (i.e. item price changes, direct messages etc.)
+* **Customer**: A logged-in user with the special privileges of creating wish-lists, ordering products and tracking orders.
+* **Guest user:** A non-logged in user with the ability to search, display and read comments on products.
+* **Notification:** Message sent by the platform to notify users of an event. (i.e. item price changes, direct messages, etc.)
 * **Order processing stage:** Time-frame between a customer ordering product and them receiving it.
-* **Orders Page:** A special page that allows customers to track their orders and interact with their orders.(i.e cancel an order, message a vendor etc.)
+* **Orders Page:** A special page that allows customers to track their orders and interact with their orders.(i.e cancel an order, message a vendor, etc.)
 * **Platform:** The software product as a whole.
 * **Product:** Each of the items that are available for sale via the platform.
 * **User:** People that interact with the platform.
-* **Vendor:** Class of users that are offering products in exchange of money.
+* **Vendor:** Class of users that are offering products in exchange for money.
 * **Wish-list:** An interface customers to keep track of the products they are interested in.
 
 
@@ -29,7 +29,7 @@
         * 1.1.1.2.5 Products shall be filtered by product specified features(size, color, technical features, ...).
     * 1.1.1.3 Sorting Mechanism
         * 1.1.1.3.1 System shall sort products by popularity (bestsellers).
-        * 1.1.1.3.2 System shall sort products by time of release (new arrivals). 
+        * 1.1.1.3.2 System shall sort products by the time of release (new arrivals). 
         * 1.1.1.3.3 System shall sort products by price.
         * 1.1.1.3.4 System shall sort products by customer review.
         * 1.1.1.3.5 System shall sort products by number of comments.
@@ -44,14 +44,15 @@
     * 1.1.3.3 System shall support Turkish characters. 
 * 1.1.4 Product
     * 1.1.4.1 Customers shall be able to create private lists that they can name, edit, delete, add products to, e.g. to keep track of changes in their price.
-    * 1.1.4.2 When same product is sold by different vendors, product data shall be distinguished.
+    * 1.1.4.2 When the same product is sold by different vendors, product data shall be distinguished.
 * 1.1.5 Order Process 
     * 1.1.5.1 User's Orders Page 
         * 1.1.5.1.1 Orders shall be seen as either active(not yet delivered) or completed(delivered).
         * 1.1.5.1.2 For both active or completed cases, there shall be product information, order date, product price, cargo information, and delivery date.
         * 1.1.5.1.3 There shall be options for canceling active orders or returning completed ones.
-        * 1.1.5.1.4 For each case(active, cancelled, completed, returned), the total amount of money spent shall be available.
+        * 1.1.5.1.4 For each case(active, canceled, completed, returned), the total amount of money spent shall be available.
     * 1.1.5.2 Vendor's Orders Page
+        * 1.1.5.2.0 Vendors shall be able to confirm an order.
         * 1.1.5.2.1 Orders shall be seen as either active(not yet delivered) or completed(delivered).
         * 1.1.5.2.2 For both active or completed cases, there shall be product information, order date, product price, cargo information, and delivery date.  
         * 1.1.5.2.3 Vendors shall be able to communicate with platform admins about a certain product/order.
@@ -62,7 +63,7 @@
     * 1.1.6.1 Customers shall be able to choose notified if the price of a chosen product changes.
     * 1.1.6.2 Customers shall be able to choose notified if a product that is out of stock is available again.
     * 1.1.6.3 Customers shall be notified when the order is delivered.
-    * 1.1.6.4 Vendors shall be notified if an order is cancelled.
+    * 1.1.6.4 Vendors shall be notified if an order is canceled.
 * 1.1.7 Recommendation 
     * 1.1.7.1 The platform shall recommend certain products to the users based on their interactions on the platform.  
 
