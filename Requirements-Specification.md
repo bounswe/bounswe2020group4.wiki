@@ -57,6 +57,7 @@
         * 1.1.5.2.3 Vendors shall be able to communicate with platform admins about a certain product/order.
         * 1.1.5.2.4 Vendors shall be able to cancel an order(e.g. if out of stock) during _order processing stage_.
         * 1.1.5.2.5 Vendors shall be able to see all orders and the total earnings.
+        * 1.1.5.2.6 Vendors shall be able to disable and re-enable new orders for a product(e.g. if out of stock).
 * 1.1.6 Notifications
     * 1.1.6.1 Customers shall be able to choose notified if the price of a chosen product changes.
     * 1.1.6.2 Customers shall be able to choose notified if a product that is out of stock is available again.
