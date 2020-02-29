@@ -32,9 +32,9 @@ Since some products run out of stocks, he wants to cancel to orders of those pro
 
 ### Mock-up
 
-https://ibb.co/n8qv31s
-https://ibb.co/bJSdmHb
-https://ibb.co/n8KnJhd
-https://ibb.co/q7XBfZb
-https://ibb.co/NLGNWnb
-https://ibb.co/8K7Zfh9
+[url=https://ibb.co/n8qv31s][img]https://i.ibb.co/WpNwDzW/1-login.png[/img][/url]
+[url=https://ibb.co/bJSdmHb][img]https://i.ibb.co/zJyfx86/2Page-22.png[/img][/url]
+[url=https://ibb.co/n8KnJhd][img]https://i.ibb.co/sJX6YLx/3Page-3.png[/img][/url]
+[url=https://ibb.co/q7XBfZb][img]https://i.ibb.co/gmHypns/4-product-page.png[/img][/url]
+[url=https://ibb.co/NLGNWnb][img]https://i.ibb.co/sFX1sJz/5product-enable.png[/img][/url]
+[url=https://ibb.co/8K7Zfh9][img]https://i.ibb.co/NVyBJ4K/6customer-notification.png[/img][/url]
