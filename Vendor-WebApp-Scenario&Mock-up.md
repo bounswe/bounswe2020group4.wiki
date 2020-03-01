@@ -1,10 +1,10 @@
 ### User and Persona
 
-Ahmet Yılmaz 35 years old. He is selling products on e-commerce platforms that he brought from China. Since he brought the products from China in batches, sometimes he struggles with some products that are out of stock. He does this job as a second job. He is a teacher instead. He is willing to make an e-commerce job as the main focus if he finds out a platform that provides him a good product management options.
+Ahmet Yılmaz 35 years old. He is selling products on e-commerce platforms that he brought from China. He does this job as a second job. He is a teacher instead. He is willing to make an e-commerce job as the main focus if he finds out a platform that provides him a good product management options.
 
 ### User Story
 
-Since some products run out of stocks, he wants to cancel to orders of those products and confirm the others. Also, he wants to communicate with both admins and his customers.
+Since he brought the products from China in batches, sometimes he struggles with some products that are out of stock. Thus, he wants to cancel to orders of those products and confirm the others. Also, he wants to communicate with both admins and his customers. 
 
 ### Preconditions
 
