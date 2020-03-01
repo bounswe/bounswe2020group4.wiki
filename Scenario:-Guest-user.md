@@ -3,7 +3,7 @@
   * search & display products 
   * see product prices
   * read comments
-  * Create an account
+  * create an account
 
 ***
 
@@ -23,26 +23,27 @@ Sasha has decided to find a cheap & great racket. She has managed to find one an
 ## **Actions**
 
  1. Sasha opens the e-commerce app on her phone.  
- 2. Sasha searches for the "tennis racket". (1.1.1.1.1)  
+ 2. Sasha searches for the "tennis racket". (1.2.1.1. Search)  
  3. Sasha gets the results.
- 4. Sasha found the best-selling tennis rackets expensive and decides sort the product list. (1.1.1.3.1 is considered default)
- 4. Sasha sorts the results in ascending order by price. (1.1.1.3.3) 
- 5. Sasha chooses the racket with the best ratings from the list, also considering the price. (1.1.2.1)  
- 6. Sasha reads the comments about that racket. (1.1.2.2)
+ 4. Sasha found the best-selling tennis rackets expensive and decides sort the product list. (1.2.1.3.1 Sorting by popularity is considered default)
+ 4. Sasha sorts the results in ascending order by price. (1.2.1.3.3 Sort by price) 
+ 5. Sasha chooses the racket with the best ratings from the list, also considering the price. (1.2.2.2 Rating)  
+ 6. Sasha reads the comments about that racket. (1.2.2.1 Comments)
  7. Sasha decides to buy the racket.  
- 8. The platform responds with a message saying that she should create an account or log in if she already has an account.
+ 8. The platform responds with a message saying that she should create an account or log in if she already has an account. (1.1.3 Sign up)
 
 ## **Acceptance Criteria**
 
- **1.** _1.1.1.1.1_  
- **2.** _1.1.1.3.1_  
- **3.** _1.1.1.3.3_  
- **4.** _1.1.2.1_  
- **5.** _1.1.2.2_  
+ **1.** _1.2.1.1.1_  
+ **2.** _1.2.1.3.1_  
+ **3.** _1.2.1.3.3_  
+ **4.** _1.2.2.2_  
+ **5.** _1.2.2.1_  
+ **6.** _1.1.3_
 
 ## **Mock-up**
 ### Home Page -> Tap Search Bar
-![Home Page -> Tap Search Bar](https://github.com/bounswe/bounswe2020group4/blob/master/mockup-guest/wireframe%20(2).png)  
+![Home Page -> Tap Search Bar](https://github.com/bounswe/bounswe2020group4/blob/master/mockup-guest/wireframe%20(2).png)
 ### Home Page -> Enter the Text and Tap Search Button (or Enter) 
 ![Home Page -> Enter the Text and Tap Search Button (or Enter)](https://github.com/bounswe/bounswe2020group4/blob/master/mockup-guest/wireframe%20(3).png)   
 ### Product List Page -> Tap Filter 
