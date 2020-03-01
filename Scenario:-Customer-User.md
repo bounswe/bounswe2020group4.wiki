@@ -8,7 +8,7 @@ Selim, age 22, a university student living in Istanbul. He studies Fashion Desig
 
 ## Goals
 * Selim wants to see the prices of the hats that are in his wishlist. 
-* Selim wants compare the prices and order a hat. 
+* Selim wants to compare the prices and order a hat. 
 
 ## Actions 
 * Selim creates a wishlist and adds his favorite hats. 
