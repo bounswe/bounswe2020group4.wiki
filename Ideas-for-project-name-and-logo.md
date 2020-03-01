@@ -11,3 +11,21 @@
 * [Blue on yellow with icon](https://app.brandmark.io/v2/?name=logo-horizontal-icon&iconId=2137233&iconColor%5Bhex%5D=%231a60d6&title=pazar&tagline=&titleFamily=Merriweather&titleVariant=regular&taglineFamily=Roboto+Slab&taglineVariant=300&titleScale=2.020402408358154&taglineScale=2&titleColor%5Bhex%5D=%231a60d6&taglineColor%5Bhex%5D=%231a60d6&backgroundColor%5Bhex%5D=%23efc81b&titleLetterSpace=3&titleLineSpace=1.1&taglineLetterSpace=0&taglineLineSpace=1.1&iconScale=0.8999680487790561&score=0.65614426429118&autoScale=false&hideIcon=false&iconSpace=1&palette%5B%5D=%231a60d6&palette%5B%5D=%23f2f3f2&palette%5B%5D=%23efc81b&palette%5B%5D=%239fc8bf&palette%5B%5D=%23203a5d&keywords%5B%5D=Commerce&keywords%5B%5D=Online&keywords%5B%5D=amazon&keywords%5B%5D=Shopping&color_styles%5B%5D=vibrant)
 
 _Eylül Yalçınkaya_
+
+
+***
+
+1. Shoppertize
+* [Logo 1](https://app.brandmark.io/v2/?name=logo-icon-replacement&iconId=762189&iconColor%5Bhex%5D=%236e361b&title=Shoppertize&tagline=&nthChar=0&titleFamily=Meedori+Sans&titleVariant=300&taglineFamily=Montserrat&taglineVariant=500&titleScale=0.90909090909091&taglineScale=0.90909090909091&titleColor%5Bhex%5D=%23fdbc56&taglineColor%5Bhex%5D=%23fdbc56&backgroundColor%5Bhex%5D=%23f35436&titleLetterSpace=15&titleLineSpace=1.1&taglineLetterSpace=0&taglineLineSpace=1.1&iconScale=1&score=3&autoScale=false&hideIcon=false&palette%5B%5D=%23f35436&palette%5B%5D=%23fdbc56&palette%5B%5D=%236e361b&palette%5B%5D=%237ec3d2&palette%5B%5D=%23ffffff&keywords%5B%5D=Commerce&keywords%5B%5D=Online&keywords%5B%5D=Shopping&keywords%5B%5D=Sales&color_styles%5B%5D=warm&color_styles%5B%5D=neutral&color_styles%5B%5D=vibrant&color_styles%5B%5D=default)
+* [Logo 2](https://app.brandmark.io/v2/?name=logo-icon-replacement&iconId=835290&iconColor%5Bhex%5D=%23fff7ca&title=Shoppertize&tagline=&nthChar=2&titleFamily=Vidaloka&titleVariant=400&taglineFamily=Montserrat&taglineVariant=regular&titleScale=1.3853246380413133&taglineScale=0.90909090909091&titleColor%5Bhex%5D=%23fed142&taglineColor%5Bhex%5D=%23fed142&backgroundColor%5Bhex%5D=%23101010&titleLetterSpace=0&titleLineSpace=1.1&taglineLetterSpace=0&taglineLineSpace=1.1&iconScale=1&score=2.137435399927&autoScale=false&hideIcon=false&palette%5B%5D=%23101010&palette%5B%5D=%23fed142&palette%5B%5D=%23fff7ca&palette%5B%5D=%23f3f3df&palette%5B%5D=%23fbd12d&keywords%5B%5D=Commerce&keywords%5B%5D=Online&keywords%5B%5D=Shopping&keywords%5B%5D=Sales&color_styles%5B%5D=warm&color_styles%5B%5D=neutral&color_styles%5B%5D=vibrant&color_styles%5B%5D=default)
+
+2. marché
+* [Logo](https://app.brandmark.io/v2/?name=logo-icon-replacement&iconId=765812&iconColor%5Bhex%5D=%2377c68f&title=March%C3%A9&tagline=&nthChar=1&titleFamily=Spirax&titleVariant=regular&taglineFamily=Lora&taglineVariant=italic&titleScale=2.322933710559465&taglineScale=1.4285714285714&titleColor%5Bhex%5D=%23cab9c3&taglineColor%5Bhex%5D=%23cab9c3&backgroundColor%5Bhex%5D=%230065b3&titleLetterSpace=0&titleLineSpace=1.1&taglineLetterSpace=0&taglineLineSpace=1.1&iconScale=1&score=2.0862027966853&autoScale=false&hideIcon=false&palette%5B%5D=%230065b3&palette%5B%5D=%23cab9c3&palette%5B%5D=%2377c68f&palette%5B%5D=%23cab9c3&palette%5B%5D=%2352a498&keywords%5B%5D=Commerce&keywords%5B%5D=Online&keywords%5B%5D=Shopping&keywords%5B%5D=Sales&color_styles%5B%5D=warm&color_styles%5B%5D=neutral&color_styles%5B%5D=vibrant&color_styles%5B%5D=default)
+
+3. achats
+* [Logo](https://app.brandmark.io/v2/?name=logo-letter&letter=a&letterColor%5Bhex%5D=%23f3f8f8&letterFamily=Sophia+Right&letterVariant=regular&letterLetterSpace=0&letterScale=5&title=achats&tagline=&titleFamily=Pacifico&titleVariant=regular&taglineFamily=Overpass&taglineVariant=100italic&titleScale=2.6512080841452645&taglineScale=1.6666666666667&titleColor%5Bhex%5D=%23f3f8f8&taglineColor%5Bhex%5D=%23f3f8f8&backgroundColor%5Bhex%5D=%23252528&titleLetterSpace=0&titleLineSpace=1.1&taglineLetterSpace=0&taglineLineSpace=1.1&score=0.7&autoScale=false&hideIcon=false&palette%5B%5D=%23252528&palette%5B%5D=%23f3f8f8&palette%5B%5D=%23f3f8f8&palette%5B%5D=%2381837f&palette%5B%5D=%23944eab&palette%5B%5D=%23cfcece&keywords%5B%5D=Commerce&keywords%5B%5D=Online&keywords%5B%5D=Shopping&keywords%5B%5D=Sales&color_styles%5B%5D=warm&color_styles%5B%5D=neutral&color_styles%5B%5D=vibrant&color_styles%5B%5D=default)
+
+_Emre Girgin_
+
+***
+
