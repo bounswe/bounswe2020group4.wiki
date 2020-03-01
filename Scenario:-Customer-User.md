@@ -24,7 +24,10 @@ Selim, age 22, a university student living in Istanbul. He studies Fashion Desig
 * 1.2.1.3.5 System shall sort products by number of comments.
 
 ### Mock-up
+Selim opens the main page and logs in. <br>
 
+![Login and Sign Up](https://i.ibb.co/LRW60Gp/login.png)
+***
 Selim realizes the notifications. <br>
 ![Login and Sign Up](https://i.ibb.co/vkDBxg6/Ekran-G-r-nt-s-30.png)
 ***
