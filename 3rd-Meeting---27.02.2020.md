@@ -46,7 +46,7 @@
 |3|Eylül Yalçınkaya|Creating this week’s meeting notes|28.02.2020 Friday @23.59|27.02.2020 Thursday @16.00|
 |4|Eylül Yalçınkaya|Fixing the communication plan|28.02.2020 Friday @23.59|28.02.2020 Friday @14.00|
 |5|Ali Berke Özdemir|Creating next week’s meeting agenda|04.03.2020 Wednesday @23.59|Not completed yet|
-|6|Berkay Alkan, Muhammed Olcayto Türker|Creating a scenario with a customer and web application|01.03.2020 Sunday @23.59|Not completed yet|
+|6|Berkay Alkan, Muhammed Olcayto Türker|Creating a scenario with a customer and web application|01.03.2020 Sunday @23.59|01.03.2020 Sunday @23.55|
 |7|Emre Girgin, Salih Kasım Benli|Creating a scenario with a vendor and web application|01.03.2020 Sunday @23.59|29.02.2020 Saturday @2:00 PM|
 |8|Katariina Korolainen, Mehmet Erdinç Oğuz|Creating a scenario with a guest and mobile application|01.03.2020 Sunday @23.59|Not completed yet|
 |9|Ali Berke Özdemir, Koray Çetin|Asking questions on requirements to the customer|02.03.2020 Monday @23.59|Not completed yet|
