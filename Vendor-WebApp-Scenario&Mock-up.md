@@ -32,21 +32,20 @@ Since he brought the products from China in batches, sometimes he struggles with
 
 ### Mock-up
 
-Ahmet logs in to the platform.
+Ahmet logs in to the platform. <br>
 ![Login and Sign Up](https://i.ibb.co/WpNwDzW/1-login.png)
 ***
-
-To see his products, click to _Your Products_ link on the header.
+To see his products, click to _Your Products_ link on the header. <br>
 ![Dashboard](https://i.ibb.co/zJyfx86/2Page-22.png)
 ***
-Ahmet observes the orders. He can cancel or confirm an order on this page.
+Ahmet observes the orders. He can cancel or confirm an order on this page. <br>
 ![Vendor's Order Page](https://i.ibb.co/sJX6YLx/3Page-3.png)
 ***
-Ahmet can disable a product which is out of stock.
+Ahmet can disable a product which is out of stock. <br>
 ![Particular Product Page - Disable](https://i.ibb.co/gmHypns/4-product-page.png)
 ***
-Ahmet can re-enable a product.
+Ahmet can re-enable a product. <br>
 ![Particular Product Page - Enable](https://i.ibb.co/sFX1sJz/5product-enable.png)
 ***
-When Ahmet re-enables a product, the customers who added that product to his favorite list, got notified.
+When Ahmet re-enables a product, the customers who added that product to his favorite list, got notified. <br>
 ![Customer Notification](https://i.ibb.co/NVyBJ4K/6customer-notification.png)
