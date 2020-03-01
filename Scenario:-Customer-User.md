@@ -22,3 +22,9 @@ Selim, age 22, a university student living in Istanbul. He studies Fashion Desig
 * 1.2.4.1 Customers shall be able to create private lists that they can name, edit, delete, add products to, e.g. to keep track of changes in their price.
 * 1.2.1.3.6 System shall sort products by rating.
 * 1.2.1.3.5 System shall sort products by number of comments.
+
+### Mock-up
+
+Selim realizes the notifications. <br>
+![Login and Sign Up](https://i.ibb.co/vkDBxg6/Ekran-G-r-nt-s-30.png)
+***
