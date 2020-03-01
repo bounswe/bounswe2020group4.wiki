@@ -33,6 +33,14 @@ Selim realizes the notifications. <br>
 ![Login and Sign Up](https://i.ibb.co/vkDBxg6/Ekran-G-r-nt-s-30.png)
 ***
 
+Selim clicks to notification and his wishlist is opened. <br>
+![Login and Sign Up](https://i.ibb.co/w0tZy1p/wishlist.png)
+***
+
 Product Page <br>
 ![Login and Sign Up](https://i.ibb.co/rvtdn1c/Ekran-G-r-nt-s-35.png)
+***
+
+Selim writes his card information and address to complete his purchase. <br>
+![Login and Sign Up](https://i.ibb.co/G93NbbC/deme.png)
 ***
