@@ -141,13 +141,20 @@
 </details>
 
 <details>
-<summary><strong> 2.3 Security and Privacy </strong></summary>
+<summary><strong> 2.3 Privacy </strong></summary>
 
 * **2.3.1** System shall follow rules defined by [GPDR](https://gdpr-info.eu) and [KVKK](https://kvkk.gov.tr). 
 * **2.3.2** The personal information, contact information, copyrighted contents, license issues and everything related to these paradigms should be respected and considered.
 
 </details>
 
+<details>
+<summary><strong> 2.4 Security </strong></summary>
+
+* **2.4.1** User passwords should be encrypted before stored in the database.
+* **2.4.2** Users should be sent a verification mail when they want to change their passwords. Until the users click the link in the mail, their passwords should not be changed. 
+
+</details>
 
 
 **Extracting** <br>
