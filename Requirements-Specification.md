@@ -19,11 +19,25 @@
 
 * **1.1.1 User Types**
     * **1.1.1.1 Customer**
-        * **1.1.1.1.1** Customers shall be able to create their own wishlist.
-        * **1.1.1.1.2** Customers shall be able to keep track of their orders.
+        * **1.1.1.1.1** Customers shall be able to create their own wish-list.
+        * **1.1.1.1.2** Customers shall be able to keep track of their orders via the orders page.
+        * **1.1.1.1.3** Customers shall be able to search for products.
+        * **1.1.1.1.4** Customers shall be able to filter searched products based on average customer review, brand, vendor, and price range
+        * **1.1.1.1.5** Customers shall be able to sort searched products based on best-selling, latest arrival time,  price, average customer review, number of comments, and rating.
+        * **1.1.1.1.6** Customers shall be able to comment on products.
+        * **1.1.1.1.7** Customers shall be able to rate products.
+        * **1.1.1.1.8** Customers shall be able to add products to their cart.
+        * **1.1.1.1.9** Customers shall be able to cancel their active orders in the orders page.
+        * **1.1.1.1.10** Customers shall be able to return the delivered orders in the orders page.
+        * **1.1.1.1.11** Customers shall be able to see total amount of money they spent on the platform.
+        * **1.1.1.1.12** Customers shall be able to choose notified if the price of a chosen product changes.
+        * **1.1.1.1.13** Customers shall be able to choose notified if a product that is out of stock is available again.
+        * **1.1.1.1.14** Customers shall be notified when the order is delivered.
     * **1.1.1.2 Vendor**
-        * **1.1.1.2.1** Vendors shall be able to keep track of their orders.
+        * **1.1.1.2.1** Vendors shall be able to keep track of their orders via the orders page.
         * **1.1.1.2.2** Vendors shall specify their store location through Google Maps.
+        * **1.1.1.2.3** Vendors shall be able to cancel an order which is in the order processing stage.
+        * **1.1.1.2.4** Vendors shall be notified if an order is canceled.
     * **1.1.1.3 Guest User**
         * **1.1.1.3.1** Guests shall be able to search for products.
         * **1.1.1.3.2** Guests shall be able to view the prices.
