@@ -4,7 +4,7 @@
 * **Guest user:** A non-logged in user with the ability to search, display and read comments on products.
 * **Notification:** Message sent by the platform to notify users of an event. (i.e. item price changes, direct messages, etc.)
 * **Order processing stage:** Time-frame between a customer ordering product and them receiving it.
-* **Orders Page:** A special page that allows customers to track their orders and interact with their orders.(i.e cancel an order, message a vendor, etc.)
+* **Orders Page:** A special page for customers and vendors. Customers can track their orders and interact with their orders in this page(i.e cancel an order, message a vendor, etc.). Vendors can also track the orders made for their products and cancel the orders in case of a problem(such as stock issues). 
 * **Platform:** The software product as a whole.
 * **Product:** Each of the items that are available for sale via the platform.
 * **User:** People that interact with the platform.
