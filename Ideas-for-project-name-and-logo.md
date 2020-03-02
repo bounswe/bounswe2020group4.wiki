@@ -29,3 +29,13 @@ _Emre Girgin_
 
 ***
 
+1. VendorDock
+* [Logo](https://www.brandbucket.com/names/vendordock?rfsn=1439767.ab0c62)
+2. BuyFlex
+* [Logo](https://app.brandmark.io/v2/?name=logo-color&color1%5Bhex%5D=%23685858&color2%5Bhex%5D=%23746262&color3%5Bhex%5D=%237f6a6a&color4%5Bhex%5D=%238b7474&title=BuyFlex&titleSplit%5B%5D=buy&titleSplit%5B%5D=Flex&tagline=&titleFamily=Raleway%20Medium%20Alt1&titleVariant=500&taglineFamily=Raleway&taglineVariant=600italic&titleScale=1.9648212360297426&taglineScale=1.4285714285714&titleColor%5Bhex%5D=%23ffffff&taglineColor%5Bhex%5D=%23ffffff&backgroundColor%5Bhex%5D=%23a69797&titleLetterSpace=0&titleLineSpace=1.1&taglineLetterSpace=10&taglineLineSpace=1.1&iconScale=1&score=3&autoScale=false&nth1=3&nth2=0&nth3=0&nth4=7&palette%5B%5D=%23e5dbd8&palette%5B%5D=%23685858&palette%5B%5D=%23746262&palette%5B%5D=%237f6a6a&palette%5B%5D=%238b7474&keywords=buy%20express)
+3. CyBuy
+* [Logo](https://hatchful.shopify.com/onboarding/select-logo)
+4. Thingful
+* [Logo](https://hatchful.shopify.com/onboarding/select-logo)
+
+_Berke Özdemir_
