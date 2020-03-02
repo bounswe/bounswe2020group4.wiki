@@ -21,6 +21,7 @@
 * [Berke Özdemir](https://github.com/bounswe/bounswe2020group4/wiki/Berke-%C3%96zdemir)
 * [Katariina Korolainen](https://github.com/bounswe/bounswe2020group4/wiki/Katariina-Korolainen)
 * [Berkay Alkan](https://github.com/bounswe/bounswe2020group4/wiki/Berkay-Alkan)
+* [M. Olcayto Türker](https://github.com/bounswe/bounswe2020group4/wiki/M.Olcayto-T%C3%BCrker)
 
 ***
 
