@@ -86,7 +86,6 @@
 * **1.2.3 Interface**
     * **1.2.3.1** System shall have categories for discovering new products.
     * **1.2.3.2** System interface language shall be English. 
-    * **1.2.3.3** System shall support Turkish characters. 
 
 * **1.2.4 Product**
     * **1.2.4.1** Customers shall be able to create private lists that they can name, edit, delete, add products to, e.g. to keep track of the items' prices.
@@ -122,13 +121,14 @@
 
 ## 2. Nonfunctional Requirements
 <details>
-<summary><strong> 2.1 Availability and Accessibility </strong></summary>
+<summary><strong> 2.1 Availability </strong></summary>
 
 * **2.1.1** There shall be a web application and native Android/iOS applications. 
 * **2.1.2** The mobile app should not be a PWA or hybrid application like Angular & Ionic combination or Cordova.
-* **2.1.3** Deployable to a configurable server, Amazon EC2 or Digital Ocean.
+* **2.1.3** Platform shall be deployable to a configurable server, Amazon EC2 or Digital Ocean.
 * **2.1.4** Platform shall be [Dockerized](https://en.wikipedia.org/wiki/Docker_(software)).
 * **2.1.5** Open-source software with appropriate use permissions shall be used, as long as it is properly attributed and documented, and unless otherwise specified.
+* **2.1.6** System shall support Turkish characters. 
 
 </details>
 
