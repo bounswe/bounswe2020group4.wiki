@@ -48,7 +48,7 @@
 |5|Ali Berke Özdemir|Creating next week’s meeting agenda|04.03.2020 Wednesday @23.59|Not completed yet|
 |6|Berkay Alkan, Muhammed Olcayto Türker|Creating a scenario with a customer and web application|01.03.2020 Sunday @23.59|01.03.2020 Sunday @23.55|
 |7|Emre Girgin, Salih Kasım Benli|Creating a scenario with a vendor and web application|01.03.2020 Sunday @23.59|29.02.2020 Saturday @2:00 PM|
-|8|Katariina Korolainen, Mehmet Erdinç Oğuz|Creating a scenario with a guest and mobile application|01.03.2020 Sunday @23.59|Not completed yet|
+|8|Katariina Korolainen, Mehmet Erdinç Oğuz|Creating a scenario with a guest and mobile application|01.03.2020 Sunday @23.59|01.03.2020 Sunday @23.55|
 |9|Ali Berke Özdemir, Koray Çetin|Asking questions on requirements to the customer|02.03.2020 Monday @23.59|Not completed yet|
 |10|Everyone|Brainstorming on project name and logo| 29.02.2020 Saturday @23.59|Not completed yet|
 |11|Everyone|Writing questions on requirements| 29.02.2020 Saturday @23.59|Not completed yet|
