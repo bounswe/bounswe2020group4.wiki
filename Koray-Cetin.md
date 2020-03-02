@@ -5,6 +5,7 @@ Computer Engineering Student at Boğaziçi University
 
 ## Experience
 Part-Time Web Developer at Insider. January 2020 - Current
+
 Back-end Developer at Sociable - March 2019 - December 2019
 
 ## Links
