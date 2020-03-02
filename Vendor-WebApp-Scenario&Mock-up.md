@@ -1,16 +1,16 @@
 ### User and Persona
 
-Ahmet Yılmaz 35 years old. He is selling products on e-commerce platforms that he brought from China. He does this job as a second job. He is a teacher instead. He is willing to make an e-commerce job as the main focus if he finds out a platform that provides him a good product management options.
+Ahmet Yılmaz 35 years old. He is selling products that he brought from China on e-commerce platforms. He does this job as a second job. He is a teacher instead. He is willing to make an e-commerce job as the main focus if he finds a platform that provides him good options fot product management.
 
 ### User Story
 
-Since he brought the products from China in batches, sometimes he struggles with some products that are out of stock. Thus, he wants to cancel to orders of those products and confirm the others. Also, he wants to communicate with both admins and his customers. 
+Since he brought the products from China in batches, sometimes he struggles with some products that are out of stock. Thus, he wants to cancel orders of those products and confirm the others. Also, he wants to communicate with both admins and his customers. 
 
 ### Preconditions
 
-* Ahmet thought that this platform is a good one and already signed up.
+* Ahmet thought that this platform is a good one and have already signed up.
 * He is selling five different products so far.
-* Two of the products have gone out of stocks. However, the other three are available right now.
+* Two of the products have gone out of stock. However, the other three are available right now.
 
 
 ### Goals
@@ -21,31 +21,31 @@ Since he brought the products from China in batches, sometimes he struggles with
 
 ### Acceptance Criteria
 
-* Ahmet logged in using the web browser. (2.1.1)
-* Ahmet checked his new orders. (1.1.5.2.1)
-* He realized that one of the orders is out of stock.
-* He cancels that order. (1.1.5.2.4)
-* He disabled that product. (1.1.5.2.6)
-* He re-enables the products which their new batches arrived. (eg. back in stock again) (1.1.5.2.6)
-* If a customer chose to be notified when this product gets available, that customer is notified. (1.1.6.2) 
-* He confirms the orders of the products available. (1.1.5.2.0)
+1. Ahmet logged in using the web browser. (2.1.1)
+2. Ahmet checked his new orders. (1.1.5.2.1)
+3. He realized that one of the orders is out of stock.
+4. He cancels that order. (1.1.5.2.4)
+5. He disabled that product. (1.1.5.2.6)
+6. He re-enables the products which their new batches arrived (eg. back in stock again). (1.1.5.2.6)
+7. If a customer chose to be notified when this product gets available, that customer is notified. (1.1.6.2) 
+8. He confirms the orders of the products available. (1.1.5.2.0)
 
 ### Mock-up
 
-Ahmet logs in to the platform. <br>
+1. Ahmet logs in to the platform. <br>
 ![Login and Sign Up](https://i.ibb.co/WpNwDzW/1-login.png)
 ***
-To see his products, click to _Your Products_ link on the header. <br>
+2. To see his products, Ahmet clicks _Your Products_ link on the header. <br>
 ![Dashboard](https://i.ibb.co/zJyfx86/2Page-22.png)
 ***
-Ahmet observes the orders. He can cancel or confirm an order on this page. <br>
+3. Ahmet observes the orders. He can cancel or confirm an order on this page. <br>
 ![Vendor's Order Page](https://i.ibb.co/sJX6YLx/3Page-3.png)
 ***
-Ahmet can disable a product which is out of stock. <br>
+4. Ahmet can disable a product which is out of stock. <br>
 ![Particular Product Page - Disable](https://i.ibb.co/gmHypns/4-product-page.png)
 ***
-Ahmet can re-enable a product. <br>
+5. Ahmet can re-enable a product. <br>
 ![Particular Product Page - Enable](https://i.ibb.co/sFX1sJz/5product-enable.png)
 ***
-When Ahmet re-enables a product, the customers who added that product to his favorite list, got notified. <br>
+6. When Ahmet re-enables a product, the customers who added that product to his favorite list, gets notified. <br>
 ![Customer Notification](https://i.ibb.co/NVyBJ4K/6customer-notification.png)
