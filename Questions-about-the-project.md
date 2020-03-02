@@ -20,3 +20,21 @@ _Mehmet Erdinç Oğuz_
 * Can vendors buy products like a customer, using the same account ?
 
 _Emre Girgin_
+
+* Are we going to have a complete product at the end of the course? ( i.e complete with a working backend, web and mobile front-ends)
+* How are we going to simulate an order leaving the vendor and arriving to a customer?
+* Are we going to have an active sign-up mechanism for new users?
+* What kind of information do we require from each type of user upon sign-up?
+* Does the customer have anything in mind for the UI? (i.e How do we decide how the project will look?)
+* Do customers, vendor, admins and guest users each have different interfaces?
+* Can all types of users access the platform from any of our software products? (i.e Can an admin log on from the mobile app?)
+* Is the customer going to specify implementation details at any point or are we free as long as the specified requirements are met?
+* Is it possible for customers to perform combinations of search, filter and sort operations? (i.e filter by criteria A and B, then sort by Y)
+* How do we notify our users? ( through the app, push notification, email etc)
+* Can a customer buy different products with only one purchase? / Can a customer buy products from different vendors with only one purchase? ( do we have a cart system? do we also have a cart page for our customers?)
+* Are we going to have an active payment system working with real money or are we going to simulate payments somehow? How secure does it have to be?
+* Is the communication between different user types specified in the requirements ( admin-vendor, user-vendor) in real time or delayed?
+* Do admins have access to all the information in the website? (communication between users and vendors, users' wishlists etc)
+
+_Berke Özdemir_
+
