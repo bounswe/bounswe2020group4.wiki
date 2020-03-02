@@ -1,6 +1,6 @@
 ### User and Persona
 
-Ahmet Yılmaz 35 years old. He is selling products that he brought from China on e-commerce platforms. He does this job as a second job. He is a teacher instead. He is willing to make an e-commerce job as the main focus if he finds a platform that provides him good options fot product management.
+Ahmet Yılmaz 35 years old. He is selling products that he brought from China on e-commerce platforms. He does this job as a second job. He is a teacher instead. He is willing to make an e-commerce job as the main focus if he finds a platform that provides him good options for product management.
 
 ### User Story
 
