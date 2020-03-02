@@ -4,7 +4,7 @@ Ahmet Yılmaz 35 years old. He is selling products that he brought from China on
 
 ### User Story
 
-Since he brought the products from China in batches, sometimes he struggles with some products that are out of stock. Thus, he wants to cancel orders of those products and confirm the others. Also, he wants to communicate with both admins and his customers. 
+Since he brought the products from China in batches, sometimes he struggles with some products that are out of stock. Thus, he wants to cancel the orders of those products and confirm the others. Also, he wants to communicate with both admins and his customers. 
 
 ### Preconditions
 
@@ -22,13 +22,13 @@ Since he brought the products from China in batches, sometimes he struggles with
 ### Acceptance Criteria
 
 1. Ahmet logged in using the web browser. (2.1.1)
-2. Ahmet checked his new orders. (1.1.5.2.1)
+2. Ahmet checked his new orders. (1.2.5.2.1)
 3. He realized that one of the orders is out of stock.
-4. He cancels that order. (1.1.5.2.4)
-5. He disabled that product. (1.1.5.2.6)
-6. He re-enables the products which their new batches arrived (eg. back in stock again). (1.1.5.2.6)
-7. If a customer chose to be notified when this product gets available, that customer is notified. (1.1.6.2) 
-8. He confirms the orders of the products available. (1.1.5.2.0)
+4. He cancels that order. (1.2.5.2.4)
+5. He disabled that product. (1.2.5.2.6)
+6. He re-enables the products which their new batches arrived (eg. back in stock again). (1.2.5.2.6)
+7. If a customer chose to be notified when this product gets available, that customer is notified. (1.2.6.2) 
+8. He confirms the orders of the products available. (1.2.5.2.0)
 
 ### Mock-up
 
