@@ -1,5 +1,5 @@
 #  Glossary
-
+* **Cart**: A functionality for customer users that enables them to save the products they want to buy. The customers can then order the products saved in the cart to buy them all at once.
 * **Customer**: A logged-in user with the special privileges of creating wish-lists, ordering products and tracking orders.
 * **Guest user:** A non-logged in user with the ability to search, display and read comments on products.
 * **Notification:** Message sent by the platform to notify users of an event. (i.e. item price changes, direct messages, etc.)
