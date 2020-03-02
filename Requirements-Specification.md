@@ -19,25 +19,11 @@
 
 * **1.1.1 User Types**
     * **1.1.1.1 Customer**
-        * **1.1.1.1.1** Customers shall be able to create their own wish-list.
-        * **1.1.1.1.2** Customers shall be able to keep track of their orders via the orders page.
-        * **1.1.1.1.3** Customers shall be able to search for products.
-        * **1.1.1.1.4** Customers shall be able to filter searched products based on average customer review, brand, vendor, and price range
-        * **1.1.1.1.5** Customers shall be able to sort searched products based on best-selling, latest arrival time,  price, average customer review, number of comments, and rating.
-        * **1.1.1.1.6** Customers shall be able to comment on products.
-        * **1.1.1.1.7** Customers shall be able to rate products.
-        * **1.1.1.1.8** Customers shall be able to add products to their cart.
-        * **1.1.1.1.9** Customers shall be able to cancel their active orders in the orders page.
-        * **1.1.1.1.10** Customers shall be able to return the delivered orders in the orders page.
-        * **1.1.1.1.11** Customers shall be able to see total amount of money they spent on the platform.
-        * **1.1.1.1.12** Customers shall be able to choose notified if the price of a chosen product changes.
-        * **1.1.1.1.13** Customers shall be able to choose notified if a product that is out of stock is available again.
-        * **1.1.1.1.14** Customers shall be notified when the order is delivered.
+        * **1.1.1.1.1** Customers shall be able to create their own wishlist.
+        * **1.1.1.1.2** Customers shall be able to keep track of their orders.
     * **1.1.1.2 Vendor**
-        * **1.1.1.2.1** Vendors shall be able to keep track of their orders via the orders page.
+        * **1.1.1.2.1** Vendors shall be able to keep track of their orders.
         * **1.1.1.2.2** Vendors shall specify their store location through Google Maps.
-        * **1.1.1.2.3** Vendors shall be able to cancel an order which is in the order processing stage.
-        * **1.1.1.2.4** Vendors shall be notified if an order is canceled.
     * **1.1.1.3 Guest User**
         * **1.1.1.3.1** Guests shall be able to search for products.
         * **1.1.1.3.2** Guests shall be able to view the prices.
@@ -46,14 +32,14 @@
         * **1.1.1.4.1** Admins shall be able to ban customers or vendors.
 
 * **1.1.2 Social Interactions**
-    * **1.1.2.1** Users shall message with vendors directly. 
+    * **1.1.2.1** Customer users shall message with vendors directly. 
     * **1.1.2.2** Vendors shall be able to communicate with platform admins about a certain product/order.
 
 * **1.1.3 Sign up**
-    * **1.1.3.1** Users shall provide data according to their user type(vendor or customer).
+    * **1.1.3.1** Customer and vendor users shall provide data according to their user type.
     * **1.1.3.2** E-mail addresses should be unique.
     * **1.1.3.3** User passwords should be in the specified form.
-    * **1.1.3.4** Using google account for signing up/in shall be a plus.
+    * **1.1.3.4** Using Google account for signing up/in shall be a plus.
     * **1.1.3.5** During registration, the email address should be verified.
 
 </details>
@@ -62,7 +48,7 @@
 
 * **1.2.1 Search**
     * **1.2.1.1 Searching Mechanism**
-        * **1.2.1.1.1** Searching products shall utilize all information available in product pages & vendor profiles.
+        * **1.2.1.1.1** Searching products shall utilize all information available in product pages & vendor profiles, such as names, features and ratings.
         * **1.2.1.1.2** Searching Mechanism shall include semantic search (search for similar products).
     * **1.2.1.2 Filtering Mechanism**
         * **1.2.1.2.1** Products shall be filtered by average customer review.
@@ -79,9 +65,9 @@
         * **1.2.1.3.6** System shall sort products by rating.
 
 * **1.2.2 Interactions**
-    * **1.2.2.1** Users shall comment on products.  
-    * **1.2.2.2** Users shall rate products.
-    * **1.2.2.3** Users shall message with vendors directly.
+    * **1.2.2.1** Customer users shall be able to comment on products.  
+    * **1.2.2.2** Customer users shall be able to rate products.
+    * **1.2.2.3** Customers and admins shall message with vendors directly.
 
 * **1.2.3 Interface**
     * **1.2.3.1** System shall have categories for discovering new products.
@@ -89,29 +75,30 @@
     * **1.2.3.3** System shall support Turkish characters. 
 
 * **1.2.4 Product**
-    * **1.2.4.1** Customers shall be able to create private lists that they can name, edit, delete, add products to, e.g. to keep track of changes in their price.
+    * **1.2.4.1** Customers shall be able to create private lists that they can name, edit, delete, add products to, e.g. to keep track of the items' prices.
     * **1.2.4.2** When the same product is sold by different vendors, product data shall be distinguished.
 
 * **1.2.5 Order Process** 
     * **1.2.5.1 User's Orders Page**
-        * **1.2.5.1.1** Orders shall be seen as either active(not yet delivered) or completed(delivered).
+        * **1.2.5.1.1** Orders shall be seen as either active (not yet delivered) or completed (delivered).
         * **1.2.5.1.2** For both active or completed cases, there shall be product information, order date, product price, cargo information, and delivery date.
         * **1.2.5.1.3** There shall be options for canceling active orders or returning completed ones.
         * **1.2.5.1.4** For each case(active, canceled, completed, returned), the total amount of money spent shall be available.
     * **1.2.5.2 Vendor's Orders Page**
         * **1.2.5.2.0** Vendors shall be able to confirm an order.
-        * **1.2.5.2.1** Orders shall be seen as either active(not yet delivered) or completed(delivered).
+        * **1.2.5.2.1** Orders shall be seen as either active (not yet delivered) or completed (delivered).
         * **1.2.5.2.2** For both active or completed cases, there shall be product information, order date, product price, cargo information, and delivery date.  
         * **1.2.5.2.3** Vendors shall be able to communicate with platform admins about a certain product/order.
-        * **1.2.5.2.4** Vendors shall be able to cancel an order(e.g. if out of stock) during _order processing stage_.
+        * **1.2.5.2.4** Vendors shall be able to cancel an order (e.g. if out of stock) during order processing stage.
         * **1.2.5.2.5** Vendors shall be able to see all orders and the total earnings.
-        * **1.2.5.2.6** Vendors shall be able to disable and re-enable new orders for a product(e.g. if out of stock).
+        * **1.2.5.2.6** Vendors shall be able to disable and re-enable new orders for a product (e.g. if out of stock).
 
 * **1.2.6 Notifications**
     * **1.2.6.1** Customers shall be able to choose notified if the price of a chosen product changes.
     * **1.2.6.2** Customers shall be able to choose notified if a product that is out of stock is available again.
     * **1.2.6.3** Customers shall be notified when the order is delivered.
     * **1.2.6.4** Vendors shall be notified if an order is canceled.
+
 * **1.2.7 Recommendation**
     * **1.2.7.1** The platform shall recommend certain products to the users based on their interactions on the platform.  
 
