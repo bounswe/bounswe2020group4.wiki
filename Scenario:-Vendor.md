@@ -22,7 +22,7 @@ Since he brought the products from China in batches, sometimes he struggles with
 ### Acceptance Criteria
 
 1. Ahmet logged in using the web browser. (2.1.1)
-2. Ahmet checked his new orders. (1.2.5.2.1)
+2. Ahmet checked his new orders. (1.1.1.2.1)
 3. He realized that one of the orders is out of stock.
 4. He cancels that order. (1.2.5.2.4)
 5. He disabled that product. (1.2.5.2.6)
