@@ -1,6 +1,6 @@
-###  [Home](https://github.com/bounswe/bounswe2020group4/wiki)
+### :house: [Home](https://github.com/bounswe/bounswe2020group4/wiki)
 * [Labels Guide](https://github.com/bounswe/bounswe2020group4/wiki/Labels-Guide)
-### The Project
+### :computer: The Project
 * [Requirements Specification](https://github.com/bounswe/bounswe2020group4/wiki/Requirements-Specification)
 * [Project Description](https://github.com/bounswe/bounswe2020group4/blob/master/CMPE352_Spring20192020_ECommercePlatform.pdf)
 * [Logo and project name ideas](https://github.com/bounswe/bounswe2020group4/wiki/Ideas-for-project-name-and-logo)
@@ -11,7 +11,7 @@
 
 ***
 
-###  Group Members
+### :busts_in_silhouette: Group Members
 * [Burak Çuhadar](https://github.com/bounswe/bounswe2020group4/wiki/Burak-%C3%87uhadar)
 * [Mehmet Erdinç Oğuz](https://github.com/bounswe/bounswe2020group4/wiki/Mehmet-Erdinç-Oğuz)
 * [Koray Cetin](https://github.com/bounswe/bounswe2020group4/wiki/Koray-Cetin)
@@ -25,7 +25,7 @@
 
 ***
 
-### Research
+### :microscope: Research
 * [Favourite GitHub Repos](https://github.com/bounswe/bounswe2020group4/wiki/Favourite-GitHub-Repos)
 * [Git Tutorial](https://github.com/bounswe/bounswe2020group4/wiki/Git-Tutorial)
 * [W3C Standards](https://github.com/bounswe/bounswe2020group4/wiki/W3C-Standards)
@@ -33,12 +33,12 @@
 
 ***
 
-### Meeting Notes
-* [3<sup>rd</sup> Meeting - 27.02.2020](https://github.com/bounswe/bounswe2020group4/wiki/3rd-Meeting---27.02.2020)
-* [2<sup>nd</sup> Meeting - 20.02.2020](https://github.com/bounswe/bounswe2020group4/wiki/2nd-Meeting---20.02.2020)
+### :scroll: Meeting Notes
 * [1<sup>st</sup> Meeting - 14.02.2020](https://github.com/bounswe/bounswe2020group4/wiki/Meeting-Notes-%231-(14.02.2020))
+* [2<sup>nd</sup> Meeting - 20.02.2020](https://github.com/bounswe/bounswe2020group4/wiki/2nd-Meeting---20.02.2020)
+* [3<sup>rd</sup> Meeting - 27.02.2020](https://github.com/bounswe/bounswe2020group4/wiki/3rd-Meeting---27.02.2020)
 
 ***
 
-### [Communication Plan](https://github.com/bounswe/bounswe2020group4/wiki/Communication-Plan)
-### [Questions about the project](https://github.com/bounswe/bounswe2020group4/wiki/Questions-about-the-project)
+### :phone: [Communication Plan](https://github.com/bounswe/bounswe2020group4/wiki/Communication-Plan)
+### :question: [Questions about the project](https://github.com/bounswe/bounswe2020group4/wiki/Questions-about-the-project)
