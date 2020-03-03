@@ -39,3 +39,11 @@ _Emre Girgin_
 * [Logo](https://hatchful.shopify.com/onboarding/select-logo)
 
 _Berke Özdemir_
+
+***
+
+1. ALBUY
+* [Logo1](https://app.brandmark.io/v2/?name=logo-horizontal-icon&iconId=726237&iconColor%5Bhex%5D=%23d6d7d8&title=ALBUY&tagline=anything+you+want+&titleFamily=Phenomena&titleVariant=700&taglineFamily=Fira+Sans+Condensed&taglineVariant=300&titleScale=2&taglineScale=0.94736842105263&titleColor%5Bhex%5D=%23ffffff&taglineColor%5Bhex%5D=%23ffffff&backgroundColor%5Bhex%5D=%23939598&titleLetterSpace=25&titleLineSpace=1.1&taglineLetterSpace=0&taglineLineSpace=1.1&iconScale=1.0825263157894733&score=2.0876173645893&autoScale=false&hideIcon=false&iconSpace=1&palette%5B%5D=%23939598&palette%5B%5D=%23ffffff&palette%5B%5D=%23d6d7d8&palette%5B%5D=%23ffffff&palette%5B%5D=%23ffffff&palette%5B%5D=%23ead8d1&keywords%5B%5D=Commerce&keywords%5B%5D=Online&keywords%5B%5D=amazon&keywords%5B%5D=Shopping&color_styles%5B%5D=vibrant&color_styles%5B%5D=default&color_styles%5B%5D=warm&color_styles%5B%5D=neutral)
+* [Logo2](https://app.brandmark.io/v2/?name=logo-horizontal-icon&iconId=1511904&iconColor%5Bhex%5D=%23a5e3de&title=ALBUY&tagline=anything+you+wish+&titleFamily=Comfortaa+Bold+Alt2&titleVariant=700&taglineFamily=Raleway&taglineVariant=600&titleScale=2&taglineScale=0.94736842105263&titleColor%5Bhex%5D=%23623b1a&taglineColor%5Bhex%5D=%23623b1a&backgroundColor%5Bhex%5D=%2300bcd5&titleLetterSpace=4&titleLineSpace=1.1&taglineLetterSpace=0&taglineLineSpace=1.1&iconScale=1.135973684210526&score=1.7677404915334&autoScale=false&hideIcon=true&iconSpace=1&palette%5B%5D=%2300bcd5&palette%5B%5D=%23623b1a&palette%5B%5D=%23a5e3de&palette%5B%5D=%23b5745e&palette%5B%5D=%23ffc774&keywords%5B%5D=Commerce&keywords%5B%5D=Online&keywords%5B%5D=amazon&keywords%5B%5D=Shopping&color_styles%5B%5D=vibrant&color_styles%5B%5D=default&color_styles%5B%5D=warm&color_styles%5B%5D=neutral)
+
+_Çağrı Çiftçi_
