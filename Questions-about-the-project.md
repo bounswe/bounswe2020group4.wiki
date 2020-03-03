@@ -17,7 +17,8 @@ _Burak Çuhadar_
 _Mehmet Erdinç Oğuz_
 
 * Do we able to change the requirements as the project goes on?
-* Can vendors buy products like a customer, using the same account ?
+* Can vendors buy products like a customer, using the ss? (i.e filter by criteria A and B, then sort by Y)
+How do we notify our users? ( through the app, push notification, email etc)ame account ?
 
 _Emre Girgin_
 
@@ -40,6 +41,6 @@ _Berke Özdemir_
 
 * In which ways a customer can buy a product? Is cash on delivery supported? 
 * Will the vendors apply campaigns or discounts sometimes?
-* There are tasks that done individually and needs review, what do you suggest for reviewing? Should we do review to the tasks? Should we assign them to a specific person for each task?
+* There are tasks that done individually and needs review, what do you suggest for reviewing? Should we do reviews to the tasks? Should we assign them to a specific person for each task?
 
 _Koray Cetin_
