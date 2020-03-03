@@ -38,3 +38,8 @@ _Emre Girgin_
 
 _Berke Özdemir_
 
+* In which ways a customer can buy a product? Is cash on delivery supported? 
+* Will the vendors apply campaigns or discounts sometimes?
+* There are tasks that done individually and needs review, what do you suggest for reviewing? Should we do review to the tasks? Should we assign them to a specific person for each task?
+
+_Koray Cetin_
