@@ -47,5 +47,12 @@ or similar(but not the same) products from any vendor?
 - It doesn't make sense to recommend a product to a user after a purchase.
 - In registration, user must approve that his/her interactions in the site may be used for him/her to provide a better user experience.
 
+5. Do we able to change the requirements as the project goes on?
+- It's nice not to change the requirements, but it's nearly impossible not to change them. Customer might forget to say something, developers might forget to ask some questions or customer might change her/his mind etc.
 
+6. How do we notify our users? ( through the app, push notification, email etc)
+- Push notification is a must. User must be informed after a purchase via e-mail. If the user choose to be informed by e-mail after a discount of a product, then she/he can be informed by e-mail.
+
+7. Is it possible for customers to perform combinations of search, filter and sort operations? (i.e filter by criteria A and B, then sort by Y)
+- Products must be filtered by product type (hat etc.) and must be 
 
