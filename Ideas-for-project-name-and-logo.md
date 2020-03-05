@@ -51,6 +51,6 @@ _Çağrı Çiftçi_
 ***
 
 1. wishtobuy
-* [Logo1](https://ibb.co/YhZQy5C)
+* [Logo](https://i.ibb.co/2dNhsz9/Screenshot-from-2020-03-05-17-41-45.png)
 
 _Koray Cetin_
