@@ -97,3 +97,15 @@ _Katariina Korolainen_
 * Well explained "How to Contribute" section.
 
  _Mehmet Erdinç Oğuz_
+
+***
+
+## [bootstrap](https://github.com/twbs/bootstrap) ##
+
+**The most popular HTML, CSS, and JavaScript framework for developing responsive, mobile first projects on the web.**
+
+* Very informative readme.
+* Nice handled issue/pull request system.
+* Nice documentation to use the product.
+
+ _Koray Cetin_
