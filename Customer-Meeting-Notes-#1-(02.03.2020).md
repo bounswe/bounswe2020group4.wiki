@@ -97,17 +97,17 @@ Should we assign them to a specific person for each task?
     * Yes they can.
 
 ### Other discussions
-   1- In the requirement 1.1.3.4 'shall be a plus' must changed with 'should'. It's important to be careful about this issues.
+   1. In the requirement 1.1.3.4 'shall be a plus' must changed with 'should'. It's important to be careful about this issues.
 
-   2- Sign-up part in the requirements is ambiguous, must be defined more specifically.
+   2. Sign-up part in the requirements is ambiguous, must be defined more specifically.
 
-   3- Admin is a different type of user.
+   3. Admin is a different type of user.
 
-   4- We must inspire from 'KVKK's, but we can't copy and use them.
+   4. We must inspire from 'KVKK's, but we can't copy and use them.
 
-   5- Being aligned with the customer in the requirements is crucial. After being completely aligned, development is easier.
+   5. Being aligned with the customer in the requirements is crucial. After being completely aligned, development is easier.
 
-   6- After the user makes a purchase, we can hold the money for 3 days. When user approves that he/she got the product, money must be transferred to the vendor. If cargo is not arrived, customer can increase this 3 days interval.
+   6. After the user makes a purchase, we can hold the money for 3 days. When user approves that he/she got the product, money must be transferred to the vendor. If cargo is not arrived, customer can increase this 3 days interval.
 
 ***
 
@@ -115,6 +115,6 @@ Should we assign them to a specific person for each task?
 
 |Task No.|Person|Task|Deadline|Completion time|    
 |--------------|-----------|-----------|-------------------------|-------------------------|
-|1|Mehmet Erdinç Oğuz|Creating issues derived during meeting|04.03.2020 Wednesday @23.59|Not completed yet|
-|2|Çağrı Çiftçi, Burak Çuhadar|Fixing requirements according to the feedback|02.03.2020 Monday @23.59|02.03.2020 Monday @22.18|
-|3|Eylül Yalçınkaya|Creating this week’s meeting notes|28.02.2020 Friday @23.59|27.02.2020 Thursday @16.00|
+|1|Mehmet Erdinç Oğuz|Taking an action if required by examining the questions: 2, 3, 4, 6, 7, 9|04.03.2020 Wednesday @23.59|Not completed yet|
+|2|Çağrı Çiftçi, Burak Çuhadar|Taking an action if required by examining the questions: 10, 11, 14, 15, 17|02.03.2020 Monday @23.59|Not completed yet|
+|3|Eylül Yalçınkaya|Taking an action if required by examining the questions: 18(non-functional requirement), 19 and discussions: 1, 2, 6|28.02.2020 Friday @23.59|Not completed yet|
