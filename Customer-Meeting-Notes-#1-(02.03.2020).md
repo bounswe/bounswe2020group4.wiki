@@ -66,14 +66,14 @@ or similar(but not the same) products from any vendor?
    * Yes.
 
 10. Can a customer buy different products with only one purchase? / Can a customer buy products from different vendors with only one purchase? ( do we have a cart system? do we also have a cart page for our customers?)
-   * Multiple products from different vendors can be added to cart, and the total fee can be paid at once. Cart page and after payment page(my orders) must be implemented. Also a wishlist should be implemented. User can create a list of products and buy them multiple times.
+    * Multiple products from different vendors can be added to cart, and the total fee can be paid at once. Cart page and after payment page(my orders) must be implemented. Also a wishlist should be implemented. User can create a list of products and buy them multiple times.
 
 11. Are we going to have an active payment system working with real money or are we going to simulate payments somehow? How secure does it have to be?
-   * There won't be a real payment system, it will only be simulated. 'KVKK' agreement must be approved at both of login and payment. Credit card numbers must be trivial like 123412341234. Expire date will shown as 01/25 etc. After pressing the purchase button, we may assume that payment process is done.
+    * There won't be a real payment system, it will only be simulated. 'KVKK' agreement must be approved at both of login and payment. Credit card numbers must be trivial like 123412341234. Expire date will shown as 01/25 etc. After pressing the purchase button, we may assume that payment process is done.
 
 12. There are tasks that done individually and needs review, what do you suggest for reviewing? Should we do reviews to the tasks? 
 Should we assign them to a specific person for each task?
-   * Reviews must be done by different people. A person who does one task can review another one. Reviews should be assigned in the meetings too. And separate issues may created for reviews.
+    * Reviews must be done by different people. A person who does one task can review another one. Reviews should be assigned in the meetings too. And separate issues may created for reviews.
 
 13. In which ways a customer can buy a product? Is cash on delivery supported?
    * Cash on delivery is a troublesome process, it's not necessary.
