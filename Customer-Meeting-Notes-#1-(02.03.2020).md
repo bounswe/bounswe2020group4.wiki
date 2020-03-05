@@ -21,7 +21,7 @@
 1. What is wrong with hybrid applications? Flutter and Vue Native are libraries that converts Dart and JavaScript code into native code respectively. 
 They are helpful and help developers to save their effort. Can they be used? The final product is no different than Java or Kotlin coded Android application.
 
-** It's not allowed, as mentioned in the description. Because, you trust a hybrid product and use it but it may let you down. It may not support all the features you think of, thus native code is better. Number of people in team is enough for it anyway.
+* * It's not allowed, as mentioned in the description. Because, you trust a hybrid product and use it but it may let you down. It may not support all the features you think of, thus native code is better. Number of people in team is enough for it anyway.
 
 2. What kind of information the users should provide when they are registering? What about the online sellers, do they still need to show their location? 
 What kind of information do we require from each type of user upon sign-up?
