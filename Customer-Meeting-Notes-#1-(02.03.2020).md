@@ -91,7 +91,10 @@ Should we assign them to a specific person for each task?
 - We'll be assume that process is being done. We'll only handle the money and the information. Customer can cancel the purchase before the vendor ship it. After the vendor make a shipment, customer will get a code for tracing his/her product. After that, customer can only return the product, can't cancel the order.
 
 18. Is the communication between different user types specified in the requirements ( admin-vendor, user-vendor) in real time or delayed?
-- Communication will in real-time.
+ - Communication will in real-time.
+
+19. Can all types of users access the platform from any of our software products? (i.e Can an admin log on from the mobile app?)
+- Yes they can.
 
 ### Other discussions
 - In the requirement 1.1.3.4 'shall be a plus' must changed with 'should'. It's important to be careful about this issues.
