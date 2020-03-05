@@ -54,5 +54,18 @@ or similar(but not the same) products from any vendor?
 - Push notification is a must. User must be informed after a purchase via e-mail. If the user choose to be informed by e-mail after a discount of a product, then she/he can be informed by e-mail.
 
 7. Is it possible for customers to perform combinations of search, filter and sort operations? (i.e filter by criteria A and B, then sort by Y)
-- Products must be filtered by product type (hat etc.) and must be 
+- Products must be filtered by product type (hat etc.) and a user must be able to sort this products by prices. It's nice to provide extra filters to the customer like color etc. If extra filter feature is going to be written in requirements, it must be defined with should.
 
+8. Does the customer have anything in mind for the UI? (i.e How do we decide how the project will look?)
+- Design is not so important in this course. It's enough to have a fine and useful design. Templates are better but it's hard to getting used to them. Implementing our own design is easier and allowed. After making a design, customer can comment on it.
+
+9. Do customers, vendor, admins and guest users each have different interfaces?
+- Yes.
+
+10. Can a customer buy different products with only one purchase? / Can a customer buy products from different vendors with only one purchase? ( do we have a cart system? do we also have a cart page for our customers?)
+- Multiple products from different vendors can be added to cart, and the total fee can be paid at once. Cart page and after payment page(my orders) must be implemented. Also a wishlist should be implemented. User can create a list of products and buy them multiple times.
+
+11. Are we going to have an active payment system working with real money or are we going to simulate payments somehow? How secure does it have to be?
+- There won't be a real payment system, it will only be simulated. 'KVKK' agreement must be approved at both of login and payment. Credit card numbers must be trivial like 123412341234. Expire date will shown as 01/25 etc. After pressing the purchase button, we may assume that payment process is done.
+
+12. 
