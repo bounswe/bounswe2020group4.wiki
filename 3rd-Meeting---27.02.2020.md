@@ -41,7 +41,7 @@
 
 |Task No.|Person|Task|Deadline|Completion time|    
 |--------------|-----------|-----------|-------------------------|-------------------------|
-|1|Mehmet Erdinç Oğuz|Creating issues derived during meeting|04.03.2020 Wednesday @23.59|Not completed yet|
+|1|Mehmet Erdinç Oğuz|Creating issues derived during meeting|04.03.2020 Wednesday @23.59|28.02.2020 Friday @22.15|
 |2|Çağrı Çiftçi, Burak Çuhadar|Fixing requirements according to the feedback|02.03.2020 Monday @23.59|02.03.2020 Monday @22.18|
 |3|Eylül Yalçınkaya|Creating this week’s meeting notes|28.02.2020 Friday @23.59|27.02.2020 Thursday @16.00|
 |4|Eylül Yalçınkaya|Fixing the communication plan|28.02.2020 Friday @23.59|28.02.2020 Friday @14.00|
