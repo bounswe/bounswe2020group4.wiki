@@ -18,7 +18,7 @@
 ***
 
 ### Questions and Answers
-1. What is wrong with hybrid applications? Flutter and Vue Native are libraries that converts Dart and JavaScript code into native code respectively. 
+# 1. What is wrong with hybrid applications? Flutter and Vue Native are libraries that converts Dart and JavaScript code into native code respectively. 
 They are helpful and help developers to save their effort. Can they be used? The final product is no different than Java or Kotlin coded Android application.
 
 - It's not allowed, as mentioned in the description. Because, you trust a hybrid product and use it but it may let you down. It may not support all the features you think of, thus native code is better. Number of people in team is enough for it anyway.
@@ -91,7 +91,7 @@ Should we assign them to a specific person for each task?
 - We'll be assume that process is being done. We'll only handle the money and the information. Customer can cancel the purchase before the vendor ship it. After the vendor make a shipment, customer will get a code for tracing his/her product. After that, customer can only return the product, can't cancel the order.
 
 18. Is the communication between different user types specified in the requirements ( admin-vendor, user-vendor) in real time or delayed?
- - Communication will in real-time.
+ - Communication will be in real-time.
 
 19. Can all types of users access the platform from any of our software products? (i.e Can an admin log on from the mobile app?)
 - Yes they can.
