@@ -18,8 +18,9 @@
 ### Agenda
 1. Requirements should be finalized this week (until march 8), discussion on expanding and finalizing requirements and assigning tasks.
 2. Informing the rest of the group about the customer meeting, discussion on the answers we got.
-3. Brainstorming on logo and brand names
-4. Discussion on UML and other class material (?)
+3. Discussion on our scenarios and mock-ups
+4. Brainstorming on logo and brand names
+5. Discussion on UML and other class material (?)
 
 ### Discussion
 
