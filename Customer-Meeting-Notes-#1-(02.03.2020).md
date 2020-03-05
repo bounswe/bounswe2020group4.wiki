@@ -76,25 +76,25 @@ Should we assign them to a specific person for each task?
     * Reviews must be done by different people. A person who does one task can review another one. Reviews should be assigned in the meetings too. And separate issues may created for reviews.
 
 13. In which ways a customer can buy a product? Is cash on delivery supported?
-   * Cash on delivery is a troublesome process, it's not necessary.
+    * Cash on delivery is a troublesome process, it's not necessary.
 
 14. Will the vendors apply campaigns or discounts sometimes?
-   * Yes, such features must be implemented for vendors.
+    * Yes, such features must be implemented for vendors.
 
 15. Can vendors buy products like a customer, using the ss? (i.e filter by criteria A and B, then sort by Y)?
-   * Vendor can't make a purchase. He/she can create another customer account with the same e-mail. Among vendors, e-mails are unique. Two different login type must be implemented for customers and vendors.
+    * Vendor can't make a purchase. He/she can create another customer account with the same e-mail. Among vendors, e-mails are unique. Two different login type must be implemented for customers and vendors.
 
 16. Are we going to have a complete product at the end of the course? ( i.e complete with a working backend, web and mobile front-ends)?
-   * No, this type of project will be implemented in CMPE451 course.
+    * No, this type of project will be implemented in CMPE451 course.
 
 17. How are we going to simulate an order leaving the vendor and arriving to a customer?
-   * We'll be assume that process is being done. We'll only handle the money and the information. Customer can cancel the purchase before the vendor ship it. After the vendor make a shipment, customer will get a code for tracing his/her product. After that, customer can only return the product, can't cancel the order.
+    * We'll be assume that process is being done. We'll only handle the money and the information. Customer can cancel the purchase before the vendor ship it. After the vendor make a shipment, customer will get a code for tracing his/her product. After that, customer can only return the product, can't cancel the order.
 
 18. Is the communication between different user types specified in the requirements ( admin-vendor, user-vendor) in real time or delayed?
-   * Communication will be in real-time.
+    * Communication will be in real-time.
 
 19. Can all types of users access the platform from any of our software products? (i.e Can an admin log on from the mobile app?)
-   * Yes they can.
+    * Yes they can.
 
 ### Other discussions
    * In the requirement 1.1.3.4 'shall be a plus' must changed with 'should'. It's important to be careful about this issues.
