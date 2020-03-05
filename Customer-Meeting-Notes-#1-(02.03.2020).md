@@ -23,9 +23,12 @@ They are helpful and help developers to save their effort. Can they be used? The
 
 - It's not allowed, as mentioned in the description. Because, you trust a hybrid product and use it but it may let you down. It may not support all the features you think of, thus native code is better. Number of people in team is enough for it anyway.
 
-2. What kind of information the users should provide when they are registering? What about the online sellers, do they still need to show their location?
+2. What kind of information the users should provide when they are registering? What about the online sellers, do they still need to show their location? 
+What kind of information do we require from each type of user upon sign-up?
 
 - Name, surname. e-mail and password from customers and vendors.
+- Birthday may be retrieved from customers for recommendations. But it must be retrieved after login, from profile page for example.
+- Customer-vendor messages may needed if a legal action is required. Users must approve this term at login.
 - Also at least one location from vendors.
 - Underage people are not allowed to use the product, so a checkbox can be implemented in signup.
 
@@ -68,4 +71,37 @@ or similar(but not the same) products from any vendor?
 11. Are we going to have an active payment system working with real money or are we going to simulate payments somehow? How secure does it have to be?
 - There won't be a real payment system, it will only be simulated. 'KVKK' agreement must be approved at both of login and payment. Credit card numbers must be trivial like 123412341234. Expire date will shown as 01/25 etc. After pressing the purchase button, we may assume that payment process is done.
 
-12. 
+12. There are tasks that done individually and needs review, what do you suggest for reviewing? Should we do reviews to the tasks? 
+Should we assign them to a specific person for each task?
+- Reviews must be done by different people. A person who does one task can review another one. Reviews should be assigned in the meetings too. And separate issues may created for reviews.
+
+13. In which ways a customer can buy a product? Is cash on delivery supported?
+- Cash on delivery is a troublesome process, it's not necessary.
+
+14. Will the vendors apply campaigns or discounts sometimes?
+- Yes, such features must be implemented for vendors.
+
+15. Can vendors buy products like a customer, using the ss? (i.e filter by criteria A and B, then sort by Y)?
+- Vendor can't make a purchase. He/she can create another customer account with the same e-mail. Among vendors, e-mails are unique. Two different login type must be implemented for customers and vendors.
+
+16. Are we going to have a complete product at the end of the course? ( i.e complete with a working backend, web and mobile front-ends)?
+- No, this type of project will be implemented in CMPE451 course.
+
+17. How are we going to simulate an order leaving the vendor and arriving to a customer?
+- We'll be assume that process is being done. We'll only handle the money and the information. Customer can cancel the purchase before the vendor ship it. After the vendor make a shipment, customer will get a code for tracing his/her product. After that, customer can only return the product, can't cancel the order.
+
+18. Is the communication between different user types specified in the requirements ( admin-vendor, user-vendor) in real time or delayed?
+- Communication will in real-time.
+
+### Other discussions
+- In the requirement 1.1.3.4 'shall be a plus' must changed with 'should'. It's important to be careful about this issues.
+
+- Sign-up part in the requirements is ambiguous, must be defined more specifically.
+
+- Admin is a different type of user.
+
+- We must inspire from 'KVKK's, but we can't copy and use them.
+
+- Being aligned with the customer in the requirements is crucial. After being completely aligned, development is easier.
+
+- After the user makes a purchase, we can hold the money for 3 days. When user approves that he/she got the product, money must be transferred to the vendor. If cargo is not arrived, customer can increase this 3 days interval.
