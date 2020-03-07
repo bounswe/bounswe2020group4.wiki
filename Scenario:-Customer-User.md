@@ -33,14 +33,18 @@ Selim, age 22, a university student living in Istanbul. He studies Fashion Desig
 ![Login and Sign Up](https://i.ibb.co/Gn6C4r9/Ads-z.png)
 ***
 
-3. Selim clicks to notification and his wishlist is opened. <br>
+3. Selim opens the notifications. <br>
+![Login and Sign Up](https://i.ibb.co/5hDhxF3/Ekran-G-r-nt-s-41.png)
+***
+
+4. Selim clicks to notification and his wishlist is opened. <br>
 ![Login and Sign Up](https://i.ibb.co/rcBPf4z/hats.png)
 ***
 
-4. Product Page <br>
+5. Product Page <br>
 ![Login and Sign Up](https://i.ibb.co/qxGbDDc/Ads-z.png)
 ***
 
-5. Selim writes his card information and address to complete his purchase. <br>
+6. Selim writes his card information and address to complete his purchase. <br>
 ![Login and Sign Up](https://i.ibb.co/rMxDGjP/sonn.png)
 ***
