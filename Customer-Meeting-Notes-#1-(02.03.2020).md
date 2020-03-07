@@ -115,6 +115,8 @@ Should we assign them to a specific person for each task?
 
 |Task No.|Person|Task|Deadline|Completion time|    
 |--------------|-----------|-----------|-------------------------|-------------------------|
-|1||Taking an action if required by examining the questions: 2, 3, 4, 6, 7, 9|09.03.2020 Monday @23.59|Not completed yet|
-|2||Taking an action if required by examining the questions: 10, 11, 14, 15, 17|09.03.2020 Monday @23.59|Not completed yet|
-|3||Taking an action if required by examining the questions: 18(non-functional requirement), 19 and discussions: 1, 2, 6|09.03.2020 Monday @23.59|Not completed yet|
+|1|Berke Özdemir|Taking an action if required by examining the questions: 2, 3, 4, 6|08.03.2020 Sunday @23.59|Not completed yet|
+|2|Katariina Korolainen|Taking an action if required by examining the questions: 7, 9, 10|08.03.2020 Sunday @23.59|Not completed yet|
+|3|Eylül Yalçınkaya|Taking an action if required by examining the questions: 11, 14, 15|08.03.2020 Sunday @23.59|Not completed yet|
+|4|Berkay Alkan|Taking an action if required by examining the questions: 17, 18(non-functional requirement), 19|08.03.2020 Sunday @23.59|Not completed yet|
+|5|Emre Girgin|Taking an action if required by examining the discussions: 1, 2, 6|08.03.2020 Sunday @23.59|Not completed yet|
