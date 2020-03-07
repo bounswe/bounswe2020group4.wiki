@@ -115,6 +115,6 @@ Should we assign them to a specific person for each task?
 
 |Task No.|Person|Task|Deadline|Completion time|    
 |--------------|-----------|-----------|-------------------------|-------------------------|
-|1||Taking an action if required by examining the questions: 2, 3, 4, 6, 7, 9|04.03.2020 Wednesday @23.59|Not completed yet|
-|2||Taking an action if required by examining the questions: 10, 11, 14, 15, 17|02.03.2020 Monday @23.59|Not completed yet|
-|3||Taking an action if required by examining the questions: 18(non-functional requirement), 19 and discussions: 1, 2, 6|28.02.2020 Friday @23.59|Not completed yet|
+|1||Taking an action if required by examining the questions: 2, 3, 4, 6, 7, 9|09.03.2020 Monday @23.59|Not completed yet|
+|2||Taking an action if required by examining the questions: 10, 11, 14, 15, 17|09.03.2020 Monday @23.59|Not completed yet|
+|3||Taking an action if required by examining the questions: 18(non-functional requirement), 19 and discussions: 1, 2, 6|09.03.2020 Monday @23.59|Not completed yet|
