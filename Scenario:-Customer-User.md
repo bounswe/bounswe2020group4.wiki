@@ -38,7 +38,7 @@ Selim, age 22, a university student living in Istanbul. He studies Fashion Desig
 ***
 
 4. Product Page <br>
-![Login and Sign Up](https://i.ibb.co/rvtdn1c/Ekran-G-r-nt-s-35.png)
+![Login and Sign Up](https://i.ibb.co/qxGbDDc/Ads-z.png)
 ***
 
 5. Selim writes his card information and address to complete his purchase. <br>
