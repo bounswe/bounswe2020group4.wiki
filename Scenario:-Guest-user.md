@@ -5,6 +5,8 @@
   * read comments
   * create an account
 
+A guest user must sign in to the platform to make a purchase (thus the user type changed from Guest to Customer).
+
 ***
 
 ## **Persona**
@@ -34,12 +36,12 @@ Sasha has decided to find a cheap & great racket. She has managed to find one an
 
 ## **Acceptance Criteria**
 
- **1.** _1.2.1.1.1_  
- **2.** _1.2.1.3.1_  
- **3.** _1.2.1.3.3_  
- **4.** _1.2.2.2_  
- **5.** _1.2.2.1_  
- **6.** _1.1.3_
+ **1.** _1.2.1.1.1 Searching products by all information available in product pages & vendor profiles (names, features and ratings)_  
+ **2.** _1.2.1.3.1 Sorting products by popularity (bestsellers)._  
+ **3.** _1.2.1.3.3 Sorting products by price._  
+ **4.** _1.2.2.2 Customer users' ratings for products._  
+ **5.** _1.2.2.1 Customer users' comments on products._  
+ **6.** _1.1.3 Sign up_
 
 ## **Mock-up**
 ### 1. Home Page -> Tap Search Bar
