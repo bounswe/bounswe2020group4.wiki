@@ -37,8 +37,8 @@
 |Task No.|Person|Task|Deadline|Completion time|    
 |--------------|-----------|-----------|-------------------------|-------------------------|
 |1|Çağrı Çiftçi, Eylül Yalçınkaya, Burak Çuhadar|Giving feedback on scenarios and mockups|07.03.2020 Saturday@23.59||
-|2|Koray Çetin|Adding the customer meeting notes to the wiki|06.03.2020 Friday@23.59||
-|3|Koray Çetin|Extracting action items from the customer meeting notes|06.03.2020 Fiday@23.59||
+|2|Koray Çetin|Adding the customer meeting notes to the wiki|06.03.2020 Friday@23.59|06.03.2020 Friday|
+|3|Koray Çetin|Extracting action items from the customer meeting notes|06.03.2020 Fiday@23.59|06.03.2020 Friday|
 |4|Berke Özdemir|Creating issues until next meeting|11.03.2020 Wednesday@23.59||
 |5|People who did the scenarios|Fixing the scenarios according to the feedback|11.03.2020 Wednesday@23.59||
 |6|Everyone|Come up with logo and brand name ideas|11.03.2020 Wednesday@23.59||
