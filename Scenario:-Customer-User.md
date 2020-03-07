@@ -30,7 +30,7 @@ Selim, age 22, a university student living in Istanbul. He studies Fashion Desig
 ***
 
 2. Selim realizes the notifications. <br>
-![Login and Sign Up](https://i.ibb.co/vkDBxg6/Ekran-G-r-nt-s-30.png)
+![Login and Sign Up](https://i.ibb.co/Gn6C4r9/Ads-z.png)
 ***
 
 3. Selim clicks to notification and his wishlist is opened. <br>
