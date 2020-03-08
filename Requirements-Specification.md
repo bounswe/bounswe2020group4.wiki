@@ -113,11 +113,12 @@
     * **1.2.4.2** When the same product is sold by different vendors, product data shall be distinguished.
 
 * **1.2.5 Order Process** 
-    * **1.2.5.1 User's Orders Page**
+    * **1.2.5.1 Customer's Orders Page**
         * **1.2.5.1.1** Orders shall be seen as either active (not yet delivered) or completed (delivered).
         * **1.2.5.1.2** For both active or completed cases, there shall be product information, order date, product price, cargo information, and delivery date.
         * **1.2.5.1.3** There shall be options for canceling active orders or returning completed ones.
-        * **1.2.5.1.4** For each case(active, canceled, completed, returned), the total amount of money spent shall be available.
+        * **1.2.5.1.4** For each case (active, canceled, completed, returned), the total amount of money spent shall be available.
+
     * **1.2.5.2 Vendor's Orders Page**
         * **1.2.5.2.0** Vendors shall be able to confirm an order.
         * **1.2.5.2.1** Orders shall be seen as either active (not yet delivered) or completed (delivered).
