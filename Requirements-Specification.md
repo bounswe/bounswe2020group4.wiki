@@ -1,10 +1,11 @@
 #  Glossary
+* **Campaign:** Campaigns include discounts for buying in bulk (discount on a single product is not included) such as but not limited to: buying 3 items but paying for 2, discount of 10% for orders more than 100 TL, free shipment.
 * **Cart**: A functionality for customer users that enables them to save the products they want to buy. The customers can then order the products saved in the cart to buy them all at once.
 * **Customer**: A logged-in user with the special privileges of creating wish-lists, ordering products and tracking orders.
 * **Guest user:** A non-logged in user with the ability to search, display and read comments on products.
 * **Notification:** Message sent by the platform to notify users of an event. (i.e. item price changes, direct messages, etc.)
 * **Order processing stage:** Time-frame between a customer ordering product and them receiving it.
-* **Orders Page:** A special page for customers and vendors. Customers can track their orders and interact with their orders in this page(i.e cancel an order, message a vendor, etc.). Vendors can also track the orders made for their products and cancel the orders in case of a problem(such as stock issues). 
+* **Orders Page:** A special page for customers and vendors. Customers can track their orders and interact with their orders on this page(i.e cancel an order, message a vendor, etc.). Vendors can also track the orders made for their products and cancel the orders in case of a problem(such as stock issues). 
 * **Platform:** The software product as a whole.
 * **Product:** Each of the items that are available for sale via the platform.
 * **User:** People that interact with the platform.
@@ -22,39 +23,47 @@
         * **1.1.1.1.1** Customers shall be able to create their own wishlist.
         * **1.1.1.1.2** Customers shall be able to keep track of their orders.
         * **1.1.1.1.3** Customers shall be able to search for products.
-        * **1.1.1.1.4** Customers shall be able to filter searched products based on average customer review, brand, vendor, and price range
+        * **1.1.1.1.4** Customers shall be able to filter searched products based on average customer review, brand, vendor, and price range.
         * **1.1.1.1.5** Customers shall be able to sort searched products based on best-selling, latest arrival time,  price, average customer review, number of comments, and rating.
         * **1.1.1.1.6** Customers shall be able to comment on products.
         * **1.1.1.1.7** Customers shall be able to rate products.
         * **1.1.1.1.8** Customers shall be able to add products to their cart.
-        * **1.1.1.1.9** Customers shall be able to cancel their active orders in the orders page.
+        * **1.1.1.1.9** Customers shall be able to cancel their orders only before the shipment in the orders page.
         * **1.1.1.1.10** Customers shall be able to return the delivered orders in the orders page.
         * **1.1.1.1.11** Customers shall be able to see total amount of money they spent on the platform.
         * **1.1.1.1.12** Customers shall be able to choose notified if the price of a chosen product changes.
         * **1.1.1.1.13** Customers shall be able to choose notified if a product that is out of stock is available again.
         * **1.1.1.1.14** Customers shall be notified when the order is delivered.
+        * **1.1.1.1.15** Customers shall be able to access the platform from any software device.
     * **1.1.1.2 Vendor**
         * **1.1.1.2.1** Vendors shall be able to keep track of their orders via the orders page.
         * **1.1.1.2.2** Vendors shall specify their store location through Google Maps.
         * **1.1.1.2.3** Vendors shall be able to cancel an order which is in the order processing stage.
         * **1.1.1.2.4** Vendors shall be notified if an order is canceled.
+        * **1.1.1.2.5** Vendors shall be able to access the platform from any software device.
+        * **1.1.1.2.6** Vendors shall be able to make a discount on a product for a certain time span.
+        * **1.1.1.2.7** Vendors shall be able to create campaigns for certain products for a certain time span.
+        * **1.1.1.2.8** Vendors can not make purchases using their vendor account.
     * **1.1.1.3 Guest User**
         * **1.1.1.3.1** Guests shall be able to search for products.
         * **1.1.1.3.2** Guests shall be able to view the prices.
         * **1.1.1.3.3** Guests shall be able to read user comments about products.
+        * **1.1.1.3.4** Guests shall be able to access the platform from any software device.
     * **1.1.1.4 Admin**
         * **1.1.1.4.1** Admins shall be able to ban customers or vendors.
+        * **1.1.1.4.2** Admins shall be able to access the platform from any software device.
 
 * **1.1.2 Social Interactions**
     * **1.1.2.1** Customer users shall message with vendors directly. 
     * **1.1.2.2** Vendors shall be able to communicate with platform admins about a certain product/order.
 
 * **1.1.3 Sign up**
-    * **1.1.3.1** Customer and vendor users shall provide data according to their user type.
-    * **1.1.3.2** E-mail addresses should be unique.
-    * **1.1.3.3** User passwords should be in the specified form.
-    * **1.1.3.4** Using Google account for signing up/in shall be a plus.
+    * **1.1.3.1** Customer and vendor users shall provide an e-mail and a password while they are signing up. Besides, vendors shall provide their location during registration.
+    * **1.1.3.2** E-mail address and user type pairs should be unique. (i.e. there can be a customer and a vendor accounts using the same e-mail.
+    * **1.1.3.3** User passwords should be in the form of alphanumeric and at least 6 characters long.
+    * **1.1.3.4** Google account should be used for signing up/in.
     * **1.1.3.5** During registration, the email address should be verified.
+    * **1.1.3.6** All user types must accept a KVKK agreement to signup.
 
 </details>
 <details>
@@ -118,6 +127,14 @@
 * **1.2.7 Recommendation**
     * **1.2.7.1** The platform shall recommend certain products to the users based on their interactions on the platform.  
 
+* **1.2.8 Payment**
+    * **1.2.8.1** When a customer makes a purchase, the platform keeps the money for three days. When the user approves that he/she got the product, money must be transferred to the vendor.
+    * **1.2.8.2** If the cargo has not arrived to the customer yet, the customer can extend the period for approval of the product.
+    * **1.2.8.3** Customer must approve an e-commerce shopping agreement to be able to make the payment.
+
+
+
+
 </details>
 
 
@@ -132,6 +149,7 @@
 * **2.1.4** Platform shall be [Dockerized](https://en.wikipedia.org/wiki/Docker_(software)).
 * **2.1.5** Open-source software with appropriate use permissions shall be used, as long as it is properly attributed and documented, and unless otherwise specified.
 * **2.1.6** System shall support Turkish characters. 
+* **2.1.7** Communication between different user types shall be in real time.
 
 </details>
 
