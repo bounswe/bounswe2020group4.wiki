@@ -119,4 +119,4 @@ Should we assign them to a specific person for each task?
 |2|Katariina Korolainen|Taking an action if required by examining the questions: 7, 9, 10|08.03.2020 Sunday @23.59|Not completed yet|
 |3|Eylül Yalçınkaya|Taking an action if required by examining the questions: 11, 14, 15|08.03.2020 Sunday @23.59|Not completed yet|
 |4|Berkay Alkan|Taking an action if required by examining the questions: 17, 18(non-functional requirement), 19|08.03.2020 Sunday @23.59|Not completed yet|
-|5|Emre Girgin|Taking an action if required by examining the discussions: 1, 2, 6|08.03.2020 Sunday @23.59|Not completed yet|
+|5|Emre Girgin|Taking an action if required by examining the discussions: 1, 2, 6|08.03.2020 Sunday @23.59|08.03.2020 Sunday @13.40|
