@@ -63,6 +63,7 @@
     * **1.1.3.3** User passwords should be in the form of alphanumeric and at least 6 characters long.
     * **1.1.3.4** Google account should be used for signing up/in.
     * **1.1.3.5** During registration, the email address should be verified.
+    * **1.1.3.6** All user types must accept a KVKK agreement to signup.
 
 </details>
 <details>
