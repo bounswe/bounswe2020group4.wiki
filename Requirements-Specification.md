@@ -28,7 +28,7 @@
         * **1.1.1.1.7** Customers shall be able to rate products.
         * **1.1.1.1.8** Customers shall be able to add products to their cart.
         * **1.1.1.1.9** Customers shall be able to cancel their orders only before the shipment in the orders page.
-        * **1.1.1.1.10** Customers shall be able to return the delivered orders in the orders page.
+        * **1.1.1.1.10** After the vendors make shipments customers shall be able to only return the orders in the orders page.
         * **1.1.1.1.11** Customers shall be able to see the total amount of money they spent on the platform.
         * **1.1.1.1.12** Customers shall be able to choose notified if the price of a chosen product changes.
         * **1.1.1.1.13** Customers shall be able to choose notified if a product that is out of stock is available again.
