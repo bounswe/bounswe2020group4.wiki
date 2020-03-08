@@ -33,17 +33,21 @@
         * **1.1.1.1.12** Customers shall be able to choose notified if the price of a chosen product changes.
         * **1.1.1.1.13** Customers shall be able to choose notified if a product that is out of stock is available again.
         * **1.1.1.1.14** Customers shall be notified when the order is delivered.
+        * **1.1.1.1.15** Customers shall be able to access the platform from any software device.
     * **1.1.1.2 Vendor**
         * **1.1.1.2.1** Vendors shall be able to keep track of their orders via the orders page.
         * **1.1.1.2.2** Vendors shall specify their store location through Google Maps.
         * **1.1.1.2.3** Vendors shall be able to cancel an order which is in the order processing stage.
         * **1.1.1.2.4** Vendors shall be notified if an order is canceled.
+        * **1.1.1.2.5** Vendors shall be able to access the platform from any software device.
     * **1.1.1.3 Guest User**
         * **1.1.1.3.1** Guests shall be able to search for products.
         * **1.1.1.3.2** Guests shall be able to view the prices.
         * **1.1.1.3.3** Guests shall be able to read user comments about products.
+        * **1.1.1.3.4** Guests shall be able to access the platform from any software device.
     * **1.1.1.4 Admin**
         * **1.1.1.4.1** Admins shall be able to ban customers or vendors.
+        * **1.1.1.4.2** Admins shall be able to access the platform from any software device.
 
 * **1.1.2 Social Interactions**
     * **1.1.2.1** Customer users shall message with vendors directly. 
