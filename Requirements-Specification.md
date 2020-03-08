@@ -10,6 +10,7 @@
 * **User:** People that interact with the platform.
 * **Vendor:** Class of users that are offering products in exchange for money.
 * **Wish-list:** An interface customers to keep track of the products they are interested in.
+* **Campaign:** Campaigns include discounts for buying in bulk (discount on a single product is not included) such as but not limited to: buying 3 items but paying for 2, discount of 10% for orders more than 100 TL, free shipment.
 
 
 # Requirements
@@ -40,6 +41,9 @@
         * **1.1.1.2.3** Vendors shall be able to cancel an order which is in the order processing stage.
         * **1.1.1.2.4** Vendors shall be notified if an order is canceled.
         * **1.1.1.2.5** Vendors shall be able to access the platform from any software device.
+        * **1.1.1.2.6** Vendors shall be able to make a discount on a product for a certain time span.
+        * **1.1.1.2.7** Vendors shall be able to create campaigns for certain products for a certain time span.
+        * **1.1.1.2.8** Vendors can not make purchases using their vendor account.
     * **1.1.1.3 Guest User**
         * **1.1.1.3.1** Guests shall be able to search for products.
         * **1.1.1.3.2** Guests shall be able to view the prices.
@@ -110,8 +114,8 @@
         * **1.2.5.2.6** Vendors shall be able to disable and re-enable new orders for a product (e.g. if out of stock).
 
 * **1.2.6 Notifications**
-    * **1.2.6.1** Customers shall be able to choose notified if the price of a chosen product changes.
-    * **1.2.6.2** Customers shall be able to choose notified if a product that is out of stock is available again.
+    * **1.2.6.1** Customers shall choose to be notified if the price of a chosen product changes.
+    * **1.2.6.2** Customers shall choose to be notified if a product that is out of stock is available again.
     * **1.2.6.3** Customers shall be notified when the order is delivered.
     * **1.2.6.4** Vendors shall be notified if an order is canceled.
 
@@ -121,6 +125,7 @@
 * **1.2.8 Payment**
     * **1.2.8.1** When a customer makes a purchase, the platform keeps the money for three days. When the user approves that he/she got the product, money must be transferred to the vendor.
     * **1.2.8.2** If the cargo has not arrived to the customer yet, the customer can extend the period for approval of the product.
+    * **1.2.8.3** Customer must approve an e-commerce shopping agreement to be able to make the payment.
 
 
 </details>
