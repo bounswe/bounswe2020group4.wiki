@@ -4,7 +4,7 @@
 * **Guest user:** A non-logged in user with the ability to search, display and read comments on products.
 * **Notification:** Message sent by the platform to notify users of an event. (i.e. item price changes, direct messages, etc.)
 * **Order processing stage:** Time-frame between a customer ordering product and them receiving it.
-* **Orders Page:** A special page for customers and vendors. Customers can track their orders and interact with their orders in this page(i.e cancel an order, message a vendor, etc.). Vendors can also track the orders made for their products and cancel the orders in case of a problem(such as stock issues). 
+* **Orders Page:** A special page for customers and vendors. Customers can track their orders and interact with their orders on this page(i.e cancel an order, message a vendor, etc.). Vendors can also track the orders made for their products and cancel the orders in case of a problem(such as stock issues). 
 * **Platform:** The software product as a whole.
 * **Product:** Each of the items that are available for sale via the platform.
 * **User:** People that interact with the platform.
@@ -19,7 +19,7 @@
 
 * **1.1.1 User Types**
     * **1.1.1.1 Customer**
-        * **1.1.1.1.1** Customers shall be able to create their own wishlist.
+        * **1.1.1.1.1** Customers shall be able to create their wishlist.
         * **1.1.1.1.2** Customers shall be able to keep track of their orders.
         * **1.1.1.1.3** Customers shall be able to search for products.
         * **1.1.1.1.4** Customers shall be able to filter searched products based on average customer review, brand, vendor, and price range
@@ -29,7 +29,7 @@
         * **1.1.1.1.8** Customers shall be able to add products to their cart.
         * **1.1.1.1.9** Customers shall be able to cancel their active orders in the orders page.
         * **1.1.1.1.10** Customers shall be able to return the delivered orders in the orders page.
-        * **1.1.1.1.11** Customers shall be able to see total amount of money they spent on the platform.
+        * **1.1.1.1.11** Customers shall be able to see the total amount of money they spent on the platform.
         * **1.1.1.1.12** Customers shall be able to choose notified if the price of a chosen product changes.
         * **1.1.1.1.13** Customers shall be able to choose notified if a product that is out of stock is available again.
         * **1.1.1.1.14** Customers shall be notified when the order is delivered.
@@ -50,10 +50,10 @@
     * **1.1.2.2** Vendors shall be able to communicate with platform admins about a certain product/order.
 
 * **1.1.3 Sign up**
-    * **1.1.3.1** Customer and vendor users shall provide data according to their user type.
-    * **1.1.3.2** E-mail addresses should be unique.
-    * **1.1.3.3** User passwords should be in the specified form.
-    * **1.1.3.4** Using Google account for signing up/in shall be a plus.
+    * **1.1.3.1** Customer and vendor users shall provide an e-mail and a password while they are signing up. Besides, vendors shall provide their location during registration.
+    * **1.1.3.2** E-mail address and user type pairs should be unique. (i.e. there can be a customer and a vendor accounts using the same e-mail.)
+    * **1.1.3.3** User passwords should be in the form of alphanumeric and at least 6 characters long.
+    * **1.1.3.4** Google account should be used for signing up/in.
     * **1.1.3.5** During registration, the email address should be verified.
 
 </details>
@@ -62,12 +62,12 @@
 
 * **1.2.1 Search**
     * **1.2.1.1 Searching Mechanism**
-        * **1.2.1.1.1** Searching products shall utilize all information available in product pages & vendor profiles, such as names, features and ratings.
+        * **1.2.1.1.1** Searching products shall utilize all information available in product pages & vendor profiles, such as names, features, and ratings.
         * **1.2.1.1.2** Searching Mechanism shall include semantic search (search for similar products).
     * **1.2.1.2 Filtering Mechanism**
         * **1.2.1.2.1** Products shall be filtered by average customer review.
         * **1.2.1.2.2** Products shall be filtered by brand.
-        * **1.2.1.2.3** Products shall be filtered by vendor.
+        * **1.2.1.2.3** Products shall be filtered by the vendor.
         * **1.2.1.2.4** Products shall be filtered by price range.
         * **1.2.1.2.5** Products shall be filtered by product specified features(size, color, technical features, ...).
     * **1.2.1.3 Sorting Mechanism**
@@ -101,7 +101,7 @@
         * **1.2.5.2.1** Orders shall be seen as either active (not yet delivered) or completed (delivered).
         * **1.2.5.2.2** For both active or completed cases, there shall be product information, order date, product price, cargo information, and delivery date.  
         * **1.2.5.2.3** Vendors shall be able to communicate with platform admins about a certain product/order.
-        * **1.2.5.2.4** Vendors shall be able to cancel an order (e.g. if out of stock) during order processing stage.
+        * **1.2.5.2.4** Vendors shall be able to cancel an order (e.g. if out of stock) during the order processing stage.
         * **1.2.5.2.5** Vendors shall be able to see all orders and the total earnings.
         * **1.2.5.2.6** Vendors shall be able to disable and re-enable new orders for a product (e.g. if out of stock).
 
@@ -113,6 +113,11 @@
 
 * **1.2.7 Recommendation**
     * **1.2.7.1** The platform shall recommend certain products to the users based on their interactions on the platform.  
+
+* **1.2.8 Payment**
+    * **1.2.8.1** When a customer makes a purchase, the platform keeps the money for three days. When the user approves that he/she got the product, money must be transferred to the vendor.
+    * **1.2.8.2** If the cargo has not arrived to the customer yet, the customer can extend the period for approval of the product.
+
 
 </details>
 
@@ -176,4 +181,3 @@ _Berkay Alkan_
 _Berke Özdemir_
 
 _Burak Çuhadar_
-
