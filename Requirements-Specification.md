@@ -22,12 +22,12 @@
         * **1.1.1.1.1** Customers shall be able to create their wishlist.
         * **1.1.1.1.2** Customers shall be able to keep track of their orders.
         * **1.1.1.1.3** Customers shall be able to search for products.
-        * **1.1.1.1.4** Customers shall be able to filter searched products based on average customer review, brand, vendor, and price range
+        * **1.1.1.1.4** Customers shall be able to filter searched products based on average customer review, brand, vendor, and price range.
         * **1.1.1.1.5** Customers shall be able to sort searched products based on best-selling, latest arrival time,  price, average customer review, number of comments, and rating.
         * **1.1.1.1.6** Customers shall be able to comment on products.
         * **1.1.1.1.7** Customers shall be able to rate products.
         * **1.1.1.1.8** Customers shall be able to add products to their cart.
-        * **1.1.1.1.9** Customers shall be able to cancel their active orders in the orders page.
+        * **1.1.1.1.9** Customers shall be able to cancel their orders only before the shipment in the orders page.
         * **1.1.1.1.10** Customers shall be able to return the delivered orders in the orders page.
         * **1.1.1.1.11** Customers shall be able to see the total amount of money they spent on the platform.
         * **1.1.1.1.12** Customers shall be able to choose notified if the price of a chosen product changes.
