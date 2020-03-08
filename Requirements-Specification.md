@@ -1,5 +1,5 @@
 #  Glossary
-* **Campaign:** Campaigns include discounts for buying in bulk (discount on a single product is not included) such as but not limited to: buying 3 items but paying for 2, discount of 10% for orders more than 100 TL, free shipment.
+* **Campaign:** Campaigns include discounts for buying in bulk (discount on a single product is not included) such as but not limited to: buying 3 items but paying for 2, discount of 10% for orders more than 100 TL, free shipment.  
 * **Cart**: A functionality for customer users that enables them to save the products they want to buy. The customers can then order the products saved in the cart to buy them all at once.
 * **Customer**: A logged-in user with the special privileges of creating wish-lists, ordering products and tracking orders.
 * **Guest user:** A non-logged in user with the ability to search, display and read comments on products.
@@ -19,22 +19,29 @@
 <summary><strong> 1.1 User Requirements </strong></summary> 
 
 * **1.1.1 User Types**
+
     * **1.1.1.1 Customer**
-        * **1.1.1.1.1** Customers shall be able to create their own wishlist.
-        * **1.1.1.1.2** Customers shall be able to keep track of their orders.
-        * **1.1.1.1.3** Customers shall be able to search for products.
-        * **1.1.1.1.4** Customers shall be able to filter searched products based on average customer review, brand, vendor, and price range.
-        * **1.1.1.1.5** Customers shall be able to sort searched products based on best-selling, latest arrival time,  price, average customer review, number of comments, and rating.
-        * **1.1.1.1.6** Customers shall be able to comment on products.
-        * **1.1.1.1.7** Customers shall be able to rate products.
-        * **1.1.1.1.8** Customers shall be able to add products to their cart.
-        * **1.1.1.1.9** Customers shall be able to cancel their orders only before the shipment in the orders page.
-        * **1.1.1.1.10** Customers shall be able to return the delivered orders in the orders page.
-        * **1.1.1.1.11** Customers shall be able to see total amount of money they spent on the platform.
-        * **1.1.1.1.12** Customers shall be able to choose notified if the price of a chosen product changes.
-        * **1.1.1.1.13** Customers shall be able to choose notified if a product that is out of stock is available again.
-        * **1.1.1.1.14** Customers shall be notified when the order is delivered.
-        * **1.1.1.1.15** Customers shall be able to access the platform from any software device.
+        * **1.1.1.1.1** Customers shall be able to search for products.
+        * **1.1.1.1.2** Customers shall be able to filter searched products based on average customer review, brand, vendor, and price range.
+        * **1.1.1.1.3** Customers shall be able to sort searched products based on best-selling, latest arrival time,  price, average customer review, number of comments, and rating.
+        * **1.1.1.1.4** Customers shall be able to create Wishlists.
+	        * **1.1.1.1.4.1** Customers shall be able to save a wishlist, to purchase the same list of items multiple times.
+        * **1.1.1.1.5** Customers shall have a **Cart page**.
+	        **1.1.1.1.5.1** Customers shall be able to add products to their Cart.
+	        **1.1.1.1.5.2** Customers shall be able to purchase all items from their Cart at once.
+        * **1.1.1.1.6** Customers shall have an **Orders page**.
+	        * **1.1.1.1.6.1** Customers shall be able to see all their purchased items in the Orders page.
+	        * **1.1.1.1.6.2** Customers shall be able to cancel their active orders in the Orders page before they have been shipped.
+	        * **1.1.1.1.6.3** After the items have been shipped, customers shall be able to return the delivered orders in the Orders page.
+	        * **1.1.1.1.6.4** Customers shall be able to see total amount of money they have spent so far in the Orders page. The total differs based on the actions the customer has taken, such as returning an item or cancelling an order.
+        * **1.1.1.1.7** Customers shall be able to receive notifications.
+	        * **1.1.1.1.7.1** Customers shall be notified when an order is delivered.
+	        * **1.1.1.1.7.2** Customers shall be able to choose to be notified if the price of a chosen product changes.
+	        * **1.1.1.1.7.3** Customers shall be able to choose to be notified if a product that is out of stock is available again.
+        * **1.1.1.1.8** Customers shall be able to comment on products.
+        * **1.1.1.1.9** Customers shall be able to rate products.
+        * **1.1.1.1.10** Customers shall be able to access the platform from any software device.
+
     * **1.1.1.2 Vendor**
         * **1.1.1.2.1** Vendors shall be able to keep track of their orders via the orders page.
         * **1.1.1.2.2** Vendors shall specify their store location through Google Maps.
@@ -44,11 +51,13 @@
         * **1.1.1.2.6** Vendors shall be able to make a discount on a product for a certain time span.
         * **1.1.1.2.7** Vendors shall be able to create campaigns for certain products for a certain time span.
         * **1.1.1.2.8** Vendors can not make purchases using their vendor account.
+
     * **1.1.1.3 Guest User**
         * **1.1.1.3.1** Guests shall be able to search for products.
         * **1.1.1.3.2** Guests shall be able to view the prices.
         * **1.1.1.3.3** Guests shall be able to read user comments about products.
         * **1.1.1.3.4** Guests shall be able to access the platform from any software device.
+
     * **1.1.1.4 Admin**
         * **1.1.1.4.1** Admins shall be able to ban customers or vendors.
         * **1.1.1.4.2** Admins shall be able to access the platform from any software device.
