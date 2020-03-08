@@ -44,17 +44,22 @@
         * **1.1.1.3.3** Guests shall be able to read user comments about products.
     * **1.1.1.4 Admin**
         * **1.1.1.4.1** Admins shall be able to ban customers or vendors.
+        * **1.1.1.4.2** Admins shall be able to remove malignant/hostile/disturbing comments.
+        * **1.1.1.4.3** Admins shall be able to intervene in a customer-vendor conflict, after a complaint.
+        * **1.1.1.4.4** Admins shall be able to read messages after a legal action is made.
 
 * **1.1.2 Social Interactions**
     * **1.1.2.1** Customer users shall message with vendors directly. 
     * **1.1.2.2** Vendors shall be able to communicate with platform admins about a certain product/order.
 
 * **1.1.3 Sign up**
-    * **1.1.3.1** Customer and vendor users shall provide data according to their user type.
+    * **1.1.3.1** Customer and vendor users shall name, surname, e-mail and a password. Vendors shall also specify at least one store location.
     * **1.1.3.2** E-mail addresses should be unique.
     * **1.1.3.3** User passwords should be in the specified form.
     * **1.1.3.4** Using Google account for signing up/in shall be a plus.
     * **1.1.3.5** During registration, the email address should be verified.
+    * **1.1.3.5** Underage people shall not be allowed to use the product, so a checkbox shall be implemented to confirm the user is of age during the signup.
+
 
 </details>
 <details>
@@ -114,6 +119,7 @@
     * **1.2.6.2** Customers shall be able to choose notified if a product that is out of stock is available again.
     * **1.2.6.3** Customers shall be notified when the order is delivered.
     * **1.2.6.4** Vendors shall be notified if an order is canceled.
+    * **1.2.6.5** User shall be informed via an email after a purchase
 
 * **1.2.7 Recommendation**
     * **1.2.7.1** The platform shall recommend certain products to the users based on their interactions on the platform.  
@@ -148,6 +154,9 @@
 
 * **2.3.1** System shall follow rules defined by [GPDR](https://gdpr-info.eu) and [KVKK](https://kvkk.gov.tr). 
 * **2.3.2** The personal information, contact information, copyrighted contents, license issues and everything related to these paradigms should be respected and considered.
+* **2.3.3**  The platform can collect any interaction user made in website. (e.g. Products that user abandoned without buying, time spent on a page, search history)
+* **2.3.4** User must approve that his/her interactions in the site may be used for him/her to provide a better user experience.
+* **2.3.5** Customer-vendor messages may needed if a legal action is required. Users must approve this term at login.
 
 </details>
 
