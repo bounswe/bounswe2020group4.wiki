@@ -24,12 +24,12 @@
         * **1.1.1.1.1** Customers shall be able to search for products.
         * **1.1.1.1.2** Customers shall be able to filter searched products based on average customer review, brand, vendor, and price range.
         * **1.1.1.1.3** Customers shall be able to sort searched products based on best-selling, latest arrival time,  price, average customer review, number of comments, and rating.
-        * **1.1.1.1.4** Customers shall be able to create Wishlists.
+        * **1.1.1.1.4** Customers shall be able to create **Wishlists**.
 	        * **1.1.1.1.4.1** Customers shall be able to save a wishlist, to purchase the same list of items multiple times.
-        * **1.1.1.1.5** Customers shall have a **Cart page**.
-	        **1.1.1.1.5.1** Customers shall be able to add products to their Cart.
-	        **1.1.1.1.5.2** Customers shall be able to purchase all items from their Cart at once.
-        * **1.1.1.1.6** Customers shall have an **Orders page**.
+        * **1.1.1.1.5** Customers shall have a **Cart** page.  
+	        * **1.1.1.1.5.1** Customers shall be able to add products to their Cart.
+	        * **1.1.1.1.5.2** Customers shall be able to purchase all items from their Cart at once.
+        * **1.1.1.1.6** Customers shall have an **Orders page**.  
 	        * **1.1.1.1.6.1** Customers shall be able to see all their purchased items in the Orders page.
 	        * **1.1.1.1.6.2** Customers shall be able to cancel their active orders in the Orders page before they have been shipped.
 	        * **1.1.1.1.6.3** After the items have been shipped, customers shall be able to return the delivered orders in the Orders page.
