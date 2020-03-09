@@ -57,6 +57,7 @@
         * **1.1.1.3.2** Guests shall be able to view the prices.
         * **1.1.1.3.3** Guests shall be able to read user comments about products.
         * **1.1.1.3.4** Guests shall be able to access the platform from any software device.
+        * **1.1.1.3.5** Guests shall be required to sign up during their purchase process.
 
     * **1.1.1.4 Admin**
         * **1.1.1.4.1** Admins shall be able to ban customers or vendors.
