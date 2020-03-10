@@ -43,13 +43,13 @@ Since he brought the products from China in batches, sometimes he struggles with
 ### Mock-up
 
 1. Ahmet logs in to the platform. <br>
-![Login and Sign Up](https://i.ibb.co/WpNwDzW/1-login.png)
+![Login and Sign Up](https://github.com/bounswe/bounswe2020group4/blob/master/mockup-vendor/loginpage.png?raw=true)
 ***
 2. Ahmet is redirected to his order's page. <br>
 ![Orders Page](https://github.com/bounswe/bounswe2020group4/blob/master/mockup-vendor/orders%20page.png?raw=true)
 ***
 4. Ahmet can disable a product which is out of stock. <br>
-![Particular Product Page - Disable](https://i.ibb.co/gmHypns/4-product-page.png)
+![Particular Product Page - Disable](https://github.com/bounswe/bounswe2020group4/blob/master/mockup-vendor/product-page-disable.png?raw=true)
 ***
 5. Ahmet can re-enable a product. <br>
-![Particular Product Page - Enable](https://i.ibb.co/sFX1sJz/5product-enable.png)
+![Particular Product Page - Enable](https://github.com/bounswe/bounswe2020group4/blob/master/mockup-vendor/product-page-enable.png?raw=true)
