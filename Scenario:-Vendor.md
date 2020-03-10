@@ -56,6 +56,3 @@ Since he brought the products from China in batches, sometimes he struggles with
 ***
 5. Ahmet can re-enable a product. <br>
 ![Particular Product Page - Enable](https://i.ibb.co/sFX1sJz/5product-enable.png)
-***
-6. When Ahmet re-enables a product, the customers who added that product to his favorite list, gets notified. <br>
-![Customer Notification](https://i.ibb.co/NVyBJ4K/6customer-notification.png)
