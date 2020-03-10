@@ -45,11 +45,8 @@ Since he brought the products from China in batches, sometimes he struggles with
 1. Ahmet logs in to the platform. <br>
 ![Login and Sign Up](https://i.ibb.co/WpNwDzW/1-login.png)
 ***
-2. To see his products, Ahmet clicks _Your Products_ link on the header. <br>
-![Dashboard](https://i.ibb.co/zJyfx86/2Page-22.png)
-***
-3. Ahmet observes the orders. He can cancel or confirm an order on this page. <br>
-![Vendor's Order Page](https://i.ibb.co/sJX6YLx/3Page-3.png)
+2. Ahmet is redirected to his order's page. <br>
+![Orders Page](https://github.com/bounswe/bounswe2020group4/blob/master/mockup-vendor/orders%20page.png?raw=true)
 ***
 4. Ahmet can disable a product which is out of stock. <br>
 ![Particular Product Page - Disable](https://i.ibb.co/gmHypns/4-product-page.png)
