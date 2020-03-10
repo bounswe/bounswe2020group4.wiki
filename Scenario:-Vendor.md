@@ -19,16 +19,27 @@ Since he brought the products from China in batches, sometimes he struggles with
 * Ahmet should be able to cancel the orders of the products that are out of stock.
 * Ahmet should be able to disable new orders of the products that are out of stock.
 
-### Acceptance Criteria
+### Actions
 
-1. Ahmet logged in using the web browser. (2.1.1)
-2. Ahmet checked his new orders. (1.1.1.2.1)
+1. Ahmet logged in using the web browser.
+2. Ahmet checked his new orders.
 3. He realized that one of the orders is out of stock.
-4. He cancels that order. (1.2.5.2.4)
-5. He disabled that product. (1.2.5.2.6)
-6. He re-enables the products which their new batches arrived (eg. back in stock again). (1.2.5.2.6)
-7. If a customer chose to be notified when this product gets available, that customer is notified. (1.2.6.2) 
-8. He confirms the orders of the products available. (1.2.5.2.0)
+4. He cancels that order.
+5. He disabled that product.
+6. He re-enables the products which their new batches arrived (eg. back in stock again).
+7. If a customer chose to be notified when this product gets available, that customer is notified.
+8. He confirms the orders of the products available.
+
+
+### Acceptance Criteria
+
+1. (2.1.1) There shall be a web application and native Android/iOS applications.
+2. (1.1.1.2.1) Vendors shall be able to keep track of their orders via the orders page.
+3. (1.2.5.2.4) Vendors shall be able to cancel an order (e.g. if out of stock) during order processing stage.
+4. (1.2.5.2.6) Vendors shall be able to disable and re-enable new orders for a product (e.g. if out of stock).
+5. (1.2.6.2) Customers shall be able to choose notified if a product that is out of stock is available again.
+6. (1.2.5.2.0) Vendors shall be able to confirm an order.
+
 
 ### Mock-up
 
