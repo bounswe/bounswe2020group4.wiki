@@ -30,8 +30,7 @@ Since he brought the products from China in batches, sometimes he struggles with
 7. If a customer chose to be notified when this product gets available, that customer is notified.
 8. He confirms the orders of the products available.
 
-
-### Acceptance Criteria
+### Acceptance Criteria
 
 1. (2.1.1) There shall be a web application and native Android/iOS applications.
 2. (1.1.1.2.1) Vendors shall be able to keep track of their orders via the orders page.
