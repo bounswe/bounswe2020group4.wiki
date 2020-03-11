@@ -1,5 +1,5 @@
 ## The User and His Persona
-Selim, age 22, a university student living in Istanbul. He studies Fashion Design and he wants to add a new hat to his hat collection. For a while, he searches for a new hat in this website and adds his favorite ones to his wishlist. Then a notification comes and he sees that one of the products' in his wishlist price decreased. Then he decides to buy that hat. 
+Selim, age 22, a university student living in Istanbul. He studies Fashion Design and he wants to add a new hat to his hat collection. For a while, he searches for a new hat in this website and adds his favorite ones to his wishlist. Due to the fact that he is a student, price is the most important concern of him about shopping. So, he wants to purchase a hat when a discount comes in. Then a notification comes and he sees that one of the products' in his wishlist price decreased. Then he buys that hat with discount. 
 
 ## Preconditions 
 * Selim has already signed and logged in to the system.
