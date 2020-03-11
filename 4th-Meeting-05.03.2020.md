@@ -42,7 +42,7 @@
 |4|Berke Özdemir|Creating issues until next meeting|11.03.2020 Wednesday@23.59||
 |5|People who did the scenarios|Fixing the scenarios according to the feedback|11.03.2020 Wednesday@23.59||
 |6|Everyone|Come up with logo and brand name ideas|11.03.2020 Wednesday@23.59||
-|7|Salih Kasım Benli|Create the new agenda for the next week|11.03.2020 Wednesday@23.59||
+|7|Salih Kasım Benli|Create the new agenda for the next week|11.03.2020 Wednesday@23.59|11.03.2020 Wednesday@23.00|
 |8|Berkay Alkan, Olcayto Türker| Adding favourite github repo's| 11.03.2020 Wednesday@23.59||
  
 
