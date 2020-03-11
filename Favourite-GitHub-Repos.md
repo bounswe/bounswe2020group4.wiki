@@ -109,3 +109,22 @@ _Katariina Korolainen_
 * Nice documentation to use the product.
 
  _Koray Cetin_
+
+## [The Algorithms – Python](https://github.com/TheAlgorithms/Python) ##
+
+**If you are a Python lover then definitely checking out this repository will be interesting for you. You will find a lot of algorithmic topic implementation, data structures, machine learning, neural network, linear algebra and a lot more.**
+
+* Extremely clear codes and a lot of comments to make algorithm more comprehensible.
+* They have a huge [list of algorithm](https://github.com/TheAlgorithms/Python/blob/master/DIRECTORY.md)
+ 
+_Çağrı Çiftçi_
+
+## [Coding Interview University](https://github.com/jwasham/coding-interview-university) ##
+
+**If you are preparing yourself for the interviews in top tech giant companies (Google, Microsoft, Facebook, Amazon…), you can find many resources and complete guidelines to guide you properly for the interviews in these companies.**
+
+* Readme file is gorgeous. It has a lot of links to external resources. You can find anything about interview in readme.
+
+ _Çağrı Çiftçi_
+
+***
