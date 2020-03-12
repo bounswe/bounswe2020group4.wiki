@@ -1,17 +1,17 @@
 ### Time & Location
-* March 11th 2020, 1pm - 
+* March 11th 2020, 12pm - 
 * BM Lounge
 
 ### Attendees
 - [ ] Berkay Alkan
-- [ ] Salih Kasım Benli
+- [x] Salih Kasım Benli
 - [ ] Koray Çetin
 - [ ] Çağrı Çiftçi
-- [ ] Burak Çuhadar
-- [ ] Emre Girgin
+- [x] Burak Çuhadar
+- [x] Emre Girgin
 - [ ] Katariina Korolainen
 - [ ] Mehmet Erdinç Oğuz
-- [ ] Ali Berke Özdemir
+- [x] Ali Berke Özdemir
 - [ ] Muhammed Olcayto Türker
 - [ ] Eylül Yalçınkaya
 
