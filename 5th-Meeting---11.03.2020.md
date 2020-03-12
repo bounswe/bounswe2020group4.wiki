@@ -12,7 +12,7 @@
 - [ ] Katariina Korolainen
 - [ ] Mehmet Erdinç Oğuz
 - [x] Ali Berke Özdemir
-- [ ] Muhammed Olcayto Türker
+- [x] Muhammed Olcayto Türker
 - [ ] Eylül Yalçınkaya
 
 ### Agenda
