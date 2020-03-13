@@ -26,6 +26,12 @@
 
 ### Discussion
 
+- Brand name and logo should be finalized. A poll is to be created.
+- Discussing what we have learnt at PS, creating action items.
+- Since we have been told that the last year's use case and class diagrams were so bad, we have had a look at the ones showed at PS to determine what was wrong.
+- Divided work to sub groups.
+- Discussed how we can communicate during the break. Decided on slack. 
+
 ### Action Items
 
 |Task No.|Person|Task|Deadline|Completion time|    
