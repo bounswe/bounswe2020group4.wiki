@@ -83,7 +83,7 @@
 * **1.2.1 Search**
     * **1.2.1.1 Searching Mechanism**
         * **1.2.1.1.1** Searching products shall utilize all information available in product pages & vendor profiles, such as names, features and ratings.
-        * **1.2.1.1.2** Searching Mechanism shall include semantic search (search for similar products).
+        * **1.2.1.1.2** Searching Mechanism shall include **semantic search** (search for similar products).
         * **1.2.1.1.3** Searching Mechanism shall include combinative search.
             * **1.2.1.1.3.1** Searching Mechanism shall enable searching for an item and sorting the results by price.
             * **1.2.1.1.3.2** Searching Mechanism should enable searching for an item and sorting the results by other features, such as color.
