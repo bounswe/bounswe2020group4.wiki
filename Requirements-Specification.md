@@ -50,7 +50,7 @@
         * **1.1.1.2.5** Vendors shall be able to access the platform from any software device.
         * **1.1.1.2.6** Vendors shall be able to make a discount on a product for a certain time span.
         * **1.1.1.2.7** Vendors shall be able to create campaigns for certain products for a certain time span.
-        * **1.1.1.2.8** Vendors can not make purchases using their vendor account.
+        * **1.1.1.2.8** Vendors shall not be able to make purchases using their vendor account.
 
     * **1.1.1.3 Guest User**
         * **1.1.1.3.1** Guests shall be able to search for products.
