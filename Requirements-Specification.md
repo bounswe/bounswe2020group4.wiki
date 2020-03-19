@@ -44,7 +44,7 @@
 
     * **1.1.1.2 Vendor**
         * **1.1.1.2.1** Vendors shall be able to keep track of their orders via the orders page.
-        * **1.1.1.2.2** Vendors shall specify their store location through Google Maps.
+        * **1.1.1.2.2** Vendors shall specify at least one store location through Google Maps.
         * **1.1.1.2.3** Vendors shall be able to cancel an order which is in the order processing stage.
         * **1.1.1.2.4** Vendors shall be notified if an order is canceled.
         * **1.1.1.2.5** Vendors shall be able to access the platform from any software device.
