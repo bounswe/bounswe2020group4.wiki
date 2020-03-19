@@ -39,8 +39,8 @@
 	        * **1.1.1.1.7.1** Customers shall be notified when an order is delivered.
 	        * **1.1.1.1.7.2** Customers shall be able to choose to be notified if the price of a chosen product changes.
 	        * **1.1.1.1.7.3** Customers shall be able to choose to be notified if a product that is out of stock is available again.
-        * **1.1.1.1.8** Customers shall be able to comment on the products that they have bought, after the products have been delivered.
-        * **1.1.1.1.9** Customers shall be able to rate the products that they have bought, after the products have been delivered.
+        * **1.1.1.1.8** Customers shall be able to comment on the products that they have purchased, after the products have been delivered.
+        * **1.1.1.1.9** Customers shall be able to rate the products that they have purchased, after the products have been delivered.
         * **1.1.1.1.10** Customers shall be able to access the platform from any software device.
 
     * **1.1.1.2 Vendor**
@@ -102,8 +102,8 @@
         * **1.2.1.3.6** System shall sort products by rating.
 
 * **1.2.2 Interactions**
-    * **1.2.2.1** Customer users shall be able to comment on products.  
-    * **1.2.2.2** Customer users shall be able to rate products.
+    * **1.2.2.1** Customers shall be able to comment on the products that they have purchased, after the products have been delivered.  
+    * **1.2.2.2** Customers shall be able to rate the products that they have purchased, after the products have been delivered.
     * **1.2.2.3** Customers and admins shall message with vendors directly.
 
 * **1.2.3 Interface**
