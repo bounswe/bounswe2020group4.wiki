@@ -159,7 +159,7 @@
 * **2.1.3** Platform shall be deployable to a configurable server, Amazon EC2 or Digital Ocean.
 * **2.1.4** Platform shall be [Dockerized](https://en.wikipedia.org/wiki/Docker_(software)).
 * **2.1.5** Open-source software with appropriate use permissions shall be used, as long as it is properly attributed and documented, and unless otherwise specified.
-* **2.1.6** System shall support Turkish characters. 
+* **2.1.6** System shall support both Turkish and English characters. 
 * **2.1.7** Communication between different user types shall be in real time.
 
 </details>
