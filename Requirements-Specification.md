@@ -38,8 +38,8 @@
 	        * **1.1.1.1.7.1** Customers shall be notified when an order is delivered.
 	        * **1.1.1.1.7.2** Customers shall be able to choose to be notified if the price of a chosen product changes.
 	        * **1.1.1.1.7.3** Customers shall be able to choose to be notified if a product that is out of stock is available again.
-        * **1.1.1.1.8** Customers shall be able to comment on products.
-        * **1.1.1.1.9** Customers shall be able to rate products.
+        * **1.1.1.1.8** Customers shall be able to comment on the products that they have bought, after the products have been delivered.
+        * **1.1.1.1.9** Customers shall be able to rate the products that they have bought, after the products have been delivered.
         * **1.1.1.1.10** Customers shall be able to access the platform from any software device.
 
     * **1.1.1.2 Vendor**
