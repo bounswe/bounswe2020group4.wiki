@@ -66,12 +66,13 @@
     * **1.1.2.2** Vendors shall be able to communicate with platform admins about a certain product/order.
 
 * **1.1.3 Sign up**
-    * **1.1.3.1** Customer and vendor users shall provide an e-mail and a password while they are signing up. Besides, vendors shall provide their location during registration.
-    * **1.1.3.2** E-mail address and user type pairs shall be unique. (i.e. there can be a customer and a vendor accounts using the same e-mail.
-    * **1.1.3.3** User passwords should be in the form of alphanumeric and at least 6 characters long.
-    * **1.1.3.4** Google account should be used for signing up/in.
-    * **1.1.3.5** During registration, the email address should be verified.
-    * **1.1.3.6** All user types must accept a KVKK agreement to signup.
+    * **1.1.3.1** Customer and vendor users shall provide an e-mail and a password to sign up.
+    * **1.1.3.2** Vendors shall provide their location to sign up.
+    * **1.1.3.3** E-mail address and user type pairs shall be unique. (i.e. there can be a customer and a vendor accounts using the same e-mail.
+    * **1.1.3.4** User passwords should be in the form of alphanumeric and at least 6 characters long.
+    * **1.1.3.5** Google account should be used for signing up/in.
+    * **1.1.3.6** During registration, the email address should be verified.
+    * **1.1.3.7** All user types shall accept a KVKK agreement to signup.
 
 </details>
 <details>
@@ -135,9 +136,9 @@
     * **1.2.7.1** The platform shall recommend certain products to the users based on their interactions on the platform.  
 
 * **1.2.8 Payment**
-    * **1.2.8.1** When a customer makes a purchase, the platform keeps the money for three days. When the user approves that he/she got the product, money must be transferred to the vendor.
-    * **1.2.8.2** If the cargo has not arrived to the customer yet, the customer can extend the period for approval of the product.
-    * **1.2.8.3** Customer must approve an e-commerce shopping agreement to be able to make the payment.
+    * **1.2.8.1** When a customer makes a purchase, the platform shall keep the money for three days. When the user approves that they got the product, money shall be transferred to the vendor.
+    * **1.2.8.2** If the cargo has not arrived to the customer yet, the customer shall extend the period for approval of the product.
+    * **1.2.8.3** Customers shall approve an e-commerce shopping agreement to be able to make the payment.
 
 
 
