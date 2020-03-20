@@ -4,6 +4,7 @@
 * **Comment:** Text displayed on product pages written by customers. Customers explain and discuss about their shopping experience via this functionality.
 * **Customer**: A logged-in user with the special privileges of creating wish-lists, ordering products and tracking orders.
 * **Guest user:** A non-logged in user with the ability to search, display and read comments on products.
+* **KVKK:** Abbreviation(**K**işisel **V**erilerin **K**orunması **K**anunu) for the law introduced by Republic of Turkey to regulate how personal data should be respected, used and processed by individuals and organizations to protect basic rights and liberties of citizens.
 * **List:** A functionality for customer users that enables them to save the products they want to buy. The customers can then order the products saved in the list to buy them all at once.
 * **Notification:** Message sent by the platform to notify users of an event (i.e. item price changes, direct messages, etc.)
 * **Order processing stage:** Time-frame between a customer ordering product and them receiving it.
