@@ -1,9 +1,9 @@
 #  Glossary
 * **Campaign:** Campaigns include discounts for buying in bulk (discount on a single product is not included) such as but not limited to: buying 3 items but paying for 2, discount of 10% for orders more than 100 TL, free shipment.  
-* **Cart:** A functionality for customer users that enables them to save the products they want to buy. The customers can then order the products saved in the cart to buy them all at once.
 * **Combinative search:** Searching mechanism that allows users to filter the results of a search by multiple attributes. For example, a user searching for 'hat' can filter the results by criteria A and B, and then sort by Y.
 * **Customer**: A logged-in user with the special privileges of creating wish-lists, ordering products and tracking orders.
 * **Guest user:** A non-logged in user with the ability to search, display and read comments on products.
+* **List:** A functionality for customer users that enables them to save the products they want to buy. The customers can then order the products saved in the list to buy them all at once.
 * **Notification:** Message sent by the platform to notify users of an event (i.e. item price changes, direct messages, etc.)
 * **Order processing stage:** Time-frame between a customer ordering product and them receiving it.
 * **Orders Page:** A special page for customers and vendors. Customers can track their orders and interact with their orders on this page (e.g. cancel an order, message a vendor, etc.). Vendors can also track the orders made for their products and cancel the orders in case of a problem (such as stock issues). 
@@ -28,9 +28,9 @@
         * **1.1.1.1.3** Customers shall be able to sort searched products based on best-selling, latest arrival time,  price, average customer review, number of comments, and rating.
         * **1.1.1.1.4** Customers shall be able to create **Wishlists**.
 	        * **1.1.1.1.4.1** Customers shall be able to save a wishlist, to purchase the same list of items multiple times.
-        * **1.1.1.1.5** Customers shall have a **Cart** page.  
-	        * **1.1.1.1.5.1** Customers shall be able to add products to their Cart.
-	        * **1.1.1.1.5.2** Customers shall be able to purchase all items from their Cart at once.
+        * **1.1.1.1.5** Customers shall have a **List** page.  
+	        * **1.1.1.1.5.1** Customers shall be able to add products to their List.
+	        * **1.1.1.1.5.2** Customers shall be able to purchase all items from their List at once.
         * **1.1.1.1.6** Customers shall have an **Orders page**.  
 	        * **1.1.1.1.6.1** Customers shall be able to see all their purchased items in the Orders page.
 	        * **1.1.1.1.6.2** Customers shall be able to cancel their active orders in the Orders page before they have been shipped.
