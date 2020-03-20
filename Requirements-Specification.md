@@ -42,28 +42,24 @@
 	        * **1.1.1.1.7.3** Customers shall be able to choose to be notified if a product that is out of stock is available again.
         * **1.1.1.1.8** Customers shall be able to comment on the products that they have purchased, after the products have been delivered.
         * **1.1.1.1.9** Customers shall be able to rate the products that they have purchased, after the products have been delivered.
-        * **1.1.1.1.10** Customers shall be able to access the platform from any software device.
 
     * **1.1.1.2 Vendor**
         * **1.1.1.2.1** Vendors shall be able to keep track of their orders via the orders page.
         * **1.1.1.2.2** Vendors shall specify at least one store location through Google Maps.
         * **1.1.1.2.3** Vendors shall be able to cancel an order which is in the order processing stage.
         * **1.1.1.2.4** Vendors shall be notified if an order is canceled.
-        * **1.1.1.2.5** Vendors shall be able to access the platform from any software device.
-        * **1.1.1.2.6** Vendors shall be able to make a discount on a product for a certain time span.
-        * **1.1.1.2.7** Vendors shall be able to create campaigns for certain products for a certain time span.
-        * **1.1.1.2.8** Vendors shall not be able to make purchases using their vendor account.
+        * **1.1.1.2.5** Vendors shall be able to make a discount on a product for a certain time span.
+        * **1.1.1.2.6** Vendors shall be able to create campaigns for certain products for a certain time span.
+        * **1.1.1.2.7** Vendors shall not be able to make purchases using their vendor account.
 
     * **1.1.1.3 Guest User**
         * **1.1.1.3.1** Guests shall be able to search for products.
         * **1.1.1.3.2** Guests shall be able to view the prices.
         * **1.1.1.3.3** Guests shall be able to read user comments about products.
-        * **1.1.1.3.4** Guests shall be able to access the platform from any software device.
-        * **1.1.1.3.5** Guests shall be required to sign up during their purchase process.
+        * **1.1.1.3.4** Guests shall be required to sign up during their purchase process.
 
     * **1.1.1.4 Admin**
         * **1.1.1.4.1** Admins shall be able to ban customers or vendors.
-        * **1.1.1.4.2** Admins shall be able to access the platform from any software device.
 
 * **1.1.2 Social Interactions**
     * **1.1.2.1** Customer users shall message with vendors directly. 
