@@ -1,6 +1,7 @@
 #  Glossary
 * **Campaign:** Campaigns include discounts for buying in bulk (discount on a single product is not included) such as but not limited to: buying 3 items but paying for 2, discount of 10% for orders more than 100 TL, free shipment.  
 * **Combinative search:** Searching mechanism that allows users to filter the results of a search by multiple attributes. For example, a user searching for 'hat' can filter the results by criteria A and B, and then sort by Y.
+* **Comment:** Text displayed on product pages written by customers. Customers explain and discuss about their shopping experience via this functionality.
 * **Customer**: A logged-in user with the special privileges of creating wish-lists, ordering products and tracking orders.
 * **Guest user:** A non-logged in user with the ability to search, display and read comments on products.
 * **List:** A functionality for customer users that enables them to save the products they want to buy. The customers can then order the products saved in the list to buy them all at once.
