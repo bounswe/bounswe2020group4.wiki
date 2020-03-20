@@ -110,7 +110,6 @@
 
 * **1.2.3 Interface**
     * **1.2.3.1** System shall have categories for discovering new products.
-    * **1.2.3.2** All user types (Guest, Customer, Vendor, Admin) shall have different interfaces.
 
 * **1.2.4 Product**
     * **1.2.4.1** Customers shall be able to create private **lists** that they can name, edit, delete, add products to, e.g. to keep track of the items' prices.
