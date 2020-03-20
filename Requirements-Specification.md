@@ -150,13 +150,15 @@
 <details>
 <summary><strong> 2.1 Availability </strong></summary>
 
-* **2.1.1** There shall be a web application and native Android/iOS applications. 
+* **2.1.1** There shall be a web application and native Android applications. 
 * **2.1.2** The mobile app should not be a PWA or hybrid application like Angular & Ionic combination or Cordova.
 * **2.1.3** Platform shall be deployable to a configurable server, Amazon EC2 or Digital Ocean.
 * **2.1.4** Platform shall be [Dockerized](https://en.wikipedia.org/wiki/Docker_(software)).
 * **2.1.5** Open-source software with appropriate use permissions shall be used, as long as it is properly attributed and documented, and unless otherwise specified.
 * **2.1.6** System shall support Turkish and English characters. 
-* **2.1.7** Communication between different user types shall be in real time.
+* **2.1.7** Communication between different user types shall be in real-time.
+* **2.1.8** Users shall be able to access the platform via a web browser or Android mobile device.
+
 
 </details>
 
