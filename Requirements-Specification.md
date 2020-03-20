@@ -29,7 +29,7 @@
         * **1.1.1.1.4** Customers shall be able to create **Wishlists**.
 	        * **1.1.1.1.4.1** Customers shall be able to save a wishlist, to purchase the same list of items multiple times.
         * **1.1.1.1.5** Customers shall have a **Lists** page.  
-                * **1.1.1.1.5.1** Customers shall be able to create at least one list.
+	        * **1.1.1.1.5.1** Customers shall be able to create at least one list.
 	        * **1.1.1.1.5.2** Customers shall be able to add products to their lists.
 	        * **1.1.1.1.5.3** Customers shall be able to purchase all items from their lists at once.
         * **1.1.1.1.6** Customers shall have an **Orders page**.  
