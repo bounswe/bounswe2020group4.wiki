@@ -103,7 +103,8 @@
 * **1.2.2 Interactions**
     * **1.2.2.1** Customers shall be able to comment on the products that they have purchased, after the products have been delivered.  
     * **1.2.2.2** Customers shall be able to rate the products that they have purchased, after the products have been delivered.
-    * **1.2.2.3** Customers and admins shall message with vendors directly.
+    * **1.2.2.3** After making an order, customers shall be able to message the vendor(s) of the item(s) directly.
+    * **1.2.2.3** Vendors shall be able to message admins, e.g. to cancel an order.
 
 * **1.2.3 Interface**
     * **1.2.3.1** System shall have categories for discovering new products.
@@ -166,7 +167,7 @@
 <details>
 <summary><strong> 2.2 Standards </strong></summary>
 
-* **2.2.1** System shall support [W3C Activity Streams protocol](https://www.w3.org/TR/activitystreams-core/) so that the activities on the platform are expressed as a stream - including the actions taken by vendors e.g. adding a new product, discounts. 
+* **2.2.1** System shall support [W3C Activity Streams protocol](https://www.w3.org/TR/activitystreams-core/) so that the activities on the platform are expressed as a stream – including the actions taken by vendors e.g. adding a new product, discounts. 
 * **2.2.2** System shall follow [W3C standards](https://www.w3.org/standards/) and the standards of the used packages.
 
 </details>
@@ -184,6 +185,14 @@
 
 * **2.4.1** User passwords should be encrypted before stored in the database.
 * **2.4.2** Users should be sent a verification mail when they want to change their passwords. Until the users click the link in the mail, their passwords should not be changed. 
+
+</details>
+
+<details>
+<summary><strong> 2.5 Performance </strong></summary>
+
+* **2.5.1** The maximum response time of the system should be 2 seconds.
+* **2.5.2.** The system should be able to respond up to 1000 users simultaneously.
 
 </details>
 
