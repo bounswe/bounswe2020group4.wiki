@@ -52,10 +52,11 @@
         * **1.1.1.2.1** Vendors shall be able to keep track of their orders via the orders page.
         * **1.1.1.2.2** Vendors shall specify at least one store location through Google Maps.
         * **1.1.1.2.3** Vendors shall be able to cancel an order which is in the order processing stage.
-        * **1.1.1.2.4** Vendors shall be notified if an order is canceled.
-        * **1.1.1.2.5** Vendors shall be able to make a discount on a product for a certain time span.
-        * **1.1.1.2.6** Vendors shall be able to create campaigns for certain products for a certain time span.
-        * **1.1.1.2.7** Vendors shall not be able to make purchases using their vendor account.
+        * **1.1.1.2.4** Vendors shall be able to specify a reason while cancelling an order.
+        * **1.1.1.2.5** Vendors shall be notified if an order is canceled.
+        * **1.1.1.2.6** Vendors shall be able to make a discount on a product for a certain time span.
+        * **1.1.1.2.7** Vendors shall be able to create campaigns for certain products for a certain time span.
+        * **1.1.1.2.8** Vendors shall not be able to make purchases using their vendor account.
 
     * **1.1.1.3 Guest User**
         * **1.1.1.3.1** Guests shall be able to search for products.
@@ -119,7 +120,7 @@
     * **1.2.5.1 Customer's Orders Page**
         * **1.2.5.1.1** Orders shall be exactly in one of those states, such as Pending, Being Prepared, Being Delivered, Completed, Cancelled, Refund.
         * **1.2.5.1.2** For both active or completed cases, there shall be product information, order date, product price, cargo information, and delivery date.
-        * **1.2.5.1.3** There shall be options for canceling active orders or returning completed ones.
+        * **1.2.5.1.3** There shall be options for canceling active orders that are not at the Being Delivered stage or returning completed ones.
         * **1.2.5.1.4** For each case (active, canceled, completed, returned), the total amount of money spent shall be available.
 
     * **1.2.5.2 Vendor's Orders Page**
