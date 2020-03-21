@@ -118,7 +118,7 @@
 
 * **1.2.5 Order Process** 
     * **1.2.5.1 Customer's Orders Page**
-        * **1.2.5.1.1** Orders shall be exactly in one of those states, such as Pending, Being Prepared, Being Delivered, Completed, Cancelled, Refund.
+        * **1.2.5.1.1** Orders shall be exactly in one of those states, such as Pending, Being Prepared, Being Delivered, Pending for Customer Approval, Completed, Cancelled, Refund.
         * **1.2.5.1.2** For both active or completed cases, there shall be product information, order date, product price, cargo information, and delivery date.
         * **1.2.5.1.3** There shall be options for canceling active orders that are not at the Being Delivered stage or returning completed ones.
         * **1.2.5.1.4** For each case (active, canceled, completed, returned), the total amount of money spent shall be available.
