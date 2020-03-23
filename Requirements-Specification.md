@@ -69,7 +69,7 @@
         * **1.1.1.4.1** Admins shall be able to ban customers or vendors.
 
 * **1.1.2 Social Interactions**
-    * **1.1.2.1** Customer users shall message with vendors directly. 
+    * **1.1.2.1** Customer users shall send message to vendors who are seller of the products they buy. 
     * **1.1.2.2** Vendors shall be able to communicate with platform admins about a certain product/order.
 
 * **1.1.3 Sign up**
