@@ -58,6 +58,7 @@
         * **1.1.1.2.6** Vendors shall be able to make a discount on a product for a certain time span.
         * **1.1.1.2.7** Vendors shall be able to create campaigns for certain products for a certain time span.
         * **1.1.1.2.8** Vendors shall not be able to make purchases using their vendor account.
+        * **1.1.1.2.9** Vendors should specify their stock information while adding a product to the platform.
 
     * **1.1.1.3 Guest User**
         * **1.1.1.3.1** Guests shall be able to search for products.
@@ -109,6 +110,7 @@
     * **1.2.2.2** Customers shall be able to rate the products that they have purchased, after the products have been delivered.
     * **1.2.2.3** After making an order, customers shall be able to message the vendor(s) of the item(s) directly.
     * **1.2.2.3** Vendors shall be able to message admins, e.g. to cancel an order.
+    * **1.2.2.4** Customer users shall send message to vendors who are seller of the products they buy.
 
 * **1.2.3 Interface**
     * **1.2.3.1** System shall have categories for discovering new products.
