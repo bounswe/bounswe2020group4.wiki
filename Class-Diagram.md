@@ -1,0 +1,1 @@
+![](https://github.com/bounswe/bounswe2020group4/blob/master/Class%20Diagram%20with%20UML%20Notation%20for%20E-Commerce%20Platform.png)
