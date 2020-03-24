@@ -73,7 +73,7 @@
     * **1.1.2.2** Vendors shall be able to communicate with platform admins about a certain product/order.
 
 * **1.1.3 Sign up**
-    * **1.1.3.1** Customer and vendor users shall provide an e-mail and a password to sign up.
+    * **1.1.3.1** Customer and vendor users shall provide an e-mail, an username and a password to sign up.
     * **1.1.3.2** Vendors shall provide their location to sign up.
     * **1.1.3.3** E-mail address and user type pairs shall be unique. (i.e. there can be a customer and a vendor accounts using the same e-mail.
     * **1.1.3.4** User passwords should be in the form of alphanumeric and at least 6 characters long.
