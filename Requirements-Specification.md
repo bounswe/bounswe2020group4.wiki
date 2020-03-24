@@ -45,6 +45,7 @@
 	        * **1.1.1.1.6.3** Customers shall be able to choose to be notified if a product that is out of stock is available again.
         * **1.1.1.1.7** Customers shall be able to comment on the products that they have purchased, after the products have been delivered.
         * **1.1.1.1.8** Customers shall be able to rate the products that they have purchased, after the products have been delivered.
+        * **1.1.1.1.9** Customers shall be able to read user comments about products.
 
     * **1.1.1.2 Vendor**
         * **1.1.1.2.1** Vendors shall be able to keep track of their orders via the orders page.
@@ -56,6 +57,7 @@
         * **1.1.1.2.7** Vendors shall be able to create campaigns for certain products for a certain time span.
         * **1.1.1.2.8** Vendors shall not be able to make purchases using their vendor account.
         * **1.1.1.2.9** Vendors should specify their stock information while adding a product to the platform.
+        * **1.1.1.2.10** Vendors shall be able to read user comments about products.
 
     * **1.1.1.3 Guest User**
         * **1.1.1.3.1** Guests shall be able to search for products.
@@ -121,7 +123,7 @@
         * **1.2.5.1.1** Orders shall be exactly in one of those states, such as Pending, Being Prepared, Being Delivered, Pending for Customer Approval, Completed, Cancelled, Refund.
         * **1.2.5.1.2** For both active or completed cases, there shall be product information, order date, product price, cargo information, and delivery date.
         * **1.2.5.1.3** There shall be options for canceling active orders that are not at the Being Delivered stage or returning completed ones.
-        * **1.2.5.1.4** For each case (active, canceled, completed, returned), the total amount of money spent shall be available.
+        * **1.2.5.1.4** For each case (active, canceled, completed, returned), the total amount of money spent shall be available. In terms of canceled and returned products belonging to a shopping basket, users shall see the amount of money they get back when they check their basket.
 
     * **1.2.5.2 Vendor's Orders Page**
         * **1.2.5.2.1** Orders shall be exactly in one of those states, such as Pending, Being Prepared, Being Delivered, Completed, Cancelled, Refund.
