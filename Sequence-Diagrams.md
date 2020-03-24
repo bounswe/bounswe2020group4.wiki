@@ -1,7 +1,7 @@
 ## Comment
 
-![](https://github.com/bounswe/bounswe2020group4/blob/master/comment%20-%20sequence%20diagram.png)
+![](https://github.com/bounswe/bounswe2020group4/blob/master/diagrams/sequence_diagrams/Comment.png)
 
 ## Cancel Order
 
-![](https://github.com/bounswe/bounswe2020group4/blob/master/cancel_order.png)
+![](https://github.com/bounswe/bounswe2020group4/blob/master/diagrams/sequence_diagrams/Cancel%20Order.png)
