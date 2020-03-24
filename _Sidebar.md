@@ -8,7 +8,10 @@
   *  [Customer](https://github.com/bounswe/bounswe2020group4/wiki/Scenario:-Customer-User)
   *  [Vendor](https://github.com/bounswe/bounswe2020group4/wiki/Scenario:-Vendor)
   *  [Guest](https://github.com/bounswe/bounswe2020group4/wiki/Scenario:-Guest-user)
-
+* Design Documents
+  * [Sequence diagrams](https://github.com/bounswe/bounswe2020group4/wiki/Sequence-Diagrams)
+  * [Use case diagram](https://github.com/bounswe/bounswe2020group4/wiki/Use-Case-Diagram)
+  * [Class diagram](https://github.com/bounswe/bounswe2020group4/wiki/Class-Diagram)
 ***
 
 ### :busts_in_silhouette: Group Members
