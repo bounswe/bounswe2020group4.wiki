@@ -67,6 +67,7 @@
 
     * **1.1.1.4 Admin**
         * **1.1.1.4.1** Admins shall be able to ban customers or vendors.
+        * **1.1.1.4.2** Admins shall be able to remove malicious comments.
 
 * **1.1.2 Social Interactions**
     * **1.1.2.1** Customer users shall send message to vendors who are seller of the products they buy. 
