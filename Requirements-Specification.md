@@ -1,12 +1,13 @@
 #  Glossary
 * **Campaign:** Campaigns include discounts for buying in bulk (discount on a single product is not included) such as but not limited to: buying 3 items but paying for 2, discount of 10% for orders more than 100 TL, free shipment.  
+* **Cart:** A functionality for customer users that enables them to save the products they want to buy. The customers can then order the products saved in the list to buy them all at once.
 * **Combinative search:** Searching mechanism that allows users to filter the results of a search by multiple attributes. For example, a user searching for 'hat' can filter the results by criteria A and B, and then sort by Y.
 * **Comment:** Text displayed on product pages written by customers. Customers explain and discuss about their shopping experience via this functionality.
 * **Customer**: A logged-in user with the special privileges of creating wish-lists, ordering products and tracking orders.
 * **Guest user:** A non-logged in user with the ability to search, display and read comments on products.
 * **GDPR:** Abbreviation(**G**eneral **D**ata **P**rotection **R**egulation) for the regulation in European Union law on data protection and privacy in the European Union and the European Economic Area. Its primary goal is to give control to individuals over their personal data. 
 * **KVKK:** Abbreviation(**K**işisel **V**erilerin **K**orunması **K**anunu) for the law introduced by Republic of Turkey to regulate how personal data should be respected, used and processed by individuals and organizations to protect basic rights and liberties of citizens.
-* **List:** A functionality for customer users that enables them to save the products they want to buy. The customers can then order the products saved in the list to buy them all at once.
+* **List:** A page for customers to keep track of the products they are interested in.
 * **Notification:** Message sent by the platform to notify users of an event (i.e. item price changes, direct messages, etc.)
 * **Order processing stage:** Time-frame between a customer ordering product and them receiving it.
 * **Orders Page:** A special page for customers and vendors. Customers can track their orders and interact with their orders on this page (e.g. cancel an order, message a vendor, etc.). Vendors can also track the orders made for their products and cancel the orders in case of a problem (such as stock issues). 
