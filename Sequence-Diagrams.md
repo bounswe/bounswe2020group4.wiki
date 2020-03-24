@@ -12,3 +12,6 @@
 
 ## Return Product
 ![](https://github.com/bounswe/bounswe2020group4/blob/master/diagrams/sequence_diagrams/Return%20Product.png)
+
+## Add Product to Cart
+![](https://github.com/bounswe/bounswe2020group4/blob/master/diagrams/sequence_diagrams/Add%20Product%20to%20Cart.png)
