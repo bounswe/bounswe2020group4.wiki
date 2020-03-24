@@ -5,3 +5,8 @@
 ## Cancel Order
 
 ![](https://github.com/bounswe/bounswe2020group4/blob/master/diagrams/sequence_diagrams/Cancel%20Order.png)
+
+## Signing up as a Customer
+
+![](https://github.com/bounswe/bounswe2020group4/blob/master/diagrams/sequence_diagrams/Customer%20SignUp.png)
+
