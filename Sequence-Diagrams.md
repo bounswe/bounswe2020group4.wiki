@@ -10,3 +10,5 @@
 
 ![](https://github.com/bounswe/bounswe2020group4/blob/master/diagrams/sequence_diagrams/Customer%20SignUp.png)
 
+## Return Product
+![](https://github.com/bounswe/bounswe2020group4/blob/master/diagrams/sequence_diagrams/Return%20Product.png)
