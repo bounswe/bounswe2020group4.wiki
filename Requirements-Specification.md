@@ -91,7 +91,7 @@
 
 * **1.2.1 Search**
     * **1.2.1.1 Searching Mechanism**
-        * **1.2.1.1.1** Searching products shall utilize all information available in product pages & vendor profiles, such as names, features and ratings.
+        * **1.2.1.1.1** Searching Mechanism shall utilize product names, features, vendor names,vendor location, customer reviews and ratings.
         * **1.2.1.1.2** Searching Mechanism shall include **semantic search** (search for similar products).
         * **1.2.1.1.3** Searching Mechanism shall include **combinative search**.
     * **1.2.1.2 Filtering Mechanism**
@@ -169,7 +169,7 @@
 * **2.1.4** Platform shall be [Dockerized](https://en.wikipedia.org/wiki/Docker_(software)).
 * **2.1.5** Open-source software with appropriate use permissions shall be used, as long as it is properly attributed and documented, and unless otherwise specified.
 * **2.1.6** System shall support Turkish and English characters. 
-* **2.1.7** Communication between different user types shall be in real-time.
+* **2.1.7** Direct messaging feature implemented between different user types shall be in real-time.
 * **2.1.8** Users shall be able to access the platform via a web browser or Android mobile device.
 
 
