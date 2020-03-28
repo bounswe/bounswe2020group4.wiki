@@ -21,3 +21,6 @@
 
 ## Remove Product from Cart
 ![](https://github.com/bounswe/bounswe2020group4/blob/master/diagrams/sequence_diagrams/Remove%20Product%20From%20Cart.png)
+
+## Sign Up as Vendor
+![](https://github.com/bounswe/bounswe2020group4/blob/master/diagrams/sequence_diagrams/Vendor%20Sign%20Up.png)
