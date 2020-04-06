@@ -38,7 +38,7 @@
 |--------------|-----------|-----------|-------------------------|-------------------------|
 |1|Salih Kasım Benli|Taking meeting notes and creating issues|12.03.2020 Thursday@23.59|13.03.2020 Thursday@14.00|
 |2|Ali Berke Özdemir|Creating a poll to finalize brand and logo decision|12.03.2020 Thursday@23.59|12.03.2020 Thursday@22.00|
-|3|Salih Kasım Benli, Emre Girgin, Eylül Yalçınkaya, Çağrı Çiftçi|Creating class diagram|21.03.2020 Saturday@23.59||
+|3|Salih Kasım Benli, Emre Girgin, Eylül Yalçınkaya, Çağrı Çiftçi|Creating class diagram|21.03.2020 Saturday@23.59|24.03.2020 Monday@14.00|
 |4|Berkay Alkan, Koray Çetin, Burak Çuhadar, Katariina Korolainen, Mehmet Erdinç Oğuz, Ali Berke Özdemir, Muhammed Olcayto Türker|Creating use case diagram|21.03.2020 Saturday@23.59||
 |5|Everyone except Erdinç|Creating 1 sequence diagram|23.03.2020 Monday@23.59||
 |6|Everyone|Voting the poll Berke created|17.03.2020 Tuesday@23.59||
