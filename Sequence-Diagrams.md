@@ -24,3 +24,6 @@
 
 ## Sign Up as Vendor
 ![](https://github.com/bounswe/bounswe2020group4/blob/master/diagrams/sequence_diagrams/Vendor%20Sign%20Up.png)
+
+## Sign In
+![](https://github.com/bounswe/bounswe2020group4/blob/master/diagrams/sequence_diagrams/Sign-in.png)
