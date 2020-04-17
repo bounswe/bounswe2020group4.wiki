@@ -20,8 +20,8 @@
 
 
 ### Discussion
-- A conversation about the state of health of the each attendee.
-- Review of assignment and general discussion about the Project Plan & RAM from lecture.
+- A conversation about the state of health of each attendee.
+- Review of assignment and general discussion about the Project Plan & RAM from the lecture.
 - Examination of some of the project's from the last year ([Group1](https://github.com/bounswe/bounswe2019group1/wiki/Project_Plan), [Group2](https://github.com/bounswe/bounswe2019group2/wiki/Project-Plan)) Project Plan & Gantt Chart and Milestones.
 - Short term analysis of the assignment such as separating the activities and tasks that we have done so far and the ones we are going to accomplish.
 - Assignment some of those separated tasks, listed below.
@@ -37,7 +37,7 @@
 |3|Eylül Yalçınkaya, Salih Kasım Benli, Berkay Alkan, Burak Çuhadar, TBA |Extracting the past work from Github repository and Meeting Notes from past|19.04.2020 Sunday@23.59||
 |4|Emre Girgin|Project Plan of the Milestones to be prepared|18.04.2020 Saturday@23.59||
 |5|Mehmet Erdinç Oğuz|Listing the tasks of Project Plan for the future work|18.04.2020 Saturday@23.59||
-|6|Katariina Korolainen|Assignment of the future work tasks|19.04.2020 Sunday@23.59||
+|6|Katariina Korolainen|Distributing of the future work tasks|19.04.2020 Sunday@23.59||
 |7|Katariina Korolainen|Transferring the Project Plan to [ProjectLibre](https://www.projectlibre.com/)|20.04.2020 Monday@23.59||
 |8|Salih Kasım Benli|Creating doodle for the RAM meeting|16.04.2020 Thursday@23.59|16.04.2020 Thursday@22.30|
 |9|TBA|Creating RAM|20.04.2020 Monday@23.59||
