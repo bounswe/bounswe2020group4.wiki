@@ -149,7 +149,7 @@
 * **1.2.8 Payment**
     * **1.2.8.1** When a customer makes a purchase, the platform shall keep the money for three days. When the user approves that they got the product, money shall be transferred to the vendor.
     * **1.2.8.2** If the cargo has not arrived to the customer yet, the customer shall extend the period for approval of the product.
-    * **1.2.8.3** Customers shall approve an e-commerce shopping agreement to be able to make the payment.
+    * **1.2.8.3** System shall not accept the payment if the customer does not approve an e-commerce shopping agreement.
     * **1.2.8.4** Customers shall approve an KVKK agreement after writing the payment information.
 
 
