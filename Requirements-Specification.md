@@ -82,7 +82,7 @@
     * **1.1.3.3** E-mail address and user type pairs shall be unique. (i.e. there can be a customer and a vendor accounts using the same e-mail.
     * **1.1.3.4** User passwords should be in the form of alphanumeric and at least 6 characters long.
     * **1.1.3.5** Google account should be used for signing up/in.
-    * **1.1.3.6** During registration, the email address should be verified.
+    * **1.1.3.6** During registration, the email address should be verified with a confirmation mail.
     * **1.1.3.7** All user types shall accept a KVKK agreement to signup.
 
 </details>
