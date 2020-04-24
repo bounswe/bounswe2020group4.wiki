@@ -25,6 +25,10 @@
 
 ### Action Items
 
-|Task No.|Person|Task|Deadline|Completion time|    
+|Task No.|Person|Task|Deadline|Completion time|    Creating the RAM
 |--------------|-----------|-----------|-------------------------|-------------------------|
+|1|||||
+|1|||||
+|1|||||
+|1|||||
 |1|||||
