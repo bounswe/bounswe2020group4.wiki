@@ -21,7 +21,13 @@
 - Creating tasks from assignments and assigning them to group members.
 
 ### Discussion
-- 
+- New tasks were created according to the feedback about project plan and RAM. 
+- Milestone 1 and Milestone 2 assignments were discussed.
+- Some old projects' Milestone 1 reports were examined.
+- New tasks were created for Milestone 1 assignment.
+- Salih and Berke showed some technologies we will use for implementation like AWS and Postman.
+- Feedback for the diagrams were checked out again.
+- New tasks were assigned to group members.
 
 ### Action Items
 
