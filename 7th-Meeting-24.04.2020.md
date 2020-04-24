@@ -21,7 +21,7 @@
 - Creating tasks from assignments and assigning them to group members.
 
 ### Discussion
-- New tasks were created according to the feedback about project plan and RAM. 
+- The feedback about project plan and RAM was discussed and new tasks were created. 
 - Milestone 1 and Milestone 2 assignments were discussed.
 - Some old projects' Milestone 1 reports were examined.
 - New tasks were created for Milestone 1 assignment.
