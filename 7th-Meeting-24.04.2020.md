@@ -3,17 +3,17 @@
 * Online Zoom Meeting
 
 ### Attendees
-- [ ] Berkay Alkan
-- [ ] Salih Kasım Benli
+- [x] Berkay Alkan
+- [x] Salih Kasım Benli
 - [ ] Koray Çetin
 - [ ] Çağrı Çiftçi
-- [ ] Burak Çuhadar
-- [ ] Emre Girgin
+- [x] Burak Çuhadar
+- [x] Emre Girgin
 - [ ] Katariina Korolainen
-- [ ] Mehmet Erdinç Oğuz
-- [ ] Ali Berke Özdemir
-- [ ] Muhammed Olcayto Türker
-- [ ] Eylül Yalçınkaya
+- [x] Mehmet Erdinç Oğuz
+- [x] Ali Berke Özdemir
+- [x] Muhammed Olcayto Türker
+- [x] Eylül Yalçınkaya
 
 ### Agenda
 - 
