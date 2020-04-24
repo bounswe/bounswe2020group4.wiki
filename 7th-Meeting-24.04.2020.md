@@ -16,8 +16,9 @@
 - [x] Eylül Yalçınkaya
 
 ### Agenda
-- 
-
+- Talking about the feedback which is about project plan and RAM.
+- Discussion about Milestone 1 and Milestone 2 assignments.
+- Creating tasks from assignments and assigning them to group members.
 
 ### Discussion
 - 
