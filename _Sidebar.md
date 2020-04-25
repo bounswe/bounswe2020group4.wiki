@@ -13,6 +13,7 @@
   * [Use case diagram](https://github.com/bounswe/bounswe2020group4/wiki/Use-Case-Diagram)
   * [Class diagram](https://github.com/bounswe/bounswe2020group4/wiki/Class-Diagram)
 * [Project Plan](https://github.com/bounswe/bounswe2020group4/wiki/Project-Plan)
+* [RAM](https://github.com/bounswe/bounswe2020group4/wiki/RAM)
 
 ***
 
