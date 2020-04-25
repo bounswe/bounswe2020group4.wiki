@@ -1,0 +1,1 @@
+![](https://github.com/bounswe/bounswe2020group4/blob/master/RAM.png)
