@@ -37,7 +37,7 @@
 |3|Eylül Yalçınkaya, Salih Kasım Benli, Berkay Alkan, Burak Çuhadar, TBA |Extracting the past work from Github repository and Meeting Notes from past|19.04.2020 Sunday@23.59||
 |4|Emre Girgin|Project Plan of the Milestones to be prepared|18.04.2020 Saturday@23.59|18.04.2020 Saturday@22.15|
 |5|Mehmet Erdinç Oğuz|Listing the tasks of Project Plan for the future work|18.04.2020 Saturday@23.59||
-|6|Katariina Korolainen|Distributing the future work tasks among team members|19.04.2020 Sunday@23.59||
-|7|Katariina Korolainen|Transferring the Project Plan to [ProjectLibre](https://www.projectlibre.com/)|20.04.2020 Monday@23.59||
+|6|Katariina Korolainen|Distributing the future work tasks among team members|19.04.2020 Sunday@23.59|20.04.2020 Monday@20.00|
+|7|Katariina Korolainen|Transferring the Project Plan to [ProjectLibre](https://www.projectlibre.com/)|20.04.2020 Monday@23.59|20.04.2020 Monday@20.00|
 |8|Salih Kasım Benli|Creating doodle for the RAM meeting|16.04.2020 Thursday@23.59|16.04.2020 Thursday@22.30|
 |9|TBA|Creating RAM|20.04.2020 Monday@23.59||
