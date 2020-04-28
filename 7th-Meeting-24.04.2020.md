@@ -34,7 +34,7 @@
 |Task No.|Person|Task|Deadline|Completion time|    
 |--------------|-----------|-----------|-------------------------|-------------------------|
 |1|Burak Çuhadar|Creating the RAM|27.04.2020 Monday@23.59||
-|2|Mehmet Erdinç Oğuz|Adding CMPE451 tasks from requirements to project plan|27.04.2020 Monday@23.59||
+|2|Mehmet Erdinç Oğuz|Adding CMPE451 tasks from requirements to project plan|27.04.2020 Monday@23.59|25 April 2020|
 |3|Ali Berke Özdemir|Writing executive summary of Milestone 1|01.05.2020 Friday@23.59||
 |4|Eylül Yalçınkaya|Writing status and evaluation of deliverables of Milestone 1|01.05.2020 Friday@23.59||
 |5|Berkay Alkan|Writing evaluation of tools and processes of Milestone 1|01.05.2020 Friday@23.59||
