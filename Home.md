@@ -2,8 +2,6 @@
 Welcome to our wiki page! We are Group 4 of CMPE352. We will be documenting our progress here throughout this course. To navigate our wiki page, you can use the links in the sidebar.
 
 ![WhatsApp Image 2020-02-20 at 13 53 23](https://user-images.githubusercontent.com/32366183/75062042-08399900-54f3-11ea-8422-a9f8eae829d6.jpeg)
-### :house: [Home](https://github.com/bounswe/bounswe2020group4/wiki)
-* [Labels Guide](https://github.com/bounswe/bounswe2020group4/wiki/Labels-Guide)
 ### :computer: The Project
 * [Requirements Specification](https://github.com/bounswe/bounswe2020group4/wiki/Requirements-Specification)
 * [Project Description](https://github.com/bounswe/bounswe2020group4/blob/master/CMPE352_Spring20192020_ECommercePlatform.pdf)
@@ -55,6 +53,3 @@ Welcome to our wiki page! We are Group 4 of CMPE352. We will be documenting our 
 * [1<sup>st</sup> Customer Meeting - 02.03.2020](https://github.com/bounswe/bounswe2020group4/wiki/Customer-Meeting-Notes-%231-(02.03.2020))
 
 ***
-
-### :phone: [Communication Plan](https://github.com/bounswe/bounswe2020group4/wiki/Communication-Plan)
-### :question: [Questions about the project](https://github.com/bounswe/bounswe2020group4/wiki/Questions-about-the-project)
