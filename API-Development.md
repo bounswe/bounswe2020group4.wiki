@@ -64,15 +64,17 @@ As you can observe the location values of the request are embedded into the URL 
 
 You can check the documentation itself [here](https://developers.google.com/maps/documentation/timezone/start?hl=en_US).
 
- 
-
-
 ## What is the Endpoint?
 
 The endpoint is the server-side end of the request-response cycle. Endpoints generally contain a URL and the API sends a request to this URL. The key provided by the developer, generally concatenated to the endpoint URL, but other types of authentications are available, of course. <br>
 
 The URL of the endpoint of the example given above is the `timezone_url` variable, for instance. <br>
 
+## How to develop your own API?
+//TODO
+
+## How to deploy an API?
+//TODO
 
 ### References:
 
