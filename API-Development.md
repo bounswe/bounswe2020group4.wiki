@@ -81,3 +81,5 @@ The URL of the endpoint of the example given above is the `timezone_url` variabl
 1. [API vs RESTfulAPI](https://www.freelancinggig.com/blog/2018/11/02/what-is-the-difference-between-api-and-rest-api/)
 2. [MuleSoft Advertisement](https://youtu.be/s7wmiS2mSXY)
 3. [Endpoints](https://smartbear.com/learn/performance-monitoring/api-endpoints/)
+4. [Requests Library](https://requests.readthedocs.io/en/master/)
+5. [Google APIs](https://console.developers.google.com/apis/library)
