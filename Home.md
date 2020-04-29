@@ -2,3 +2,59 @@
 Welcome to our wiki page! We are Group 4 of CMPE352. We will be documenting our progress here throughout this course. To navigate our wiki page, you can use the links in the sidebar.
 
 ![WhatsApp Image 2020-02-20 at 13 53 23](https://user-images.githubusercontent.com/32366183/75062042-08399900-54f3-11ea-8422-a9f8eae829d6.jpeg)
+### :house: [Home](https://github.com/bounswe/bounswe2020group4/wiki)
+* [Labels Guide](https://github.com/bounswe/bounswe2020group4/wiki/Labels-Guide)
+### :computer: The Project
+* [Requirements Specification](https://github.com/bounswe/bounswe2020group4/wiki/Requirements-Specification)
+* [Project Description](https://github.com/bounswe/bounswe2020group4/blob/master/CMPE352_Spring20192020_ECommercePlatform.pdf)
+* [Logo and project name ideas](https://github.com/bounswe/bounswe2020group4/wiki/Ideas-for-project-name-and-logo)
+* Scenarios and Mockups
+  *  [Customer](https://github.com/bounswe/bounswe2020group4/wiki/Scenario:-Customer-User)
+  *  [Vendor](https://github.com/bounswe/bounswe2020group4/wiki/Scenario:-Vendor)
+  *  [Guest](https://github.com/bounswe/bounswe2020group4/wiki/Scenario:-Guest-user)
+* Design Documents
+  * [Sequence diagrams](https://github.com/bounswe/bounswe2020group4/wiki/Sequence-Diagrams)
+  * [Use case diagram](https://github.com/bounswe/bounswe2020group4/wiki/Use-Case-Diagram)
+  * [Class diagram](https://github.com/bounswe/bounswe2020group4/wiki/Class-Diagram)
+* [Project Plan](https://github.com/bounswe/bounswe2020group4/wiki/Project-Plan)
+* [RAM](https://github.com/bounswe/bounswe2020group4/wiki/RAM)
+
+***
+
+### :busts_in_silhouette: Group Members
+* [Burak Çuhadar](https://github.com/bounswe/bounswe2020group4/wiki/Burak-%C3%87uhadar)
+* [Mehmet Erdinç Oğuz](https://github.com/bounswe/bounswe2020group4/wiki/Mehmet-Erdinç-Oğuz)
+* [Koray Cetin](https://github.com/bounswe/bounswe2020group4/wiki/Koray-Cetin)
+* [Eylül Yalçınkaya (Communicator)](https://github.com/bounswe/bounswe2020group4/wiki/Eylül-Yalçınkaya)
+* [Emre Girgin](https://github.com/bounswe/bounswe2020group4/wiki/Emre-Girgin)
+* [Salih Kasım Benli](https://github.com/bounswe/bounswe2020group4/wiki/Salih-Kasım-Benli)
+* [Berke Özdemir](https://github.com/bounswe/bounswe2020group4/wiki/Berke-%C3%96zdemir)
+* [Katariina Korolainen](https://github.com/bounswe/bounswe2020group4/wiki/Katariina-Korolainen)
+* [Berkay Alkan](https://github.com/bounswe/bounswe2020group4/wiki/Berkay-Alkan)
+* [M. Olcayto Türker](https://github.com/bounswe/bounswe2020group4/wiki/M.Olcayto-T%C3%BCrker)
+* [Çağrı Çiftçi](https://github.com/bounswe/bounswe2020group4/wiki/%C3%87a%C4%9Fr%C4%B1-%C3%87ift%C3%A7i)
+
+***
+
+### :microscope: Research
+* [Favourite GitHub Repos](https://github.com/bounswe/bounswe2020group4/wiki/Favourite-GitHub-Repos)
+* [Git Tutorial](https://github.com/bounswe/bounswe2020group4/wiki/Git-Tutorial)
+* [W3C Standards](https://github.com/bounswe/bounswe2020group4/wiki/W3C-Standards)
+* [W3C Activity Streams Standards](https://github.com/bounswe/bounswe2020group4/wiki/W3C-Activity-Streams)
+* [API Development](https://github.com/bounswe/bounswe2020group4/wiki/API-Development)
+***
+
+### :scroll: Meeting Notes
+* [1<sup>st</sup> Meeting - 14.02.2020](https://github.com/bounswe/bounswe2020group4/wiki/Meeting-Notes-%231-(14.02.2020))
+* [2<sup>nd</sup> Meeting - 20.02.2020](https://github.com/bounswe/bounswe2020group4/wiki/2nd-Meeting---20.02.2020)
+* [3<sup>rd</sup> Meeting - 27.02.2020](https://github.com/bounswe/bounswe2020group4/wiki/3rd-Meeting---27.02.2020)
+* [4<sup>th</sup> Meeting - 05.03.2020](https://github.com/bounswe/bounswe2020group4/wiki/4th-Meeting-05.03.2020)
+* [5<sup>th</sup> Meeting - 11.03.2020](https://github.com/bounswe/bounswe2020group4/wiki/5th-Meeting---11.03.2020)
+* [6<sup>th</sup> Meeting - 16.04.2020](https://github.com/bounswe/bounswe2020group4/wiki/Meeting-Notes-%236-(16.04.2020))
+* [7<sup>th</sup> Meeting - 24.04.2020](https://github.com/bounswe/bounswe2020group4/wiki/7th-Meeting-24.04.2020)
+* [1<sup>st</sup> Customer Meeting - 02.03.2020](https://github.com/bounswe/bounswe2020group4/wiki/Customer-Meeting-Notes-%231-(02.03.2020))
+
+***
+
+### :phone: [Communication Plan](https://github.com/bounswe/bounswe2020group4/wiki/Communication-Plan)
+### :question: [Questions about the project](https://github.com/bounswe/bounswe2020group4/wiki/Questions-about-the-project)
