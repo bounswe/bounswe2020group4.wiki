@@ -34,7 +34,7 @@
 |--------------|-----------|-----------|-------------------------|-------------------------|
 |1|Emre Girgin|Taking meeting notes and creating issues|16.04.2020 Thursday@23.59|16.04.2020 Thursday@22.45|
 |2|Berkay Alkan|Preparing the next meeting's agenda|22.04.2020 Wednesday@23.59||
-|3|Eylül Yalçınkaya, Salih Kasım Benli, Berkay Alkan, Burak Çuhadar, TBA |Extracting the past work from Github repository and Meeting Notes from past|19.04.2020 Sunday@23.59||
+|3|Eylül Yalçınkaya, Salih Kasım Benli, Berkay Alkan, Burak Çuhadar, TBA |Extracting the past work from Github repository and Meeting Notes from past|19.04.2020 Sunday@23.59|19.04.2020 Sunday@22.00|
 |4|Emre Girgin|Project Plan of the Milestones to be prepared|18.04.2020 Saturday@23.59|18.04.2020 Saturday@22.15|
 |5|Mehmet Erdinç Oğuz|Listing the tasks of Project Plan for the future work|18.04.2020 Saturday@23.59||
 |6|Katariina Korolainen|Distributing the future work tasks among team members|19.04.2020 Sunday@23.59|20.04.2020 Monday@20.00|
