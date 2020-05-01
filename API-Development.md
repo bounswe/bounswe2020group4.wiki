@@ -89,7 +89,7 @@ The developer writes the blueprint of his API using the editor which is in the m
 
 ![Swagger Export](https://github.com/egirgin/kaggle_competition_trendyol/blob/master/export%20swagger.JPG)
 
-Using the extendable menu from the right top called "Export", the developer may convert his design to an SDK written in a programming language like Python, Java, or NodeJS. This process is called _Swagger-to-Code_ The exported SDK is deployable. Also, the developer can create a document for his API using export options or dump his API in the JSON format.  
+Using the extendable menu from the right top called "Export", the developer may convert his design to an SDK written in a programming language like Python, Java, or NodeJS. This process is called _Swagger-to-Code_. Also, the developer can create a document for his API using export options or dump his API in the JSON format. Those exported types are deployable.
 
 Note: We can refer to another API using `$ref` tag in the OpenAPI. [Link](https://swagger.io/docs/specification/using-ref/)
 
