@@ -42,4 +42,4 @@
 |4|Çağrı Çiftçi|Writing status and evaluation of deliverables of Milestone 2|15.05.2020 Friday@23.59||
 |5|Çağrı Çiftçi|Preparing the current meeting's agenda and organizing next meeting|02.05.2020 Saturday@23:59|02.05.2020 Saturday@01:00|
 |6|Emre Girgin|Asking questions that prepared in the meeting to the TA|05.05.2020 Tuesday@23:59||
-|7|Every group member|Writing summary of individual work for Milestone 2|01.05.2020 Friday@23:59||
+|7|Every group member|Writing summary of individual work for Milestone 2|15.05.2020 Friday@23:59||
