@@ -33,15 +33,15 @@
 
 |Task No.|Person|Task|Deadline|Completion time|    
 |--------------|-----------|-----------|-------------------------|-------------------------|
-|1|Burak Çuhadar|Creating the RAM|27.04.2020 Monday@23.59|25.04.2020 Saturday@20.00|
-|2|Mehmet Erdinç Oğuz|Adding CMPE451 tasks from requirements to project plan|27.04.2020 Monday@23.59||
-|3|Ali Berke Özdemir|Writing executive summary of Milestone 1|01.05.2020 Friday@23.59||
-|4|Eylül Yalçınkaya|Writing status and evaluation of deliverables of Milestone 1|01.05.2020 Friday@23.59||
-|5|Berkay Alkan|Writing evaluation of tools and processes of Milestone 1|01.05.2020 Friday@23.59|01.05.2020@20:50|
-|6|Every group member|Writing summary of individual work for Milestone 1|01.05.2020 Friday@23.59||
-|7|Salih Kasım Benli|Finalizing Milestone 1|03.05.2020 Sunday@23.59||
-|8|Burak Çuhadar|Finalizing use case diagram|01.05.2020 Friday@23.59|01.05.2020 Friday@20.49|
-|9|Muhammed Olcayto Türker|Finalizing sequence diagrams|01.05.2020 Friday@23.59||
-|10|Çağrı Çiftçi|Finalizing class diagram|01.05.2020 Friday@23.59||
-|11|Emre Girgin and Mehmet Erdinç Oğuz|Resarch about the implementation part and the tools|01.05.2020 Friday@23.59||
-|12|Muhammed Olcayto Türker|Preparing the next meeting's agenda|29.04.2020 Wednesday@23.59||
+|1|Burak Çuhadar|Creating the RAM|27.04.2020 Monday@23.59|25.04.2020 Saturday@20:00|
+|2|Mehmet Erdinç Oğuz|Adding CMPE451 tasks from requirements to project plan|27.04.2020 Monday@23:59||
+|3|Ali Berke Özdemir|Writing executive summary of Milestone 1|01.05.2020 Friday@23:59||
+|4|Eylül Yalçınkaya|Writing status and evaluation of deliverables of Milestone 1|01.05.2020 Friday@23:59||
+|5|Berkay Alkan|Writing evaluation of tools and processes of Milestone 1|01.05.2020 Friday@23:59|01.05.2020@20:50|
+|6|Every group member|Writing summary of individual work for Milestone 1|01.05.2020 Friday@23:59||
+|7|Salih Kasım Benli|Finalizing Milestone 1|03.05.2020 Sunday@23:59||
+|8|Burak Çuhadar|Finalizing use case diagram|01.05.2020 Friday@23:59|01.05.2020 Friday@20:49|
+|9|Muhammed Olcayto Türker|Finalizing sequence diagrams|01.05.2020 Friday@23:59||
+|10|Çağrı Çiftçi|Finalizing class diagram|01.05.2020 Friday@23:59||
+|11|Emre Girgin and Mehmet Erdinç Oğuz|Resarch about the implementation part and the tools|01.05.2020 Friday@23:59||
+|12|Muhammed Olcayto Türker|Preparing the next meeting's agenda|29.04.2020 Wednesday@23:59||
