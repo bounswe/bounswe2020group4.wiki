@@ -87,7 +87,7 @@ Here is a screenshot to analyze:
 
 The developer writes the blueprint of his API using the editor which is in the middle of the screen. The syntax of the blueprint is provided by the specification, which is OpenAPI in this example since we are analyzing the Swagger platform. However, the tools that can be observed at the rest of the screen are provided by the platform, which is Swagger. Swagger renders your blueprint and adds items regarding your design to the interface. Thus, the developer gains much more assistance while designing an API.
 
-![Swagger Export](https://github.com/egirgin/kaggle_competition_trendyol/blob/master/export%20swagger.JPG)
+![Swagger Export](https://github.com/egirgin/kaggle_competition_trendyol/blob/master/export%20swagger.JPG)         ![Swagger JSON](https://github.com/egirgin/kaggle_competition_trendyol/blob/master/json%20swagger.JPG)
 
 Using the extendable menu from the right top called "Export", the developer may convert his design to an SDK written in a programming language like Python, Java, or NodeJS. This process is called _Swagger-to-Code_. Also, the developer can create a document for his API using export options or dump his API in the JSON format. Those exported types are deployable.
 
@@ -110,3 +110,4 @@ Note: We can refer to another API using `$ref` tag in the OpenAPI. [Link](https:
 10. [API Desc. Lang. Comparison](https://www.slideshare.net/SOA_Software/api-description-languages)
 11. [Swagger: Developing API](https://swagger.io/blog/api-development/how-to-build-an-api/)
 12. [Getting started with Swagger](https://youtu.be/K4ftoyg31qs)
+13. [Rest to AWS](https://youtu.be/kE6EEHr8B4U)
