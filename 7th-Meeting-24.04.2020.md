@@ -40,7 +40,7 @@
 |5|Berkay Alkan|Writing evaluation of tools and processes of Milestone 1|01.05.2020 Friday@23.59||
 |6|Every group member|Writing summary of individual work for Milestone 1|01.05.2020 Friday@23.59||
 |7|Salih Kasım Benli|Finalizing Milestone 1|03.05.2020 Sunday@23.59||
-|8|Burak Çuhadar|Finalizing use case diagram|01.05.2020 Friday@23.59||
+|8|Burak Çuhadar|Finalizing use case diagram|01.05.2020 Friday@23.59|01.05.2020 Friday@20.49|
 |9|Muhammed Olcayto Türker|Finalizing sequence diagrams|01.05.2020 Friday@23.59||
 |10|Çağrı Çiftçi|Finalizing class diagram|01.05.2020 Friday@23.59||
 |11|Emre Girgin and Mehmet Erdinç Oğuz|Resarch about the implementation part and the tools|01.05.2020 Friday@23.59||
