@@ -19,5 +19,5 @@
 ![](https://github.com/bounswe/bounswe2020group4/blob/master/diagrams/sequence_diagrams/Remove%20Product%20From%20Cart.png)
 
 ## Vendor Adding Product
-![]
-(https://github.com/bounswe/bounswe2020group4/blob/master/diagrams/sequence_diagrams/Vendor%20adding%20product.png)
+
+![](https://github.com/bounswe/bounswe2020group4/blob/master/diagrams/sequence_diagrams/Vendor%20adding%20product.png)
