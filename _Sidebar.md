@@ -48,6 +48,7 @@
 * [5<sup>th</sup> Meeting - 11.03.2020](https://github.com/bounswe/bounswe2020group4/wiki/5th-Meeting---11.03.2020)
 * [6<sup>th</sup> Meeting - 16.04.2020](https://github.com/bounswe/bounswe2020group4/wiki/Meeting-Notes-%236-(16.04.2020))
 * [7<sup>th</sup> Meeting - 24.04.2020](https://github.com/bounswe/bounswe2020group4/wiki/7th-Meeting-24.04.2020)
+* [8<sup>th</sup> Meeting - 01.05.2020](https://github.com/bounswe/bounswe2020group4/wiki/8th-Meeting-01.05.2020)
 * [1<sup>st</sup> Customer Meeting - 02.03.2020](https://github.com/bounswe/bounswe2020group4/wiki/Customer-Meeting-Notes-%231-(02.03.2020))
 
 ***
