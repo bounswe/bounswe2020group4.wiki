@@ -36,7 +36,7 @@
 
 |Task No.|Person|Task|Deadline|Completion time|    
 |--------|------|----|--------|---------------|
-|1|Emre Girgin|Taking Notes and creating issues|10.05.2020 Sunday@23.59||
+|1|Emre Girgin|Taking Notes and creating issues|10.05.2020 Sunday@23.59|10.05.2020 Sunday@20.00|
 |2|Everyone|Implementing individual endpoints|13.05.2020 Wednesday@23.59||
 |3|Koray Çetin|Creating main files and MongoDB connection|12.03.2020 Tuesday@23.59||
 |4|Eylül Yalçınkaya, Mehmet Erdinç Oğuz, Çağrı Çiftçi, Berkay Alkan|Implementing front-end|15.05.2020 Friday@23.59||
