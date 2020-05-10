@@ -55,7 +55,7 @@
 |4|Emre Girgin|COVID-19 numbers in Turkey|
 |5|Burak Çuhadar|WHO news|
 |6|Eylül Yalçınkaya|Suggest a book by author|
-|7|Mehmet Erdinç Oğuz|Get a playlist suggestion by COVI19 keyword |
+|7|Mehmet Erdinç Oğuz|Get a playlist suggestion by COVID-19 keyword |
 |8|Koray Çetin|Distance between client and nearby vendor (using dummy data) |
 |9|Katariina Korolainen|Astronomy picture of the day APOD |
 |10|Ali Berke Özdemir|Login - Google|
