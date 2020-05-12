@@ -60,6 +60,6 @@
 |9|Katariina Korolainen|Astronomy picture of the day APOD |
 |10|Ali Berke Özdemir|Login - Google|
 |11|TBA|Distance between client and nearby hospital (using dummy data)|
-|12|TBA|Suggest a book by keyword|
+|12|Salih Kasım Benli|Suggest a book by keyword|
 
 
