@@ -50,6 +50,9 @@ Welcome to our wiki page! We are Group 4 of CMPE352. We will be documenting our 
 * [5<sup>th</sup> Meeting - 11.03.2020](https://github.com/bounswe/bounswe2020group4/wiki/5th-Meeting---11.03.2020)
 * [6<sup>th</sup> Meeting - 16.04.2020](https://github.com/bounswe/bounswe2020group4/wiki/Meeting-Notes-%236-(16.04.2020))
 * [7<sup>th</sup> Meeting - 24.04.2020](https://github.com/bounswe/bounswe2020group4/wiki/7th-Meeting-24.04.2020)
+* [8<sup>th</sup> Meeting - 01.05.2020](https://github.com/bounswe/bounswe2020group4/wiki/8th-Meeting-01.05.2020)
+* [9<sup>th</sup> Meeting - 10.05.2020](https://github.com/bounswe/bounswe2020group4/wiki/Meeting-Notes-%239-(10.05.2020))
+* [10<sup>th</sup> Meeting - 17.05.2020](https://github.com/bounswe/bounswe2020group4/wiki/Meeting-Notes-%2310-(17.05.2020))
 * [1<sup>st</sup> Customer Meeting - 02.03.2020](https://github.com/bounswe/bounswe2020group4/wiki/Customer-Meeting-Notes-%231-(02.03.2020))
 
 ***
