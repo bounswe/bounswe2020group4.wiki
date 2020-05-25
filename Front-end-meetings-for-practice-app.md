@@ -82,8 +82,8 @@
 |1|Mehmet Erdinç Oğuz|Preparing the containers for each endpoint|May 21st, 2020 23.59|
 |2|Mehmet Erdinç Oğuz|Implementing front-end for /suggestBook and /random-playlist|May 23rd, 2020 23.59|
 |3|Eylül Yalçınkaya|Implementing front-end for /apod, /quote and /vendor/nearest|May 23rd, 2020 23.59|
-|4|Berkay Alkan|Implementing front-end for /weather/daily and /covid/news |May 23rd, 2020 23.59|
-|5|Çağrı Çiftçi|Implementing front-end for /weather-important-cities and /tryusd |May 23rd, 2020 23.59|
+|4|Berkay Alkan|Implementing front-end for /weather/daily, /covid/news and /tryusd |May 23rd, 2020 23.59|
+|5|Çağrı Çiftçi|Implementing front-end for /weather-important-cities |May 23rd, 2020 23.59|
 
 # 4th meeting
 
