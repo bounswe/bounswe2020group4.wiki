@@ -36,7 +36,7 @@
 
 |Task No.|Person|Task|Deadline|Completion time|    
 |--------------|-----------|-----------|-------------------------|-------------------------|
-|1|Burak Çuhadar|Writing evaluation of tools and processes of Milestone 2|15.05.2020 Friday@23.59||
+|1|Burak Çuhadar|Writing evaluation of tools and processes of Milestone 2|27.05.2020 Wednesday@23.59|26.05.2020 Tuesday@22.04|
 |2|Mehmet Erdinç Oğuz|Applying some APIs' token.|08.05.2020 Friday@23.59||
 |3|Muhammed Olcayto Türker|Writing executive summary of Milestone 2|15.05.2020 Friday@23.59||
 |4|Çağrı Çiftçi|Writing status and evaluation of deliverables of Milestone 2|15.05.2020 Friday@23.59||
