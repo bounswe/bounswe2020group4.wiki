@@ -42,7 +42,7 @@
 |4|Eylül Yalçınkaya, Mehmet Erdinç Oğuz, Çağrı Çiftçi, Berkay Alkan|Implementing front-end|15.05.2020 Friday@23.59||
 |5|Ali Berke Özdemir, Emre Girgin|Dockerizing|14.05.2020 Thursday@23.59||
 |6|Muhammed Olcayto Türker, Salih Kasım Benli|Deployment on Amazon EC2|17.05.2020 Sunday@23.59||
-|7|Mehmet Erdinç Oğuz|Gathering putting everything together for Milestone 2!|17.05.2020 Sunday@23.59||
+|7|Katariina Korolainen|Putting everything together for Milestone 2|17.05.2020 Sunday@23.59|27.05.2020 Wednesday@18.00|
 |8|Everyone|Writing individual work for Milestone 2|15.05.2020 Friday@23.59||
 |9|Koray Çetin|Preparing agenda for the next meeting|14.05.2020 Thursday@21.00||
 
