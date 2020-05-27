@@ -39,7 +39,7 @@
 |1|Burak Çuhadar|Writing evaluation of tools and processes of Milestone 2|27.05.2020 Wednesday@23.59|26.05.2020 Tuesday@22.04|
 |2|Mehmet Erdinç Oğuz|Applying some APIs' token.|08.05.2020 Friday@23.59||
 |3|Muhammed Olcayto Türker|Writing executive summary of Milestone 2|15.05.2020 Friday@23.59||
-|4|Çağrı Çiftçi|Writing status and evaluation of deliverables of Milestone 2|15.05.2020 Friday@23.59||
+|4|Çağrı Çiftçi|Writing status and evaluation of deliverables of Milestone 2|15.05.2020 Friday@23.59|26.05.2020 Tuesday@20:00|
 |5|Çağrı Çiftçi|Preparing the current meeting's agenda and organizing next meeting|02.05.2020 Saturday@23:59|02.05.2020 Saturday@01:00|
 |6|Emre Girgin|Asking questions that prepared in the meeting to the TA|05.05.2020 Tuesday@23:59|02.05.2020 Saturday@19.50|
 |7|Every group member|Writing summary of individual work for Milestone 2|15.05.2020 Friday@23:59||
