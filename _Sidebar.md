@@ -14,6 +14,7 @@
   * [Class diagram](https://github.com/bounswe/bounswe2020group4/wiki/Class-Diagram)
 * [Project Plan](https://github.com/bounswe/bounswe2020group4/wiki/Project-Plan)
 * [RAM](https://github.com/bounswe/bounswe2020group4/wiki/RAM)
+* [Practice-app Documentation](https://github.com/bounswe/bounswe2020group4/wiki/Practice-app-Documentation)
 
 ***
 
