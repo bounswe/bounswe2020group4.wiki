@@ -4,7 +4,6 @@
 
 ### Attendees
 - [x] Berkay Alkan
-- [x] Salih Kasım Benli
 - [ ] Koray Çetin
 - [ ] Çağrı Çiftçi
 - [x] Burak Çuhadar
@@ -25,7 +24,7 @@
 - Milestone 1 and Milestone 2 assignments were discussed.
 - Some old projects' Milestone 1 reports were examined.
 - New tasks were created for Milestone 1 assignment.
-- Salih and Berke showed some technologies we will use for implementation like AWS and Postman.
+- Berke showed some technologies we will use for implementation like AWS and Postman.
 - Feedback for the diagrams were checked out again.
 - New tasks were assigned to group members.
 
@@ -39,7 +38,7 @@
 |4|Eylül Yalçınkaya|Writing status and evaluation of deliverables of Milestone 1|01.05.2020 Friday@23:59|01.05.2020 Friday@23:50|
 |5|Berkay Alkan|Writing evaluation of tools and processes of Milestone 1|01.05.2020 Friday@23:59|01.05.2020 Friday@20:50|
 |6|Every group member|Writing summary of individual work for Milestone 1|01.05.2020 Friday@23:59||
-|7|Salih Kasım Benli|Finalizing Milestone 1|04.05.2020 Monday@23:59|04.05.2020 Monday@19:00|
+|7||Finalizing Milestone 1|04.05.2020 Monday@23:59|04.05.2020 Monday@19:00|
 |8|Burak Çuhadar|Finalizing use case diagram|01.05.2020 Friday@23:59|01.05.2020 Friday@20:49|
 |9|Muhammed Olcayto Türker|Finalizing sequence diagrams|01.05.2020 Friday@23:59||
 |10|Çağrı Çiftçi|Finalizing class diagram|01.05.2020 Friday@23:59||
