@@ -112,4 +112,4 @@
 |--------|------|----|--------|
 |1|Eylül Yalçınkaya|Aligning the containers|May 24th, 2020 23.59|
 |2|Eylül Yalçınkaya|Writing explanations for endpoints|May 24th, 2020 23.59|
-|3|Cagri Ciftci, Mehmet Erdinc Oguz, Salih Kasim Benli|Finalize the front-end for nearestHospitals endpoint|May 24th, 2020 23.59|
+|3|Cagri Ciftci, Mehmet Erdinc Oguz|Finalize the front-end for nearestHospitals endpoint|May 24th, 2020 23.59|
