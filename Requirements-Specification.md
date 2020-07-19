@@ -213,8 +213,6 @@ _Eylül Yalçınkaya_
 
 _Katariina Korolainen_
 
-_Salih Kasım Benli_
-
 **Categorizing** <br>
 _Çağrı Çiftçi_
 
