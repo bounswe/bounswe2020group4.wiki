@@ -30,7 +30,7 @@ Every group member has participated.
 |--------------|-----------|-----------|-------------------------|
 |1|Koray Çetin|Configuring Trello Board|24.02.2020 Monday @23.59|
 |2|Mehmet Erdinç Oğuz|Research on W3C Activity Streams protocol|24.02.2020 Monday @23.59|
-|3|Eylül Yalçınkaya, Salih Kasım Benli, Katariina Korolainen|Extracting requirements from project description|21.02.2020 Friday @23.59|
+|3|Eylül Yalçınkaya, Katariina Korolainen|Extracting requirements from project description|21.02.2020 Friday @23.59|
 |4|Emre Girgin, Çağrı Çiftçi, Olcayto Türker|Categorizing requirements|22.02.2020 Saturday @23.59|
 |5|Burak Çuhadar, Berke Özdemir, Berkay Alkan|Formalizing requirements and preparing glossary|24.02.2020 Monday @23.59|
 |6|Mehmet Erdinç Oğuz, Çağrı Çiftçi|Research on Licensing|24.02.2020 Monday @23.59|
