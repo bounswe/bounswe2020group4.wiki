@@ -25,7 +25,6 @@ Welcome to our wiki page! We are Group 4 of CMPE352. We will be documenting our 
 * [Koray Cetin](https://github.com/bounswe/bounswe2020group4/wiki/Koray-Cetin)
 * [Eylül Yalçınkaya (Communicator)](https://github.com/bounswe/bounswe2020group4/wiki/Eylül-Yalçınkaya)
 * [Emre Girgin](https://github.com/bounswe/bounswe2020group4/wiki/Emre-Girgin)
-* [Salih Kasım Benli](https://github.com/bounswe/bounswe2020group4/wiki/Salih-Kasım-Benli)
 * [Berke Özdemir](https://github.com/bounswe/bounswe2020group4/wiki/Berke-%C3%96zdemir)
 * [Katariina Korolainen](https://github.com/bounswe/bounswe2020group4/wiki/Katariina-Korolainen)
 * [Berkay Alkan](https://github.com/bounswe/bounswe2020group4/wiki/Berkay-Alkan)
