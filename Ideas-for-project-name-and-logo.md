@@ -59,5 +59,3 @@ _Koray Cetin_
 
 1. alaaddin
 * [Logo](https://i.ibb.co/9tD0JCD/Screen-Shot-2020-03-11-at-23-44-22.png)
-
-_Salih Kasım Benli_
