@@ -4,7 +4,6 @@
 
 ### Attendees
 - [x] Berkay Alkan
-- [x] Salih Kasım Benli
 - [x] Koray Çetin
 - [x] Çağrı Çiftçi
 - [x] Burak Çuhadar
