@@ -1,1 +1,1 @@
-Ben de buradayım.
+Yes, I'm here too.
