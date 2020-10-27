@@ -30,7 +30,7 @@ Welcome to our wiki page! We are Group 4 of CMPE352. We will be documenting our 
 * [Berkay Alkan](https://github.com/bounswe/bounswe2020group4/wiki/Berkay-Alkan)
 * [M. Olcayto Türker](https://github.com/bounswe/bounswe2020group4/wiki/M.Olcayto-T%C3%BCrker)
 * [Çağrı Çiftçi](https://github.com/bounswe/bounswe2020group4/wiki/%C3%87a%C4%9Fr%C4%B1-%C3%87ift%C3%A7i)
-* [Berke Can gürer](https://github.com/bounswe/bounswe2020group4/wiki/Berke-Can-G%C3%BCrer)
+* [Berke Can Gürer](https://github.com/bounswe/bounswe2020group4/wiki/Berke-Can-G%C3%BCrer)
 
 ***
 
