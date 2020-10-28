@@ -2,6 +2,9 @@
 Welcome to our wiki page! We are Group 4 of CMPE352. We will be documenting our progress here throughout this course. To navigate our wiki page, you can use the links in the sidebar.
 
 ![WhatsApp Image 2020-02-20 at 13 53 23](https://user-images.githubusercontent.com/32366183/75062042-08399900-54f3-11ea-8422-a9f8eae829d6.jpeg)
+
+### :house: [Home](https://github.com/bounswe/bounswe2020group4/wiki)
+* [Labels Guide](https://github.com/bounswe/bounswe2020group4/wiki/Labels-Guide)
 ### :computer: The Project
 * [Requirements Specification](https://github.com/bounswe/bounswe2020group4/wiki/Requirements-Specification)
 * [Project Description](https://github.com/bounswe/bounswe2020group4/blob/master/CMPE352_Spring20192020_ECommercePlatform.pdf)
@@ -15,7 +18,8 @@ Welcome to our wiki page! We are Group 4 of CMPE352. We will be documenting our 
   * [Use case diagram](https://github.com/bounswe/bounswe2020group4/wiki/Use-Case-Diagram)
   * [Class diagram](https://github.com/bounswe/bounswe2020group4/wiki/Class-Diagram)
 * [Project Plan](https://github.com/bounswe/bounswe2020group4/wiki/Project-Plan)
-* [Responsibility Assignment Matrix (RAM)](https://github.com/bounswe/bounswe2020group4/wiki/RAM)
+* [RAM](https://github.com/bounswe/bounswe2020group4/wiki/RAM)
+* [Practice-app Documentation](https://github.com/bounswe/bounswe2020group4/wiki/Practice-app-Documentation)
 
 ***
 
@@ -25,13 +29,19 @@ Welcome to our wiki page! We are Group 4 of CMPE352. We will be documenting our 
 * [Koray Cetin](https://github.com/bounswe/bounswe2020group4/wiki/Koray-Cetin)
 * [Eylül Yalçınkaya (Communicator)](https://github.com/bounswe/bounswe2020group4/wiki/Eylül-Yalçınkaya)
 * [Emre Girgin](https://github.com/bounswe/bounswe2020group4/wiki/Emre-Girgin)
-* [Berke Özdemir](https://github.com/bounswe/bounswe2020group4/wiki/Berke-%C3%96zdemir)
-* [Katariina Korolainen](https://github.com/bounswe/bounswe2020group4/wiki/Katariina-Korolainen)
 * [Berkay Alkan](https://github.com/bounswe/bounswe2020group4/wiki/Berkay-Alkan)
 * [M. Olcayto Türker](https://github.com/bounswe/bounswe2020group4/wiki/M.Olcayto-T%C3%BCrker)
 * [Çağrı Çiftçi](https://github.com/bounswe/bounswe2020group4/wiki/%C3%87a%C4%9Fr%C4%B1-%C3%87ift%C3%A7i)
-* [Berke Can Gürer](https://github.com/bounswe/bounswe2020group4/wiki/Berke-Can-G%C3%BCrer)
 * [Alperen Bağ](https://github.com/bounswe/bounswe2020group4/wiki/Alperen-Bağ)
+* [Veli Can Ünal](https://github.com/bounswe/bounswe2020group4/wiki/Veli-Can-%C3%9Cnal)
+* [Berke Can Gürer](https://github.com/bounswe/bounswe2020group4/wiki/Berke-Can-G%C3%BCrer)
+* [Meriç Üngör](https://github.com/bounswe/bounswe2020group4/wiki/Meri%C3%A7-%C3%9Cng%C3%B6r)
+
+
+--- _Former_ ---
+* [Berke Özdemir](https://github.com/bounswe/bounswe2020group4/wiki/Berke-%C3%96zdemir)
+* [Katariina Korolainen](https://github.com/bounswe/bounswe2020group4/wiki/Katariina-Korolainen)
+* Salih Kasım Benli
 
 ***
 
@@ -44,6 +54,10 @@ Welcome to our wiki page! We are Group 4 of CMPE352. We will be documenting our 
 ***
 
 ### :scroll: Meeting Notes
+--- _CMPE 451_ ---
+* [1<sup>st</sup> Meeting - 27.10.2020](https://github.com/bounswe/bounswe2020group4/wiki/1st-Meeting---27.10.2020)
+
+--- _CMPE 352_ ---
 * [1<sup>st</sup> Meeting - 14.02.2020](https://github.com/bounswe/bounswe2020group4/wiki/Meeting-Notes-%231-(14.02.2020))
 * [2<sup>nd</sup> Meeting - 20.02.2020](https://github.com/bounswe/bounswe2020group4/wiki/2nd-Meeting---20.02.2020)
 * [3<sup>rd</sup> Meeting - 27.02.2020](https://github.com/bounswe/bounswe2020group4/wiki/3rd-Meeting---27.02.2020)
@@ -54,6 +68,10 @@ Welcome to our wiki page! We are Group 4 of CMPE352. We will be documenting our 
 * [8<sup>th</sup> Meeting - 01.05.2020](https://github.com/bounswe/bounswe2020group4/wiki/8th-Meeting-01.05.2020)
 * [9<sup>th</sup> Meeting - 10.05.2020](https://github.com/bounswe/bounswe2020group4/wiki/Meeting-Notes-%239-(10.05.2020))
 * [10<sup>th</sup> Meeting - 17.05.2020](https://github.com/bounswe/bounswe2020group4/wiki/Meeting-Notes-%2310-(17.05.2020))
+* [Front-end Meetings for practice-app](https://github.com/bounswe/bounswe2020group4/wiki/Front-end-meetings-for-practice-app)
 * [1<sup>st</sup> Customer Meeting - 02.03.2020](https://github.com/bounswe/bounswe2020group4/wiki/Customer-Meeting-Notes-%231-(02.03.2020))
 
 ***
+
+### :phone: [Communication Plan](https://github.com/bounswe/bounswe2020group4/wiki/Communication-Plan)
+### :question: [Questions about the project](https://github.com/bounswe/bounswe2020group4/wiki/Questions-about-the-project)
