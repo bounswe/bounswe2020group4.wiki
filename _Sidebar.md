@@ -28,9 +28,9 @@
 * [M. Olcayto Türker](https://github.com/bounswe/bounswe2020group4/wiki/M.Olcayto-T%C3%BCrker)
 * [Çağrı Çiftçi](https://github.com/bounswe/bounswe2020group4/wiki/%C3%87a%C4%9Fr%C4%B1-%C3%87ift%C3%A7i)
 * [Alperen Bağ](https://github.com/bounswe/bounswe2020group4/wiki/Alperen-Bağ)
-* [Veli Can Ünal] (https://github.com/bounswe/bounswe2020group4/wiki/Veli-Can-%C3%9Cnal)
-* [Berke Can Gürer] (https://github.com/bounswe/bounswe2020group4/wiki/Berke-Can-G%C3%BCrer)
-* [Meriç Üngör] (https://github.com/bounswe/bounswe2020group4/wiki/Meri%C3%A7-%C3%9Cng%C3%B6r)
+* [Veli Can Ünal](https://github.com/bounswe/bounswe2020group4/wiki/Veli-Can-%C3%9Cnal)
+* [Berke Can Gürer](https://github.com/bounswe/bounswe2020group4/wiki/Berke-Can-G%C3%BCrer)
+* [Meriç Üngör](https://github.com/bounswe/bounswe2020group4/wiki/Meri%C3%A7-%C3%9Cng%C3%B6r)
 
 
 --- _Former_ ---
