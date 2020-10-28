@@ -24,12 +24,19 @@
 * [Koray Cetin](https://github.com/bounswe/bounswe2020group4/wiki/Koray-Cetin)
 * [Eylül Yalçınkaya (Communicator)](https://github.com/bounswe/bounswe2020group4/wiki/Eylül-Yalçınkaya)
 * [Emre Girgin](https://github.com/bounswe/bounswe2020group4/wiki/Emre-Girgin)
-* [Berke Özdemir](https://github.com/bounswe/bounswe2020group4/wiki/Berke-%C3%96zdemir)
-* [Katariina Korolainen](https://github.com/bounswe/bounswe2020group4/wiki/Katariina-Korolainen)
 * [Berkay Alkan](https://github.com/bounswe/bounswe2020group4/wiki/Berkay-Alkan)
 * [M. Olcayto Türker](https://github.com/bounswe/bounswe2020group4/wiki/M.Olcayto-T%C3%BCrker)
 * [Çağrı Çiftçi](https://github.com/bounswe/bounswe2020group4/wiki/%C3%87a%C4%9Fr%C4%B1-%C3%87ift%C3%A7i)
 * [Alperen Bağ](https://github.com/bounswe/bounswe2020group4/wiki/Alperen-Bağ)
+* [Veli Can Ünal] (https://github.com/bounswe/bounswe2020group4/wiki/Veli-Can-%C3%9Cnal)
+* [Berke Can Gürer] (https://github.com/bounswe/bounswe2020group4/wiki/Berke-Can-G%C3%BCrer)
+* [Meriç Üngör] (https://github.com/bounswe/bounswe2020group4/wiki/Meri%C3%A7-%C3%9Cng%C3%B6r)
+
+
+--- _Former_ ---
+* [Berke Özdemir](https://github.com/bounswe/bounswe2020group4/wiki/Berke-%C3%96zdemir)
+* [Katariina Korolainen](https://github.com/bounswe/bounswe2020group4/wiki/Katariina-Korolainen)
+* Salih Kasım Benli
 
 ***
 
@@ -42,6 +49,7 @@
 ***
 
 ### :scroll: Meeting Notes
+--- _CMPE 451_ ---
 * [1<sup>st</sup> Meeting - 27.10.2020](https://github.com/bounswe/bounswe2020group4/wiki/1st-Meeting---27.10.2020)
 
 --- _CMPE 352_ ---
