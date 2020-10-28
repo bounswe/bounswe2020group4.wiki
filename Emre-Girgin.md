@@ -1,7 +1,7 @@
 ![Emre Girgin](https://avatars1.githubusercontent.com/u/25237088?s=460&v=4)
 
 ## Personal
-Junior Computer Engineering student at Bogazici University.
+Senior Computer Engineering student at Bogazici University.
 
 ## Area of Interest
 * Computer Vision
