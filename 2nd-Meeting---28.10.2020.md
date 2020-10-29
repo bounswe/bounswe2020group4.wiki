@@ -27,9 +27,9 @@
 
 ### Discussion
 * These features are extracted from the requirements:
-** Login and signup as three different types of users with authentication. Forgot my password. Google login and site login will be supported.                                  
-** Cart page                                                                              
-** Categories will be shown, category pages will be implemented accordingly.                                                                       
+- Login and signup as three different types of users with authentication. Forgot my password. Google login and site login will be supported.                                  
+- Cart page                                                                              
+- Categories will be shown, category pages will be implemented accordingly.                                                                       
 - vendor genel olarak ayni kalcak, orderlari daha farkli sayfalar olcak   signup as vendor                -
 - admin admin domainli bi yere giricek                                                  -
 - notifications olmali                                                                  -
