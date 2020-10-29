@@ -50,7 +50,7 @@
 - Forgot my password
 - Filing a complaint
 
-### This features will be delivered in first milestone
+#### These features will be delivered in first milestone
 
 1. Homepage recommendations
 2. Login and signup as vendor and user with authentication including google login. Forgot my password may be added. 
