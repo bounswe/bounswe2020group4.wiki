@@ -52,11 +52,11 @@
 
 ### This features will be delivered in first milestone
 
-1 - Homepage recommendations
-2 - Login and signup as vendor and user with authentication including google login. Forgot my password may be added. 
-3 - Categories and category pages.
-4 - Product page                                  
-5 - Wishlist page
-6 - Search bar and basic search with keyword
-7 - Vendor page
-8 - Cart page
+1. Homepage recommendations
+2. Login and signup as vendor and user with authentication including google login. Forgot my password may be added. 
+3. Categories and category pages.
+4. Product page                                  
+5. Wishlist page
+6. Search bar and basic search with keyword
+7. Vendor page
+8. Cart page
