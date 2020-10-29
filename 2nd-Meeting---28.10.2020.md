@@ -13,7 +13,7 @@
 - [x] Burak Çuhadar
 - [x] Çağrı Çiftçi
 - [x] Emre Girgin
-- [] Eylül Yalçınkaya
+- [ ] Eylül Yalçınkaya
 - [x] Koray Çetin
 - [x] Mehmet Erdinç Oğuz
 - [x] Meriç Üngör
