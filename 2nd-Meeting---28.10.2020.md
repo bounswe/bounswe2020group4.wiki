@@ -41,7 +41,7 @@
 - Profile page for users, users shall change their passwords.   
 - Filtering mechanism in category page
 - Users should be able to search and sort the products
-- product page: yorumalr urun detayi, puan vs                                          
+- Product page                                        
 - Users will add products to cart and make a mock payment
 - Messaging will be provided for admin-vendor, user-vendor, user-admin and vendor-admin.                                                                      
 - Orders page
