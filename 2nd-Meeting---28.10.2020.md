@@ -1,10 +1,51 @@
 ### Date & location
-* October 28, 2020
+* October 28, 2020 - 14.00
 * Online meeting on Google Meet
 
-# 1st meeting
+# 1st part
 
-# 2nd meeting
+- [x] Alperen Bağ
+- [x] Berkay Alkan
+- [x] Berke Can Gürer
+- [x] Burak Çuhadar
+- [x] Çağrı Çiftçi
+- [x] Emre Girgin
+- [x] Eylül Yalçınkaya
+- [x] Koray Çetin
+- [x] Mehmet Erdinç Oğuz
+- [x] Meriç Üngör
+- [x] Muhammed Olcayto Türker
+- [x] Veli Can Ünal
+
+### Agenda
+* Deciding on weekly meeting day and time.
+* Deciding on subgroups.
+* Deciding on software technologies.
+
+### Discussion
+1. Weekly meetings will be held every Tuesday, at 18.30.
+2. Subgroups are decided as such:
+   * Backend: 
+     * Koray Çetin
+     * Muhammed Olcayto Türker
+     * Veli Can Ünal
+     * Mehmet Erdinç Oğuz
+   * Frontend: 
+     * Meriç Üngör
+     * Burak Çuhadar
+     * Eylül Yalçınkaya
+     * Berke Can Gürer
+   * Android: 
+     * Çağrı Çiftçi
+     * Alperen Bağ
+     * Berkay Alkan
+     * Emre Girgin
+3. These are the software technologies that will be used:
+   * Backend -> Node.js
+   * Frontend -> React
+   * Android -> Java
+
+# 2nd part
 
 ### Attendees
 - [x] Alperen Bağ
