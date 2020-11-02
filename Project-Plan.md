@@ -1,5 +1,3 @@
-The original ProjectLibre file can be found [here](https://github.com/bounswe/bounswe2020group4/blob/master/Gantt.pod).
+Final edition of the original ProjectLibre file can be found [here](https://github.com/bounswe/bounswe2020group4/blob/master/BUYO.pod).
 
-An updated version with the actual Milestones is [here](https://github.com/bounswe/bounswe2020group4/blob/master/Gantt_2.pod).
-
-![](https://github.com/bounswe/bounswe2020group4/blob/master/Gantt.png)
+Final version of the project plan can be found [here](https://github.com/bounswe/bounswe2020group4/blob/master/BUYO.pdf) in PDF form.
