@@ -45,20 +45,20 @@ Sasha has decided to find a cheap & great racket. She has managed to find one an
 
 ## **Mock-up**
 ### 1. Home Page -> Tap Search Bar
- ![Home Page -> Tap Search Bar](https://github.com/bounswe/bounswe2020group4/blob/master/mockup-guest/wireframe%20(2).png)
+ ![Home Page -> Tap Search Bar](https://github.com/bounswe/bounswe2020group4/blob/master/cmpe352/mockup-guest/wireframe%20(2).png)
 ### 2. Home Page -> Enter the Text and Tap Search Button (or Enter) 
-![Home Page -> Enter the Text and Tap Search Button (or Enter)](https://github.com/bounswe/bounswe2020group4/blob/master/mockup-guest/wireframe%20(3).png)   
+![Home Page -> Enter the Text and Tap Search Button (or Enter)](https://github.com/bounswe/bounswe2020group4/blob/master/cmpe352/mockup-guest/wireframe%20(3).png)   
 ### 3. Product List Page -> Tap Filter 
-![Product List Page -> Tap Filter](https://github.com/bounswe/bounswe2020group4/blob/master/mockup-guest/wireframe%20(4).png)   
+![Product List Page -> Tap Filter](https://github.com/bounswe/bounswe2020group4/blob/master/cmpe352/mockup-guest/wireframe%20(4).png)   
 ### 4. Product List Filter Sidebar -> Tap "Price" to Sort by Price in Ascending Order
-![Product List Filter Sidebar -> Tap "Price" to Sort by Price in Ascending Order](https://github.com/bounswe/bounswe2020group4/blob/master/mockup-guest/wireframe%20(5).png)   
+![Product List Filter Sidebar -> Tap "Price" to Sort by Price in Ascending Order](https://github.com/bounswe/bounswe2020group4/blob/master/cmpe352/mockup-guest/wireframe%20(5).png)   
 ### 5. Product List Page -> Tap the Product
-![Product List Page -> Tap the Product](https://github.com/bounswe/bounswe2020group4/blob/master/mockup-guest/wireframe%20(6).png)   
+![Product List Page -> Tap the Product](https://github.com/bounswe/bounswe2020group4/blob/master/cmpe352/mockup-guest/wireframe%20(6).png)   
 ### 6. Product Page -> Scroll Down for Comments (or Click Ratings and Reviews)  
-![Product Page -> Scroll Down for Comments (or Click Ratings and Reviews)](https://github.com/bounswe/bounswe2020group4/blob/master/mockup-guest/wireframe%20(7).png)   
+![Product Page -> Scroll Down for Comments (or Click Ratings and Reviews)](https://github.com/bounswe/bounswe2020group4/blob/master/cmpe352/mockup-guest/wireframe%20(7).png)   
 ### 7. Product Page Ratings and Reviews Section -> Read comments
-![Product Page Ratings and Reviews Section -> Read comments](https://github.com/bounswe/bounswe2020group4/blob/master/mockup-guest/wireframe%20(8).png)    
+![Product Page Ratings and Reviews Section -> Read comments](https://github.com/bounswe/bounswe2020group4/blob/master/cmpe352/mockup-guest/wireframe%20(8).png)    
 ### 8. Product Page -> Tap Buy
-![Product Page -> Tap Buy](https://github.com/bounswe/bounswe2020group4/blob/master/mockup-guest/wireframe%20(9).png)    
+![Product Page -> Tap Buy](https://github.com/bounswe/bounswe2020group4/blob/master/cmpe352/mockup-guest/wireframe%20(9).png)    
 ### 9. Register Page -> Request registration to buy a product
-![Register Page -> Request registration to buy a product](https://github.com/bounswe/bounswe2020group4/blob/master/mockup-guest/wireframe%20(10).png)    
+![Register Page -> Request registration to buy a product](https://github.com/bounswe/bounswe2020group4/blob/master/cmpe352/mockup-guest/wireframe%20(10).png)    
