@@ -7,7 +7,7 @@ Welcome to our wiki page! We are Group 4 of CMPE352/451. We will be documenting 
 * [Labels Guide](https://github.com/bounswe/bounswe2020group4/wiki/Labels-Guide)
 ### :computer: The Project
 * [Requirements Specification](https://github.com/bounswe/bounswe2020group4/wiki/Requirements-Specification)
-* [Project Description](https://github.com/bounswe/bounswe2020group4/blob/master/CMPE352_Spring20192020_ECommercePlatform.pdf)
+* [Project Description](https://github.com/bounswe/bounswe2020group4/blob/master/cmpe352/CMPE352_Spring20192020_ECommercePlatform.pdf)
 * [Logo and project name ideas](https://github.com/bounswe/bounswe2020group4/wiki/Ideas-for-project-name-and-logo)
 * Scenarios and Mockups
   *  [Customer](https://github.com/bounswe/bounswe2020group4/wiki/Scenario:-Customer-User)
