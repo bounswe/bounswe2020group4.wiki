@@ -1,23 +1,23 @@
 ## Comment
 
-![](https://github.com/bounswe/bounswe2020group4/blob/master/diagrams/sequence_diagrams/comment2.png)
+![](https://github.com/bounswe/bounswe2020group4/blob/master/cmpe352/diagrams/sequence_diagrams/comment2.png)
 
 ## Cancel Order
 
-![](https://github.com/bounswe/bounswe2020group4/blob/master/diagrams/sequence_diagrams/cancelorder2.png)
+![](https://github.com/bounswe/bounswe2020group4/blob/master/cmpe352/diagrams/sequence_diagrams/cancelorder2.png)
 
 ## Return Product
-![](https://github.com/bounswe/bounswe2020group4/blob/master/diagrams/sequence_diagrams/Return%20Product.png)
+![](https://github.com/bounswe/bounswe2020group4/blob/master/cmpe352/diagrams/sequence_diagrams/Return%20Product.png)
 
 ## Add Product to Cart
-![](https://github.com/bounswe/bounswe2020group4/blob/master/diagrams/sequence_diagrams/Add%20Product%20to%20Cart.png)
+![](https://github.com/bounswe/bounswe2020group4/blob/master/cmpe352/diagrams/sequence_diagrams/Add%20Product%20to%20Cart.png)
 
 ## Message
-![](https://github.com/bounswe/bounswe2020group4/blob/master/diagrams/sequence_diagrams/Message.png)
+![](https://github.com/bounswe/bounswe2020group4/blob/master/cmpe352/diagrams/sequence_diagrams/Message.png)
 
 ## Remove Product from Cart
-![](https://github.com/bounswe/bounswe2020group4/blob/master/diagrams/sequence_diagrams/Remove%20Product%20From%20Cart.png)
+![](https://github.com/bounswe/bounswe2020group4/blob/master/cmpe352/diagrams/sequence_diagrams/Remove%20Product%20From%20Cart.png)
 
 ## Vendor Adding Product
 
-![](https://github.com/bounswe/bounswe2020group4/blob/master/diagrams/sequence_diagrams/Vendor%20adding%20product.png)
+![](https://github.com/bounswe/bounswe2020group4/blob/master/cmpe352/diagrams/sequence_diagrams/Vendor%20adding%20product.png)
