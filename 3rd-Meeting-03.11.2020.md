@@ -49,7 +49,7 @@
 |--------------|-----------|-----------|-------------------------|-------------------------|
 |1|Burak Çuhadar|Taking meeting notes|03.11.2020 Tuesday@23.59|03.11.2020 Tuesday@21.00|
 |2|Burak Çuhadar|Adding the new requirements|10.11.2020 Tuesday@14.00||
-|3||Updating the project plan|10.11.2020 Tuesday@14.00||
+|3|Everyone|Updating the project plan|10.11.2020 Tuesday@14.00||
 
 
 
