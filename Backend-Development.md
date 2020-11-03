@@ -1,3 +1,8 @@
+## About
+This document is created for taking notes of Backend Team's meetings.
+At the end of the meetings, we are updating this page according to our decisions.
+Since our decisions might change again and again, this page will be completed at the end of the semester.
+
 ## Backend Developers
 * [Mehmet Erdinç Oğuz](https://github.com/bounswe/bounswe2020group4/wiki/Mehmet-Erdinç-Oğuz)
 * [Koray Cetin](https://github.com/bounswe/bounswe2020group4/wiki/Koray-Cetin)
