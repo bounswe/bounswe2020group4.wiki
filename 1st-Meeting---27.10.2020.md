@@ -39,5 +39,5 @@
 |--------------|-----------|-----------|-------------------------|-------------------------|
 |1|Eylül Yalçınkaya|Taking meeting notes|27.10.2020 Tuesday@23.59|27.10.2020 Tuesday@20.30|
 |2|Emre Girgin|Arranging group repo for the new semester|03.11.2020 Tuesday@14.00|28.10.2020 Wednesday@19.30|
-|3|Alperen Bağ, Berke Can Gürer, Meriç Üngör, Veli Can Ünal|Creating personal wiki pages|03.11.2020 Tuesday@14.00||28.10.2020 Tuesday@15.00
+|3|Alperen Bağ, Berke Can Gürer, Meriç Üngör, Veli Can Ünal|Creating personal wiki pages|03.11.2020 Tuesday@14.00|28.10.2020 Tuesday@15.00|
 |4|Everyone|Researching software technologies for the project|03.11.2020 Tuesday@14.00||
