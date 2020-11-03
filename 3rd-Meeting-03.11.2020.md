@@ -20,7 +20,7 @@
 ### Agenda
 
 1. Review of requirements
-2. Review of project
+2. Review of project plan
 
 ### Discussion
 
