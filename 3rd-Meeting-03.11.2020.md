@@ -21,7 +21,7 @@
 
 1. Review of requirements
 2. Review of project plan
-3. Revision of milestones
+3. Revision of milestone 1
 
 ### Discussion
 
