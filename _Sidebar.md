@@ -52,6 +52,7 @@
 --- _CMPE 451_ ---
 * [1<sup>st</sup> Meeting - 27.10.2020](https://github.com/bounswe/bounswe2020group4/wiki/1st-Meeting---27.10.2020)
 * [2<sup>nd</sup> Meeting - 28.10.2020](https://github.com/bounswe/bounswe2020group4/wiki/2nd-Meeting---28.10.2020)
+* [3<sup>rd</sup> Meeting - 03.11.2020](https://github.com/bounswe/bounswe2020group4/wiki/3rd-Meeting-03.11.2020)
 
 --- _CMPE 352_ ---
 * [1<sup>st</sup> Meeting - 14.02.2020](https://github.com/bounswe/bounswe2020group4/wiki/Meeting-Notes-%231-(14.02.2020))
