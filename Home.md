@@ -2,7 +2,6 @@
 Welcome to our wiki page! We are Group 4 of CMPE352/451. We will be documenting our progress here throughout this course. To navigate our wiki page, you can use the links in the sidebar.
 
 ![WhatsApp Image 2020-02-20 at 13 53 23](https://user-images.githubusercontent.com/32366183/75062042-08399900-54f3-11ea-8422-a9f8eae829d6.jpeg)
-
 ### :house: [Home](https://github.com/bounswe/bounswe2020group4/wiki)
 * [Labels Guide](https://github.com/bounswe/bounswe2020group4/wiki/Labels-Guide)
 ### :computer: The Project
@@ -20,6 +19,7 @@ Welcome to our wiki page! We are Group 4 of CMPE352/451. We will be documenting 
 * [Project Plan](https://github.com/bounswe/bounswe2020group4/wiki/Project-Plan)
 * [RAM](https://github.com/bounswe/bounswe2020group4/wiki/RAM)
 * [Practice-app Documentation](https://github.com/bounswe/bounswe2020group4/wiki/Practice-app-Documentation)
+* [Backend Development Notes](https://github.com/bounswe/bounswe2020group4/wiki/Backend-Development)
 
 ***
 
@@ -57,6 +57,9 @@ Welcome to our wiki page! We are Group 4 of CMPE352/451. We will be documenting 
 --- _CMPE 451_ ---
 * [1<sup>st</sup> Meeting - 27.10.2020](https://github.com/bounswe/bounswe2020group4/wiki/1st-Meeting---27.10.2020)
 * [2<sup>nd</sup> Meeting - 28.10.2020](https://github.com/bounswe/bounswe2020group4/wiki/2nd-Meeting---28.10.2020)
+* [3<sup>rd</sup> Meeting - 03.11.2020](https://github.com/bounswe/bounswe2020group4/wiki/3rd-Meeting-03.11.2020)
+* [3<sup>rd</sup> Meeting(Frontend) - 03.11.2020](https://github.com/bounswe/bounswe2020group4/wiki/3rd-Meeting(Frontend)-03.11.2020)
+* [3<sup>rd</sup> Meeting(Android) - 04.11.2020](https://github.com/bounswe/bounswe2020group4/wiki/Team-Android-1st-Meeting---04.11.2020)
 
 --- _CMPE 352_ ---
 * [1<sup>st</sup> Meeting - 14.02.2020](https://github.com/bounswe/bounswe2020group4/wiki/Meeting-Notes-%231-(14.02.2020))
