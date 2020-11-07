@@ -21,5 +21,5 @@
 
 |Task No.|Person|Task|Deadline|Completion time|    
 |--------------|-----------|-----------|-------------------------|-------------------------|
-|1|Berke Can Gürer, Burak Çuhadar, Eylül Yalçınkaya|Designing web pages with figma|06.11.2020 Friday@23.59||
+|1|Berke Can Gürer, Burak Çuhadar, Eylül Yalçınkaya|Designing web pages with figma|06.11.2020 Friday@23.59|Eylül Yalçınkaya - 05.11.20 @17.00|
 
