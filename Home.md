@@ -19,7 +19,7 @@ Welcome to our wiki page! We are Group 4 of CMPE352/451. We will be documenting 
 * [Project Plan](https://github.com/bounswe/bounswe2020group4/wiki/Project-Plan)
 * [RAM](https://github.com/bounswe/bounswe2020group4/wiki/RAM)
 * [Practice-app Documentation](https://github.com/bounswe/bounswe2020group4/wiki/Practice-app-Documentation)
-* [Backend Development Notes](https://github.com/bounswe/bounswe2020group4/wiki/Backend-Development)
+* [Backend Development Notes](https://github.com/bounswe/bounswe2020group4/wiki/Backend-Development-Notes)
 
 ***
 
