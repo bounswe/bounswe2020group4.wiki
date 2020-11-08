@@ -23,7 +23,7 @@
 * We decided to use MongoDB/Mongoose for the database
 * We created an Amazon Server
 * We created basic mock data for our database
-* All other answers can be found on this page
+* All other answers can be found on [this page](https://github.com/bounswe/bounswe2020group4/wiki/Backend-Development-Notes)
 
 ### To do's
 1. We will work on how to write code by using Node JS
