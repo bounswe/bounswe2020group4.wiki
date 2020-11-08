@@ -60,6 +60,8 @@ Welcome to our wiki page! We are Group 4 of CMPE352/451. We will be documenting 
 * [3<sup>rd</sup> Meeting - 03.11.2020](https://github.com/bounswe/bounswe2020group4/wiki/3rd-Meeting-03.11.2020)
 * [3<sup>rd</sup> Meeting(Frontend) - 03.11.2020](https://github.com/bounswe/bounswe2020group4/wiki/3rd-Meeting(Frontend)-03.11.2020)
 * [3<sup>rd</sup> Meeting(Android) - 04.11.2020](https://github.com/bounswe/bounswe2020group4/wiki/Team-Android-1st-Meeting---04.11.2020)
+* [3<sup>rd</sup> Meeting(Backend) - 03.11.2020](https://github.com/bounswe/bounswe2020group4/wiki/3rd-Meeting(Backend)-03.11.2020)
+
 
 --- _CMPE 352_ ---
 * [1<sup>st</sup> Meeting - 14.02.2020](https://github.com/bounswe/bounswe2020group4/wiki/Meeting-Notes-%231-(14.02.2020))
