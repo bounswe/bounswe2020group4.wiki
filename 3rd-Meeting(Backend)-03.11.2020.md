@@ -35,5 +35,5 @@
 
 |Task No.|Person|Task|Deadline|Completion time|    
 |--------------|-----------|-----------|-------------------------|-------------------------|
-|1|Koray Çetin,Mehmet Erdinç Oğuz,M. Olcayto Türker,Veli Can Ünal|All To Do's|08.11.2020 Sunday@23.59|-|
+|1|Koray Çetin,Mehmet Erdinç Oğuz,M. Olcayto Türker,Veli Can Ünal|All To Do's|08.11.2020 Sunday@23.59|08.11.2020 Sunday@15.00|
 
