@@ -16,11 +16,10 @@
 
 
 ### Decisions
-* We decided to use Node JS as programming language
-* We decided to use MongoDB/Mongoose for the database
-* We will search and consider how we can use Kubernetes and Docker?
 * We decided to use mocha for TDD.
 * We discuss every possible attribute that the frontend team need before hand. You can reach the endpoints and database info [on this page](https://github.com/bounswe/bounswe2020group4/wiki/Backend-Development-Notes)
+* We will search and consider how we can use Kubernetes and Docker
+
 
 ### To do's
 Note: Since we are at very begining of our development phase, everyone responsible for all these todo's. We will assign tasks seperately  after starting actual development.
