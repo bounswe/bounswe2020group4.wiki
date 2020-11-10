@@ -3,11 +3,12 @@
 * **Cart:** A functionality for customer users that enables them to save the products they want to buy. The customers can then order the products saved in the cart to buy them all at once.
 * **Combinative search:** Searching mechanism that allows users to filter the results of a search by multiple attributes. For example, a user searching for 'hat' can filter the results by criteria A and B, and then sort by Y.
 * **Comment:** Text displayed on product pages written by customers. Customers explain and discuss about their shopping experience via this functionality.
-* **Customer**: A logged-in user with the special privileges of creating wish-lists, ordering products and tracking orders.
+* **Customer**: A logged-in user with the special privileges of creating wishlists, ordering products and tracking orders.
 * **Guest user:** A non-logged in user with the ability to search, display and read comments on products.
 * **GDPR:** Abbreviation(**G**eneral **D**ata **P**rotection **R**egulation) for the regulation in European Union law on data protection and privacy in the European Union and the European Economic Area. Its primary goal is to give control to individuals over their personal data. 
 * **KVKK:** Abbreviation(**K**işisel **V**erilerin **K**orunması **K**anunu) for the law introduced by Republic of Turkey to regulate how personal data should be respected, used and processed by individuals and organizations to protect basic rights and liberties of citizens.
-* **List:** A page for customers to keep track of the products they are interested in.
+* **Wishlist:** A page for customers to keep track of the products they are interested in.
+* **Collection** A subcategory of wishlist where the customers can add their products they are interested in.
 * **Notification:** Message sent by the platform to notify users of an event (i.e. item price changes, direct messages, etc.)
 * **Order processing stage:** Time-frame between a customer ordering product and them receiving it.
 * **Orders Page:** A special page for customers and vendors. Customers can track their orders and interact with their orders on this page (e.g. cancel an order, message a vendor, etc.). Vendors can also track the orders made for their products and cancel the orders in case of a problem (such as stock issues). 
@@ -29,10 +30,10 @@
 
     * **1.1.1.1 Customer**
         * **1.1.1.1.1** Customers shall be able to search for products.
-        * **1.1.1.1.2** Customers shall be able to filter searched products based on average customer review, brand, vendor, and price range.
+        * **1.1.1.1.2** Customers shall be able to filter searched products based on average customer review, brand, category, vendor, price range and available filters for that category.
         * **1.1.1.1.3** Customers shall be able to sort searched products based on best-selling, latest arrival time,  price, average customer review, number of comments, and rating.
-        * **1.1.1.1.4** Customers shall have **Lists**.  
-            * **1.1.1.1.4.1** Customers shall be able to save lists, to keep track of items they wish to buy and to purchase the same items multiple times.
+        * **1.1.1.1.4** Customers shall have a **Wishlist** and **Collection**.  
+            * **1.1.1.1.4.1** Customers shall be able to save collections, to keep track of items they wish to buy and to purchase the same items multiple times.
         * **1.1.1.1.5** Customers shall have a **Cart page**. 
             * **1.1.1.1.5.1** Customers shall be able to add products to their cart.
             * **1.1.1.1.5.2** Customers shall be able to remove products from their cart.
@@ -50,6 +51,8 @@
         * **1.1.1.1.8** Customers shall be able to comment on the products that they have purchased, after the products have been delivered.
         * **1.1.1.1.9** Customers shall be able to rate the products that they have purchased, after the products have been delivered.
         * **1.1.1.1.10** Customers shall be able to read user comments about products.
+        * **1.1.1.1.11** Customers shall give their names and address information before ordering their product.
+        * **1.1.1.1.12** Customers shall be able to edit their address during the ordering process or at their profile page.
 
     * **1.1.1.2 Vendor**
         * **1.1.1.2.1** Vendors shall be able to keep track of their orders via the orders page.
@@ -116,13 +119,13 @@
     * **1.2.2.3** After making an order, customers shall be able to message the vendor(s) of the item(s) directly.
     * **1.2.2.3** Vendors shall be able to message admins, e.g. to cancel an order.
     * **1.2.2.4** Customer users shall send message to vendors who are seller of the products they buy.
+    * **1.2.2.5** The names of the customers shall be visible only with their initials on top of the comments they make for privacy. ex: M**** U****
 
 * **1.2.3 Interface**
     * **1.2.3.1** System shall have categories for discovering new products.
 
 * **1.2.4 Product**
-    * **1.2.4.1** Customers shall be able to create private **lists** that they can name, edit, delete, add products to, e.g. to keep track of the items' prices.
-    * **1.2.4.2** When the same product is sold by different vendors, product data shall be distinguished.
+    * **1.2.4.1** When the same product is sold by different vendors, product data shall be distinguished.
 
 * **1.2.5 Order Process** 
     * **1.2.5.1 Customer's Orders Page**
@@ -140,7 +143,7 @@
         * **1.2.5.2.6** Vendors shall be able to disable and re-enable new orders for a product (e.g. if out of stock).
 
 * **1.2.6 Notifications**
-    * **1.2.6.1** Customers shall be able to choose notified if the price of a chosen product changes.
+    * **1.2.6.1** Customers shall be able to choose notified if the price of a wishlisted product changes.
     * **1.2.6.2** Customers shall be able to choose notified if a product that is out of stock is available again.
     * **1.2.6.3** Customers shall be notified when the order is delivered.
     * **1.2.6.4** Vendors shall be notified if an order is canceled.
@@ -154,7 +157,12 @@
     * **1.2.8.3** System shall not accept the payment if the customer does not approve an e-commerce shopping agreement.
     * **1.2.8.4** Customers shall approve an KVKK agreement after writing the payment information.
 
-
+* **1.2.9 Wishlist**
+    * **1.2.9.1** Customers shall be able to create private **collections** that they can name, edit, delete, add products to, e.g. to keep track of the items' prices.
+    * **1.2.9.2** Customers shall create empty collections before adding any products.
+    * **1.2.9.3** Products that gets removed from a wishlist, are also removed from all the collections.
+    * **1.2.9.4** Products that gets removed from a collection, does not get removed from the wishlist.
+    * **1.2.9.5** Wishlist includes all the products from all the collections.
 
 
 </details>
