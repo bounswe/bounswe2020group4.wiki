@@ -133,6 +133,8 @@
         * **1.2.5.1.2** For both active or completed cases, there shall be product information, order date, product price, cargo information, and delivery date.
         * **1.2.5.1.3** There shall be options for canceling active orders that are not at the Being Delivered stage or returning completed ones.
         * **1.2.5.1.4** For each case (active, canceled, completed, returned), the total amount of money spent shall be available. In terms of canceled and returned products belonging to a shopping basket, users shall see the amount of money they get back when they check their basket.
+        * **1.2.5.1.5** There shall be only one shipment option, which is BUYO Express.
+        * **1.2.5.1.6** Customers shall pay with Turkish Lira.
 
     * **1.2.5.2 Vendor's Orders Page**
         * **1.2.5.2.1** Orders shall be exactly in one of those states, such as Pending, Being Prepared, Being Delivered, Completed, Cancelled, Refund.
