@@ -48,6 +48,7 @@
 * Class Diagram & Sequence Diagram : Backend Team
 * Use Case Diagrams & Requirements update (19th Nov) : Frontend & Mobile Teams
 11. Milestone report is planned to be ready in 25th of November.
+12. Only the Backend team will code unit tests.
 
 ### Action Items
 
@@ -56,9 +57,8 @@
 |1|Emre Girgin|Taking meeting notes|10.11.2020 Tuesday@23.59|10.11.2020 Tuesday@17.30|
 |2|A member from each team (TBA)|Updating Project Plan|17.11.2020 Tuesday@14.00||
 |3|Backend Team|Updating Class and Sequence Diagrams|17.11.2020 Tuesday@14.00||
-|4|Frontend and Android Teams|Updating Use Case Diagrams|17.11.2020 Tuesday@14.00||
-|5|Frontend and Android Teams|Updating Requirements|19.11.2020 Tuesday@14.00||
-|5|Everyone|Milestone Report|25.11.2020 Wednesday@23.59||
+|4|Frontend and Android Teams|Updating Use Case Diagrams & Requirements|17.11.2020 Tuesday@14.00||
+|5|Everyone|Milestone Report|26.11.2020 Thursday@23.59||
 
 
 
