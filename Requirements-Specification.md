@@ -42,6 +42,7 @@
 	        * **1.1.1.1.6.2** Customers shall be able to cancel their active orders in the Orders page before they have been shipped.
 	        * **1.1.1.1.6.3** After the items have been delivered, customers shall be able to return the delivered orders in the Orders page.
 	        * **1.1.1.1.6.4** Customers shall be able to see total amount of money they have spent so far in the Orders page. The total differs based on the actions the customer has taken, such as returning an item or cancelling an order.
+            * **1.1.1.1.6.5** Customers shall be able to file a complaint about the order to inform the vendor and the admin.
         * **1.1.1.1.7** Customers shall be able to receive notifications.
 	        * **1.1.1.1.7.1** Customers shall be notified when an order is delivered.
 	        * **1.1.1.1.7.2** Customers shall be able to choose to be notified if the price of a chosen product changes.
