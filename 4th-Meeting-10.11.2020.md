@@ -1,8 +1,8 @@
-### Time & Location
+## Time & Location
 * November 10th 2020, 15:00
 * Zoom
 
-### Attendees
+## Attendees
 - [x] Alperen Bağ
 - [x] Berkay Alkan
 - [x] Berke Can Gürer
@@ -17,7 +17,7 @@
 - [x] Veli Can Ünal
 
 
-### Agenda
+## Agenda
 
 1. Review of Project Plan
 2. Review of Requirements
@@ -25,7 +25,7 @@
 4. Review of work done last week.
 5. Testing
 
-### Discussion
+## Discussion
 1. Review of the last week and ongoing operations with TA Meriç. (Project Plan, Requirements, Diagrams, mock ups, etc.)
 2. Project Plan update: A member from each teams will update project plan for their objectives .
 3. Preparation of milestone presentation (ie. content).
@@ -49,6 +49,15 @@
 * Use Case Diagrams & Requirements update (19th Nov) : Frontend & Mobile Teams
 11. Milestone report is planned to be ready in 25th of November.
 12. Only the Backend team will code unit tests.
+
+### First Milestone
+* Deliverables: prototype, requirements, designs, documentation, presentation and report
+* Prototype should include essential units in order to address issues as soon as possible.
+### Tasks to allow time for in the project plan:
+ * Deliverables will be presented as customer scenarios.
+ * Preparing milestone presentation
+ * Documentation and milestone report
+ * Unit tests
 
 ### Action Items
 
