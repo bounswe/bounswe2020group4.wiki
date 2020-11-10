@@ -58,7 +58,8 @@
 |2|A member from each team (TBA)|Updating Project Plan|17.11.2020 Tuesday@14.00||
 |3|Backend Team|Updating Class and Sequence Diagrams|17.11.2020 Tuesday@14.00||
 |4|Frontend and Android Teams|Updating Use Case Diagrams & Requirements|17.11.2020 Tuesday@14.00||
-|5|Everyone|Milestone Report|26.11.2020 Thursday@23.59||
+|5|Everyone|Presentation, scenario and persona preparation, questions|22.11.2020 Sunday@23.59||
+|6|Everyone|Milestone Report|26.11.2020 Thursday@23.59||
 
 
 
