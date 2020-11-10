@@ -52,14 +52,23 @@
 
 ### :scroll: Meeting Notes
 --- _CMPE 451_ ---
+
+<ins>Group Meetings</ins>
 * [1<sup>st</sup> Meeting - 27.10.2020](https://github.com/bounswe/bounswe2020group4/wiki/1st-Meeting---27.10.2020)
 * [2<sup>nd</sup> Meeting - 28.10.2020](https://github.com/bounswe/bounswe2020group4/wiki/2nd-Meeting---28.10.2020)
 * [3<sup>rd</sup> Meeting - 03.11.2020](https://github.com/bounswe/bounswe2020group4/wiki/3rd-Meeting-03.11.2020)
-* [1<sup>st</sup> Backend Team Meeting - 03.11.2020](https://github.com/bounswe/bounswe2020group4/wiki/1st-Backend-Team-Meeting-03.11.2020)
-* [3<sup>rd</sup> Meeting(Frontend) - 03.11.2020](https://github.com/bounswe/bounswe2020group4/wiki/3rd-Meeting(Frontend)-03.11.2020)
-* [3<sup>rd</sup> Meeting(Android) - 04.11.2020](https://github.com/bounswe/bounswe2020group4/wiki/Team-Android-1st-Meeting---04.11.2020)
+
+<ins>Backend Meetings</ins>
+* [1<sup>st</sup> Backend Meeting - 03.11.2020](https://github.com/bounswe/bounswe2020group4/wiki/1st-Backend-Team-Meeting-03.11.2020)
+* [2<sup>nd</sup> Backend Meeting - 09.11.2020](https://github.com/bounswe/bounswe2020group4/wiki/2nd-Backend-Team-Meeting-09.11.2020)
+
+<ins>Frontend Meetings</ins>
+* [1<sup>st</sup> Frontend Meeting - 03.11.2020](https://github.com/bounswe/bounswe2020group4/wiki/3rd-Meeting(Frontend)-03.11.2020)
 * [2<sup>nd</sup> Frontend Meeting - 07.11.2020](https://github.com/bounswe/bounswe2020group4/wiki/2nd-Frontend-Meeting-07.11.2020)
-* [2<sup>nd</sup> Backend Team Meeting - 09.11.2020](https://github.com/bounswe/bounswe2020group4/wiki/2nd-Backend-Team-Meeting-09.11.2020)
+
+<ins>Android Meetings</ins>
+* [1<sup>st</sup> Android Meeting - 04.11.2020](https://github.com/bounswe/bounswe2020group4/wiki/Team-Android-1st-Meeting---04.11.2020)
+
 
 
 --- _CMPE 352_ ---
