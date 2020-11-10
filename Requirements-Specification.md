@@ -84,6 +84,7 @@
     * **1.1.3.5** Google account should be used for signing up/in.
     * **1.1.3.6** During registration, the email address should be verified with a confirmation mail.
     * **1.1.3.7** All user types shall accept a KVKK agreement to signup.
+    * **1.1.3.8** Users shall be able to change their passwords without signing in by providing their e-mail addresses.
 
 </details>
 <details>
