@@ -62,6 +62,7 @@
 <ins>Backend Meetings</ins>
 * [1<sup>st</sup> Backend Meeting - 03.11.2020](https://github.com/bounswe/bounswe2020group4/wiki/1st-Backend-Team-Meeting-03.11.2020)
 * [2<sup>nd</sup> Backend Meeting - 09.11.2020](https://github.com/bounswe/bounswe2020group4/wiki/2nd-Backend-Team-Meeting-09.11.2020)
+* [3<sup>nd</sup> Backend Meeting - 12.11.2020](https://github.com/bounswe/bounswe2020group4/wiki/3rd-Backend-Team-Meeting-12.11.2020)
 
 <ins>Frontend Meetings</ins>
 * [1<sup>st</sup> Frontend Meeting - 03.11.2020](https://github.com/bounswe/bounswe2020group4/wiki/3rd-Meeting(Frontend)-03.11.2020)
