@@ -16,7 +16,7 @@ Welcome to our wiki page! We are Group 4 of CMPE352/451. We will be documenting 
 - Burak Çuhadar
 
 
-### 📱 Android Team
+### 📱 Android Team (w/Kotlin)
 - Çağrı Çiftçi
 - Berkay Alkan
 - Alperen Bağ
