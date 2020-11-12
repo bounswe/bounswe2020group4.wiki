@@ -185,7 +185,12 @@ product_id&user_id
 * Order status
 * Cancel order
 
-
+## Tools
+1. [AWS](https://aws.amazon.com/)
+2. [Docker](https://www.docker.com/)
+3. [MongoDB](https://www.mongodb.com/)
+4. [Jenkins](https://www.jenkins.io/)
+5. [Kubernetes](https://kubernetes.io/)
 
 ## Mail Senders
 https://nodemailer.com/about/
