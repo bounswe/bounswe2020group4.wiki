@@ -1,4 +1,4 @@
-# Notes on development notes:
+# Notes on development:
 
 ## Branching:
 If you want to open a new branch for a new feature, open it from android-dev branch.
