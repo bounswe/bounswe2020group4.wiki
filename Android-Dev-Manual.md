@@ -39,7 +39,7 @@ to
 ```
 return inflater.inflate(R.layout.fragment_<yourfeature>, container, false)
 ```
-7-) Add the following to the file called **FragmentBuilderModule.kt** under the **com.cmpe352group4.buyo.dependencyinjection** directory.
+7-) Add the following lines to the file called **FragmentBuilderModule.kt** under the **com.cmpe352group4.buyo.dependencyinjection** directory.
 ```
 @ContributesAndroidInjector
     abstract  fun contribute<yourClassName>(): <yourClassName>
