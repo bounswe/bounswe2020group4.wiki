@@ -21,3 +21,7 @@
 ## Vendor Adding Product
 
 ![](https://github.com/bounswe/bounswe2020group4/blob/master/cmpe352/diagrams/sequence_diagrams/Vendor%20adding%20product.png)
+
+## Show Product
+
+![](https://github.com/bounswe/bounswe2020group4/blob/master/cmpe352/diagrams/sequence_diagrams/show%20product.png)
