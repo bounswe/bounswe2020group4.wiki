@@ -6,7 +6,7 @@ If you want to open a new branch for a new feature, open it from android-dev bra
 
 ## Adding new Fragment:
 
- 1-) Create your fragment classes under **com.ui** . You can use **com.ui.ExampleFragment.kt** as template. Obey the convention **< YourClassName >Fragment**
+ 1-) Create your fragment classes under **com.cmpe352group4.buyo.ui** . You can use **com.ui.ExampleFragment.kt** as template. Obey the convention **< YourClassName >Fragment**
 
  2-) Change class name with your class name.
 
