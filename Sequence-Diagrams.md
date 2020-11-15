@@ -25,3 +25,7 @@
 ## Show Product
 
 ![](https://github.com/bounswe/bounswe2020group4/blob/master/cmpe352/diagrams/sequence_diagrams/show%20product.png)
+
+## Display Products of a Category
+
+![](https://github.com/bounswe/bounswe2020group4/blob/master/cmpe352/diagrams/sequence_diagrams/sequence.png)
