@@ -34,3 +34,8 @@
 
 ![](https://github.com/bounswe/bounswe2020group4/blob/master/cmpe352/diagrams/sequence_diagrams/Search%20Diagram.png)
 
+## Login
+![](https://github.com/bounswe/bounswe2020group4/blob/master/cmpe352/diagrams/sequence_diagrams/login.png)
+
+## Sign-up
+![](https://github.com/bounswe/bounswe2020group4/blob/master/cmpe352/diagrams/sequence_diagrams/signup.png)
