@@ -34,6 +34,8 @@ Since our decisions might change again and again, this page will be completed at
 - address
 - mail
 - userid
+- password
+
 3. Vendor Info:
 - name
 - address
