@@ -72,7 +72,7 @@
 
 <ins>Android Meetings</ins>
 * [1<sup>st</sup> Android Meeting - 04.11.2020](https://github.com/bounswe/bounswe2020group4/wiki/Team-Android-1st-Meeting---04.11.2020)
-
+* [2<sup>nd</sup> Android Meeting - 11.11.2020](https://github.com/bounswe/bounswe2020group4/wiki/Team-Android-2nd-Meeting-11.11.2020)
 
 
 --- _CMPE 352_ ---
