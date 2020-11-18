@@ -27,14 +27,14 @@
 1. The presentation scenario is prepared.
 2. There will be two presentations, one for Android and one for Web.
 3. The project plan will be finalized, connecting UI to backend task should be added to the project plan.
-4. (Backend) Endpoint for getting categories right now sends the categories in tree form. 
-  1. Backend might make the categories more easily accessible for other teams
-5. (Backend) Discussed when to finish the Login/Signup endpoint.
+4. **(Backend)** Endpoint for getting categories right now sends the categories in tree form. 
+   1. They might make the categories more easily accessible for other teams.
+5. **(Backend)** Discussed when to finish the Login/Signup endpoint.
 6. Each person in the team should add their names and surnames to their personal Github pages.
 7. Dockerizing and deployment should be finished until the presentation.
-8. (Backend) Backend team should share the DB models with other teams.
-9. (Backend) Database testing can be done either creating a separate DB for testing, or finding a mock DB by researching online.
-10. (Frontend) Frontend won't write unit tests until further notice.
+8. **(Backend)** Backend team should share the DB models with other teams.
+9. **(Backend)** Database testing can be done either creating a separate DB for testing, or finding a mock DB by researching online.
+10. **(Frontend)** Frontend won't write unit tests until further notice.
 
 ### The Presentation
 
