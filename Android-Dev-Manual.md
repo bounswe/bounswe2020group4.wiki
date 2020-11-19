@@ -44,3 +44,18 @@ return inflater.inflate(R.layout.fragment_< yourfeature >, container, false)
 @ContributesAndroidInjector
     abstract  fun contribute< yourClassName >(): < yourClassName >
 ```
+
+
+## Endpoint Request
+
+1-) Write a **data class** that the response got from the HTTP request will fit in.
+
+2-) Write a **function** representing the endpoint into **api/Api** which accepts the parameter for the real endpoint.
+
+3-) Write a **repository class** that **connects** the **endpoint** you wrote in Api Interface to the **data class** you wrote.
+
+4-) Write a **ViewModel class** that both **triggers** the request and **stores** the response into a variable.
+
+5-) In the fragment, first **trigger** the request and then **observe** the variable of the **ViewModel** that holds the response.
+
+6-) The variable holds the response as an instance of your **data class** and you can reach it with by typing **_it.data_**
