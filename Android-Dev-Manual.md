@@ -59,3 +59,5 @@ return inflater.inflate(R.layout.fragment_< yourfeature >, container, false)
 5-) In the fragment, first **trigger** the request and then **observe** the variable of the **ViewModel** that holds the response.
 
 6-) The variable holds the response as an instance of your **data class** and you can reach it with by typing **_it.data_**
+
+7-) Add to **ViewModelModule** at dependencyinjection.
