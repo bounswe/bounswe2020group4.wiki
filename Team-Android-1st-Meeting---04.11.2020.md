@@ -50,10 +50,10 @@
 |4|Çağrı Çiftçi|XML fragment of categories page|10.11.2020 Tuesday||
 |5|Alperen Bağ| XML fragment of Homepage |10.11.2020 Tuesday||
 |5|Alperen Bağ, Berkay Alkan| XML fragment of Login/SignUp Page |10.11.2020 Tuesday||
-|5|Berkay Alkan| XML fragment of Whislist and Collections |10.11.2020 Tuesday||
+|5|Berkay Alkan| XML fragment of Whislist and Collections |10.11.2020 Tuesday|10.11.2020 Tuesday|
 |5|Emre Girgin| XML fragment of Product Detail Page |10.11.2020 Tuesday||
 |5|Emre Girgin| XML fragment of Product List Page |10.11.2020 Tuesday||
-|5|Everyone| Studying Android Core topics |10.11.2020 Tuesday||
+|5|Everyone| Studying Android Core topics |10.11.2020 Tuesday|09.11.2020 Monday|
 
 
 
