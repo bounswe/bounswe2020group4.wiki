@@ -35,11 +35,7 @@
 |1|Çağrı Çiftçi|Taking meeting notes|17.11.2020 Tuesday|17.11.2020 Tuesday|
 |2|Çağrı Çiftçi|Implementation(Logic) of categories page|20.11.2020 Friday||
 |3|Alperen Bağ| Implementation(Logic) of Homepage |20.11.2020 Friday||
-|4|Berkay Alkan| Implementation(Logic) of Whislist and Collections |20.11.2020 Friday||
+|4|Berkay Alkan| Implementation(Logic) of Whislist and Collections |20.11.2020 Friday|19.11.2020 Thursday|
 |5|Emre Girgin| Implementation(Logic) of Product Detail Page |20.11.2020 Friday||
 |6|Emre Girgin| Implementation(Logic) of Product List Page |20.11.2020 Friday||
 |7|Alperen Bağ, Berkay Alkan, Emre Girgin, Çağrı Çiftçi| Implementation(Logic) of Login/SignUp Page |22.11.2020 Sunday||
-
-
-
-
