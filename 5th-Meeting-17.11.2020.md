@@ -39,19 +39,25 @@
 ### The Presentation
 
 #### Scenario (WEB)
-Grandfather Battal will enter the platform as a guest user. He wants to find a sweatshirt for his grandchild. So he starts surfing the website. He tries to find a sweatshirt by checking the "cocuk" category, but fails. He searches for "kazak" and finds one. He tries to add the sweatshirt to his wishlist, but the platform requires him to signup/login. So, he does that and finally adds the sweatshirt to his wishlist.
+Grandfather Battal is 70 years old. He has 3 sons and 8 grandchildren. Recently one of his sons bought him a laptop so his children and grandchildren can zoom with him. Grandfather Battal loved using it and started trying to solve all of his problems with his laptop. His youngest baby grandchild's birthday is coming up so he wonders if he can find a present online. He searches for "Bebek kiyafetleri" on google and BUYO catches his eye. He enters the website looking for a present. He looks at the categories to find the best suitable one but feels lost due to a wide variety of choices. Wondering what to do, he sees cute baby clothes in the best sellers section. He instantly clicks on it to check the details. Thinking this might be good, he adds the product to the wishlist then checks the wishlist page to see if it there since he is new to this functionality. He decides to look further and goes back to the homepage through the BUYO logo. He likes some other baby clothes from the recommended section then goes to the wishlist page to make his final decision. After realizing his first choice was a bit expensive, he thinks my grandson is not worth it and removes it from the wishlist from the product details page.
 
 #### Actions (WEB)
-1. Start from homepage
-2. Find and enter the category "cocuk" from the navigation bar.
-3. Try to find a sweatshirt, but fail.
-4. Search "kazak" using the search bar.
-5. Find a sweatshirt.
-6. Click the product to go to the product page
-7. Try to add it to wishlist.
-8. Signup the platform.
-9. Go back to the product page.
-10. Add the product the the wishlist.
+1. Start from the homepage
+2. Check the categories but doesn't know which one to select
+3. Click a baby product from best seller
+4. tries to add it to wishlist
+5. redirects to signin page
+6. signs up to the platform
+7. signs in
+8. goes back to product page
+9. likes the product
+10. goes to the wishlist
+11. goes homepage
+12. finds another product
+13. adds it to wishlist
+14. goes to wishlist
+15. Removes the expensive product
+
 
 #### Scenario (ANDROID)
 Student Elif wants to buy jeans for himself. She logins the platform and looks for the pants category. She finds two pants she wants and adds them to her wishlist. Then she chooses pants she wants to see the details about, and enters the product detail page of the pants.
