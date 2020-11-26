@@ -17,8 +17,8 @@
 * [Practice-app Documentation](https://github.com/bounswe/bounswe2020group4/wiki/Practice-app-Documentation)
 * [Backend Development Notes](https://github.com/bounswe/bounswe2020group4/wiki/Backend-Development-Notes)
 * [BUYO Product Data](https://github.com/bounswe/bounswe2020group4/wiki/BUYO-Product-Data)
-* [Android Development Guide](https://github.com/bounswe/bounswe2020group4/wiki/Android-Dev-Manual) 
-* [BUYO API Documentation](https://github.com/bounswe/bounswe2020group4/wiki/BUYO-API-Documentation)📱 
+* [Android Development Guide](https://github.com/bounswe/bounswe2020group4/wiki/Android-Dev-Manual)📱
+* [BUYO API Documentation](https://github.com/bounswe/bounswe2020group4/wiki/BUYO-API-Documentation) 
 
 ***
 
