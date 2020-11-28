@@ -6,7 +6,7 @@
 - [x] Burak Çuhadar
 - [x] Eylül Yalçınkaya
 - [x] Meriç Üngör
-- [] Berke Can Gürer
+- [ ] Berke Can Gürer
 
 ### Agenda
 1. Revision of the work we have done until milestone 1
