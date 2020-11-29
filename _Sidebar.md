@@ -36,13 +36,14 @@
 * [Berke Can Gürer](https://github.com/bounswe/bounswe2020group4/wiki/Berke-Can-G%C3%BCrer)
 * [Meriç Üngör](https://github.com/bounswe/bounswe2020group4/wiki/Meri%C3%A7-%C3%9Cng%C3%B6r)
 
-
 --- _Former_ ---
 * [Berke Özdemir](https://github.com/bounswe/bounswe2020group4/wiki/Berke-%C3%96zdemir)
 * [Katariina Korolainen](https://github.com/bounswe/bounswe2020group4/wiki/Katariina-Korolainen)
-
 ***
 
+### :scroll: Milestone Reports
+* [Milestone Report 1 - 29/11/2020](https://github.com/bounswe/bounswe2020group4/blob/master/CMPE451%20-%20Milestone%20Report%201.pdf)
+***
 ### :microscope: Research
 * [Favourite GitHub Repos](https://github.com/bounswe/bounswe2020group4/wiki/Favourite-GitHub-Repos)
 * [Git Tutorial](https://github.com/bounswe/bounswe2020group4/wiki/Git-Tutorial)
