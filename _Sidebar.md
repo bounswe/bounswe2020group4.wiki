@@ -84,6 +84,7 @@
 * [3<sup>rd</sup> Android Meeting - 17.11.2020](https://github.com/bounswe/bounswe2020group4/wiki/Team-Android-3rd-Meeting-17.11.2020)
 * [4<sup>th</sup> Android Meeting - 21.11.2020](https://github.com/bounswe/bounswe2020group4/wiki/Team-Android-4th-Meeting-21.11.2020)
 * [5<sup>th</sup> Android Meeting - 22.11.2020](https://github.com/bounswe/bounswe2020group4/wiki/Team-Android-5th-Meeting-22.11.2020)
+* [6<sup>th</sup> Android Meeting - 01.12.2020](https://github.com/bounswe/bounswe2020group4/wiki/Team-Android-6th-Meeting-01.12.2020)
 
 --- _CMPE 352_ ---
 * [1<sup>st</sup> Meeting - 14.02.2020](https://github.com/bounswe/bounswe2020group4/wiki/Meeting-Notes-%231-(14.02.2020))
