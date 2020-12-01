@@ -64,6 +64,7 @@
 * [6<sup>th</sup> Meeting - 22.11.2020](https://github.com/bounswe/bounswe2020group4/wiki/6th-Meeting-22.11.2020)
 * [7<sup>th</sup> Meeting - 23.11.2020](https://github.com/bounswe/bounswe2020group4/wiki/7th-Meeting-23.11.2020)
 * [8<sup>th</sup> Meeting - 25.11.2020](https://github.com/bounswe/bounswe2020group4/wiki/8th-Meeting-25.11.2020)
+* [9<sup>th</sup> Meeting - 01.12.2020](https://github.com/bounswe/bounswe2020group4/wiki/9th-Meeting-1.12.2020)
 
 <ins>Backend Meetings</ins>
 * [1<sup>st</sup> Backend Meeting - 03.11.2020](https://github.com/bounswe/bounswe2020group4/wiki/1st-Backend-Team-Meeting-03.11.2020)
