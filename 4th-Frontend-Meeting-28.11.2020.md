@@ -32,14 +32,14 @@ Action items for week 2:
 
 ### Action Items
 
-|Task No.|Person|Task|Deadline|Completion time|    
-|--------------|-----------|-----------|-------------------------|-------------------------|
-|1|Burak Çuhadar|Setup Persist/Rehydrate|28.11.2020@23:59|06.12.2020@15.05|
-|2|Burak Çuhadar|Category Products Page|28.11.2020@23:59|06.12.2020@15.05|
-|3|Meriç Üngör|Dockerization, CI/CD|28.11.2020@23:59||
-|4|Eylül Yalçınkaya|Cart Page|28.11.2020@23:59||
-|5|Meriç Üngör|Checkout|28.11.2020@23:590||
-|6|Eylül Yalçınkaya|Sign In, Sign Up as Vendor|28.11.2020@23:59||
-|7|Meriç Üngör|Link Search and Categories to Product List Page|28.11.2020@23:59||
-|8|Burak Çuhadar|Add Comment|28.11.2020@23:59||
+|Task No.|Person|Task|Deadline|    
+|--------------|-----------|-----------|-------------------------|
+|1|Burak Çuhadar|Setup Persist/Rehydrate|28.11.2020@23:59|
+|2|Burak Çuhadar|Category Products Page|28.11.2020@23:59|
+|3|Meriç Üngör|Dockerization, CI/CD|28.11.2020@23:59|
+|4|Eylül Yalçınkaya|Cart Page|28.11.2020@23:59|
+|5|Meriç Üngör|Checkout|28.11.2020@23:590|
+|6|Eylül Yalçınkaya|Sign In, Sign Up as Vendor|28.11.2020@23:59|
+|7|Meriç Üngör|Link Search and Categories to Product List Page|28.11.2020@23:59|
+|8|Burak Çuhadar|Add Comment|28.11.2020@23:59|
 
