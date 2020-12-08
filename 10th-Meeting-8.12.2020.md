@@ -27,4 +27,5 @@
 - Construct Privacy Notice with GDPR(Alperen), 'Uyelik Sozlesmesi'(Meric) => For signing in
   - https://www.amazon.de/gp/help/customer/display.html/ref=ap_signin_notification_privacy_notice?ie=UTF8&language=en_GB&nodeId=3312401
 - Construct 'On Bilgilendirme Kosullari'(TBD), 'mesafeli satis sozlesmesi'(TBD) => For checkout specialized for BUYO.
+- Everyone should give more detail on their personal wiki pages.
 
