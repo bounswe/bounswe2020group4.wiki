@@ -78,7 +78,7 @@
 * [2<sup>nd</sup> Frontend Meeting - 07.11.2020](https://github.com/bounswe/bounswe2020group4/wiki/2nd-Frontend-Meeting-07.11.2020)
 * [3<sup>rd</sup> Frontend Meeting - 17.11.2020](https://github.com/bounswe/bounswe2020group4/wiki/3rd-Frontend-Meeting-17.11.2020)
 * [4<sup>th</sup> Frontend Meeting - 28.11.2020](https://github.com/bounswe/bounswe2020group4/wiki/4th-Frontend-Meeting-28.11.2020)
-* [5<sup>th</sup> Frontend Meeting - 28.11.2020](https://github.com/bounswe/bounswe2020group4/wiki/5th-Frontend-Meeting-08.12.2020)
+* [5<sup>th</sup> Frontend Meeting - 28.11.2020](https://github.com/bounswe/bounswe2020group4/wiki/5th-Frontend-Meeting-8.12.2020)
 
 
 <ins>Android Meetings</ins>
