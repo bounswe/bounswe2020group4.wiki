@@ -1,5 +1,5 @@
 ## Time & Location
-* December 1st 2020, 15:00
+* December 8th 2020, 15:00
 * Zoom
 
 ## Attendees
