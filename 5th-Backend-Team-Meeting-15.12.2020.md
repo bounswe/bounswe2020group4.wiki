@@ -28,6 +28,9 @@
 * Customer Information Update and Company Name for Vendor :
     * **ASSIGNEE:** Koray Çetin
 
-* Continuous Integration / Continuous Delivery or Writing Tests :
+* Continuous Integration / Continuous Delivery :
     * **ASSIGNEE:** Veli Can Ünal
+
+* Writing Tests and Order Page Endpoints :
+    * **ASSIGNEE:** Mehmet Erdinç Oğuz
 
