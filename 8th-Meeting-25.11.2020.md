@@ -4,10 +4,10 @@
 
 ## Attendees
 - [x] Alperen Bağ
--  Berkay Alkan
--  Berke Can Gürer
--  Burak Çuhadar
--  Çağrı Çiftçi
+- [ ] Berkay Alkan
+- [ ] Berke Can Gürer
+- [ ] Burak Çuhadar
+- [ ] Çağrı Çiftçi
 - [X] Emre Girgin
 - [x] Eylül Yalçınkaya
 - [x] Koray Çetin
