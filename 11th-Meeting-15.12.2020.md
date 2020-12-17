@@ -22,7 +22,7 @@
 
 ## Discussion
 1. UI parts are discussed from what web team has done so far.
-    * **Vendor sign up** page. Bussiness name will be added as a field to this page. Email field will be changed with company email.
+    * **Vendor sign up** page. Bussiness name will be added as a field to this page. Email field will be changed with company email. Address will be written as text when it is selected from map in Android app.
     * **Vendor sign in** page.
     * **Cart** page. Color field will be added to products. 
     * **Checkout** page. $ will be used as currency instead of ₺.
