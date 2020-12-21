@@ -19,6 +19,42 @@ Web app is available on the base URL, you can query the app with any request too
 
 All of the endpoints returns responses in JSON format.
 
+### Delete Comment
+
+Deletes a comment from a product.
+
+**Endpoint:** `/comment` \
+**Method:** `DELETE` \
+**Authorization:** None \
+**Parameters:** id=5fcf71186e8db70012a8e2f3
+
+**Response:** `{ "status": { "code": 200, "message": "OK" } }`
+
+### Add Comment
+
+Adds a comment to a product.
+
+**Endpoint:** `/comment` \
+**Method:** `POST` \
+**Authorization:** None \
+**Parameters:** userId=123&productId=123&comment=asdadsdsadas
+
+**Response:** `{ "status": { "code": 200, "message": "OK" }, "data": {"commentId": 324}}`
+
+### Sort products
+
+Sorts products according to rating, name and price in ascending or descending order.
+sortingFactor parameter can be rating, name and price. sortingType can be ascending or descending.
+
+**Endpoint:** `/products` \
+**Method:** `POST` \
+**Authorization:** None \
+**Parameters:** categories=["Kids"]&sortingFactor=rating&subcategory=T-shirt&size=XS&brand=Adidas&color=Blue&sortingType=descending
+
+**Response:** `{ status: { code: 200, message: "OK", }, data: { products: []}}`
+
+
+
 ### Get Categories
 
 Returns an inspirational quote from a famous, historical person.
@@ -85,22 +121,55 @@ Gets the wishlist of a user.
 
 **Response:** `{ "status": { "code": 200, "message": "OK" }, "data": { "products": [ { "category": [ "Cilt", "Yüz Bakımı", "Yüz Maskesi" ], "sizes": null, "colors": null, "name": "Saf Kil Detoks Maskesi 50 ml", "id": 12312, "imageUrl": "https://img-watsons.mncdn.com/Content/Images/Thumbs/0320616_saf-kil-detoks-maskesi-50-ml.png", "rating": 1.2, "price": 69.95, "originalPrice": 69.95, "brand": "Nike", "stockValue": { "self": 45 }, "vendor": { "name": "AyseTeyze", "rating": 3.21 } } ] } }`
 
+### Get Customer User Information
+
+Gets a customer user's information.
+
+**Endpoint:** `/account` \
+**Method:** `GET` \
+**Authorization:** None \
+**Parameters(Query):** id=1024&userType=customer
+
+**Response:** `{"status": {"code": 200,  "message": "OK"},  "data": {"result": {"address": [],"email": "customer@mail.com", "id": 1024,  "password" = "1234", "gender" = "male"}}}`
+
+### Get Vendor User Information
+
+Gets a vendor user's information.
+
+**Endpoint:** `/account` \
+**Method:** `GET` \
+**Authorization:** None \
+**Parameters(Query):** id=1024&userType=vendor
+
+**Response:** `{"status": {"code": 200,  "message": "OK"},  "data": {"result": {"longitude": "long", "longitude": "lang", "email": "customer@mail.com", "id": 1024,  "password" = "1234", "company" = "vendor's company", "website" = "www.vendor.com",}}}`
+
 ### Login
 
 Performs the login event of a user.
 
-**Endpoint:** `/covid19` \
+**Endpoint:** `/login` \
 **Method:** `POST` \
 **Authorization:** None \
 **Parameters(Query):** userType=customer&email=mark@zucker.org&password=1234
 
 **Response:** `{ "status": { "code": 200, "message": "OK" }, "data": { "userId": 10 } }`
 
-### Sign-up
+### Vendor Sign-up
 
-Performs the sign-up event for a user.
+Performs the sign-up event for a vendor user.
 
-**Endpoint:** `/covid/news` \
+**Endpoint:** `/signup` \
+**Method:** `POST` \
+**Authorization:** API key from .env file \
+**Parameters(Query):**userType=vendor&email=mark@zucker.org&password=1234&longitude=long&latitude=lang&website=website.com&company=company
+
+**Response:** `{ "status": { "code": 200, "message": "OK" }, "data": { "userId": 10 } }`
+
+### Customer Sign-up
+
+Performs the sign-up event for a customer user.
+
+**Endpoint:** `/signup` \
 **Method:** `POST` \
 **Authorization:** API key from .env file \
 **Parameters(Query):** userType=customer&email=mark@zucker.org&password=1234
