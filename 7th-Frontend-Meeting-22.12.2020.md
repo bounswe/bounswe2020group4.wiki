@@ -34,5 +34,6 @@
 |12|Burak Çuhadar|Filtering and sorting backend connection|26.12.2020@21.00|
 |13|Meriç Üngör|Addresses page backend connection(get, add, update)|26.12.2020@21.00|
 |14|Meriç Üngör|Checkout page backend connection|26.12.2020@21.00|
+|15|Burak Çuhadar|Product details page backend connection for comments|26.12.2020@21.00|
 
 
