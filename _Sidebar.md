@@ -77,6 +77,8 @@
 * [5<sup>th</sup> Backend Meeting - 15.12.2020](https://github.com/bounswe/bounswe2020group4/wiki/5th-Backend-Team-Meeting-15.12.2020)
 * [6<sup>th</sup> Backend Meeting - 22.12.2020](https://github.com/bounswe/bounswe2020group4/wiki/6th-Backend-Team-Meeting-22.12.2020)
 * [Backend-Frontend CI/CD Discussions - 22.12.2020](https://github.com/bounswe/bounswe2020group4/wiki/Backend---Frontend-CI-CD-Discussions)
+* [Backend-Android : Payment Flow Discussion - 22.12.2020](https://github.com/bounswe/bounswe2020group4/wiki/Backend-Android-:-Payment-Flow-Discussion)
+
 
 
 
