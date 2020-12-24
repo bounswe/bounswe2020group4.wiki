@@ -38,7 +38,7 @@
     * User should be able to change password.
     * If user forgot his/her password, s/he can change his/her password.
 * **ASSIGNEE:** Veli Can Ünal
-    * Vendor should be able to see his/her products
+    * Vendor should be able to see his/her products. There should be filters again
     * Vendor should be able to update stock information
     * We have to provide filter/sort criterias according to categories.
 
