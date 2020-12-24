@@ -11,6 +11,8 @@
 * How we should design our Payment Flow System?
 * What should we return for product information in product page & card page?
 * How can we manage the product attributes?
+* How should we organize our database?
+* Which features can be used in there?
 
 
 ### Decisions
@@ -39,3 +41,6 @@ product {
 		}
 	]
 }
+
+* The system will group same products in the card page.
+* The system wont let anyone to purchase out of stock products
