@@ -74,7 +74,7 @@ Gets the products of a category
 **Method:** `GET` \
 **Authorization:** None \
 **Parameters(Query):**?categories=["Phones"]
-
+**Warning:** "filterCriterias" shows that which attributes can we use the current category.
 **Response:** `{
     "status": {
         "code": 200,
@@ -620,3 +620,416 @@ Update the status of the given order.
 **Parameters(Query):** userType=customer&userId=721837123&status=Approved&orderId=6as7dasdh
 
 **Response:** `{ "status": { "code": 200, "message": "OK" } }`
+
+
+## Filter Data
+
+Update the status of the given order.
+
+**Endpoint:** `/products` \
+**Method:** `GET` \
+**Authorization:** None \
+**Parameters(Query):** /products?brand=LC Waikiki&color=Green&categories=["Bag"]
+**Warning:** "filterCriterias" shows that which attributes can we use the current category.
+**Response:** `{
+    "status": {
+        "code": 200,
+        "message": "OK"
+    },
+    "data": {
+        "products": {
+            "productList": [
+                {
+                    "category": [
+                        "Men Clothing",
+                        "Bag",
+                        "Backpack"
+                    ],
+                    "productInfos": [
+                        {
+                            "attributes": [
+                                {
+                                    "name": "size",
+                                    "value": "20L"
+                                },
+                                {
+                                    "name": "color",
+                                    "value": "Green"
+                                }
+                            ],
+                            "stockValue": 68
+                        }
+                    ],
+                    "description": "Men casual 20L backpack. It's smart and very useful.",
+                    "name": "Men Casual Grey Backpack",
+                    "price": 89.99,
+                    "originalPrice": 111.99,
+                    "imageUrl": "https://elasticbeanstalk-us-east-2-334058266782.s3.amazonaws.com/images/16089146597058",
+                    "rating": 3.97,
+                    "brand": "LC Waikiki",
+                    "vendor": {
+                        "name": "Pablos",
+                        "rating": 2.43
+                    },
+                    "id": "5fe78c3233fcfe00124d13dd"
+                }
+            ],
+            "filterCriterias": [
+                "size",
+                "color"
+            ]
+        }
+    }
+}`
+
+## Sort Data
+
+Update the status of the given order.
+
+**Endpoint:** `/products` \
+**Method:** `GET` \
+**Authorization:** None \
+**Parameters(Query):** ?sortingFactor=name&sortingType=ascending&categories=["Phones"]
+**Warning:** "sortingType" can be "ascending" or "descending". "sortingFactor" can be "name", "rating","originalPrice" & "price"
+**Response:** `{
+    "status": {
+        "code": 200,
+        "message": "OK"
+    },
+    "data": {
+        "products": {
+            "productList": [
+                {
+                    "category": [
+                        "Electronics",
+                        "Phones"
+                    ],
+                    "productInfos": [
+                        {
+                            "attributes": [
+                                {
+                                    "name": "screenSize",
+                                    "value": "5 Inch"
+                                },
+                                {
+                                    "name": "RAM",
+                                    "value": "4 GB"
+                                },
+                                {
+                                    "name": "diskSize",
+                                    "value": "64 GB"
+                                }
+                            ],
+                            "stockValue": 42
+                        },
+                        {
+                            "attributes": [
+                                {
+                                    "name": "screenSize",
+                                    "value": "5 Inch"
+                                },
+                                {
+                                    "name": "RAM",
+                                    "value": "4 GB"
+                                },
+                                {
+                                    "name": "diskSize",
+                                    "value": "128 GB"
+                                }
+                            ],
+                            "stockValue": 45
+                        }
+                    ],
+                    "description": "Uncover the Ultimate Design. Beauty Beyond the Visual",
+                    "name": "Iphone 6",
+                    "price": 5200,
+                    "originalPrice": 5500,
+                    "imageUrl": "https://elasticbeanstalk-us-east-2-334058266782.s3.amazonaws.com/images/160899074721211",
+                    "rating": 4,
+                    "brand": "Apple",
+                    "vendor": {
+                        "name": "AyseTeyze",
+                        "rating": 3.21
+                    },
+                    "id": "5fe78c3233fcfe00124d140d"
+                },
+                {
+                    "category": [
+                        "Electronics",
+                        "Phones"
+                    ],
+                    "productInfos": [
+                        {
+                            "attributes": [
+                                {
+                                    "name": "screenSize",
+                                    "value": "5 Inch"
+                                },
+                                {
+                                    "name": "RAM",
+                                    "value": "8 GB"
+                                },
+                                {
+                                    "name": "diskSize",
+                                    "value": "64 GB"
+                                }
+                            ],
+                            "stockValue": 39
+                        },
+                        {
+                            "attributes": [
+                                {
+                                    "name": "screenSize",
+                                    "value": "5 Inch"
+                                },
+                                {
+                                    "name": "RAM",
+                                    "value": "8 GB"
+                                },
+                                {
+                                    "name": "diskSize",
+                                    "value": "128 GB"
+                                }
+                            ],
+                            "stockValue": 23
+                        }
+                    ],
+                    "description": "Uncover the Ultimate Design. Beauty Beyond the Visual",
+                    "name": "Iphone 8",
+                    "price": 4700,
+                    "originalPrice": 5000,
+                    "imageUrl": "https://elasticbeanstalk-us-east-2-334058266782.s3.amazonaws.com/images/160899074721010",
+                    "rating": 4.8,
+                    "brand": "Apple",
+                    "vendor": {
+                        "name": "Pablos",
+                        "rating": 2.43
+                    },
+                    "id": "5fe78c3233fcfe00124d140c"
+                },
+                {
+                    "category": [
+                        "Electronics",
+                        "Phones"
+                    ],
+                    "productInfos": [
+                        {
+                            "attributes": [
+                                {
+                                    "name": "screenSize",
+                                    "value": "6 Inch"
+                                },
+                                {
+                                    "name": "RAM",
+                                    "value": "8 GB"
+                                },
+                                {
+                                    "name": "diskSize",
+                                    "value": "64 GB"
+                                }
+                            ],
+                            "stockValue": 95
+                        },
+                        {
+                            "attributes": [
+                                {
+                                    "name": "screenSize",
+                                    "value": "6 Inch"
+                                },
+                                {
+                                    "name": "RAM",
+                                    "value": "8 GB"
+                                },
+                                {
+                                    "name": "diskSize",
+                                    "value": "128 GB"
+                                }
+                            ],
+                            "stockValue": 95
+                        }
+                    ],
+                    "description": "Uncover the Ultimate Design. Beauty Beyond the Visual",
+                    "name": "Samsung S10",
+                    "price": 4500,
+                    "originalPrice": 5000,
+                    "imageUrl": "https://elasticbeanstalk-us-east-2-334058266782.s3.amazonaws.com/images/16089907472078",
+                    "rating": 4.4,
+                    "brand": "Samsung",
+                    "vendor": {
+                        "name": "Ahmet",
+                        "rating": 3.22
+                    },
+                    "id": "5fe78c3233fcfe00124d140a"
+                },
+                {
+                    "category": [
+                        "Electronics",
+                        "Phones"
+                    ],
+                    "productInfos": [
+                        {
+                            "attributes": [
+                                {
+                                    "name": "screenSize",
+                                    "value": "5 Inch"
+                                },
+                                {
+                                    "name": "RAM",
+                                    "value": "4 GB"
+                                },
+                                {
+                                    "name": "diskSize",
+                                    "value": "64 GB"
+                                }
+                            ],
+                            "stockValue": 47
+                        },
+                        {
+                            "attributes": [
+                                {
+                                    "name": "screenSize",
+                                    "value": "5 Inch"
+                                },
+                                {
+                                    "name": "RAM",
+                                    "value": "4 GB"
+                                },
+                                {
+                                    "name": "diskSize",
+                                    "value": "128 GB"
+                                }
+                            ],
+                            "stockValue": 94
+                        }
+                    ],
+                    "description": "Uncover the Ultimate Design. Beauty Beyond the Visual",
+                    "name": "Samsung S7",
+                    "price": 4500,
+                    "originalPrice": 5000,
+                    "imageUrl": "https://elasticbeanstalk-us-east-2-334058266782.s3.amazonaws.com/images/16089907472099",
+                    "rating": 3.5,
+                    "brand": "Samsung",
+                    "vendor": {
+                        "name": "JohnsShop",
+                        "rating": 4.23
+                    },
+                    "id": "5fe78c3233fcfe00124d140b"
+                },
+                {
+                    "category": [
+                        "Electronics",
+                        "Phones"
+                    ],
+                    "productInfos": [
+                        {
+                            "attributes": [
+                                {
+                                    "name": "screenSize",
+                                    "value": "5.5 Inch"
+                                },
+                                {
+                                    "name": "RAM",
+                                    "value": "4 GB"
+                                },
+                                {
+                                    "name": "diskSize",
+                                    "value": "64 GB"
+                                }
+                            ],
+                            "stockValue": 21
+                        },
+                        {
+                            "attributes": [
+                                {
+                                    "name": "screenSize",
+                                    "value": "5.5 Inch"
+                                },
+                                {
+                                    "name": "RAM",
+                                    "value": "4 GB"
+                                },
+                                {
+                                    "name": "diskSize",
+                                    "value": "128 GB"
+                                }
+                            ],
+                            "stockValue": 18
+                        }
+                    ],
+                    "description": "Uncover the Ultimate Design. Beauty Beyond the Visual",
+                    "name": "Samsung S8",
+                    "price": 2800,
+                    "originalPrice": 3000,
+                    "imageUrl": "https://elasticbeanstalk-us-east-2-334058266782.s3.amazonaws.com/images/16089907472046",
+                    "rating": 4,
+                    "brand": "Samsung",
+                    "vendor": {
+                        "name": "Pablos",
+                        "rating": 2.43
+                    },
+                    "id": "5fe78c3233fcfe00124d1408"
+                },
+                {
+                    "category": [
+                        "Electronics",
+                        "Phones"
+                    ],
+                    "productInfos": [
+                        {
+                            "attributes": [
+                                {
+                                    "name": "screenSize",
+                                    "value": "5.5 Inch"
+                                },
+                                {
+                                    "name": "RAM",
+                                    "value": "8 GB"
+                                },
+                                {
+                                    "name": "diskSize",
+                                    "value": "64 GB"
+                                }
+                            ],
+                            "stockValue": 54
+                        },
+                        {
+                            "attributes": [
+                                {
+                                    "name": "screenSize",
+                                    "value": "5.5 Inch"
+                                },
+                                {
+                                    "name": "RAM",
+                                    "value": "8 GB"
+                                },
+                                {
+                                    "name": "diskSize",
+                                    "value": "128 GB"
+                                }
+                            ],
+                            "stockValue": 74
+                        }
+                    ],
+                    "description": "Uncover the Ultimate Design. Beauty Beyond the Visual",
+                    "name": "Samsung S9",
+                    "price": 4000,
+                    "originalPrice": 4200,
+                    "imageUrl": "https://elasticbeanstalk-us-east-2-334058266782.s3.amazonaws.com/images/16089907472057",
+                    "rating": 4.4,
+                    "brand": "Samsung",
+                    "vendor": {
+                        "name": "JohnsShop",
+                        "rating": 4.23
+                    },
+                    "id": "5fe78c3233fcfe00124d1409"
+                }
+            ],
+            "filterCriterias": [
+                "screenSize",
+                "RAM",
+                "diskSize"
+            ]
+        }
+    }
+}`
+
