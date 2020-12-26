@@ -201,7 +201,7 @@ This endpoint is created for internal purposes, it can be used when the database
 > **ATT_NAME:** Name of the attribute the product have. E.g. _size, color, material, diskSizem, ..._
 > **ATT_VALUE:** The value for the attribute specified. E.g. _red, Large, L, wood, 256GB, ..._
 >
-> Below endpoints use the above structure for
+> Below endpoints use the above structure for productInfo objects.
 
 ### Add Product to Cart
 
