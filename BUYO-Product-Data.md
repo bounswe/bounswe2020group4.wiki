@@ -1,9 +1,13 @@
 We are adding the example data that we found on the several ecommerce websites to this page
 
-## Clothing (24 products)
+## Clothing
 
-[Clothing products](https://github.com/bounswe/bounswe2020group4/blob/master/backend/mock-product-data/clothing.json)
+[Clothing products](https://github.com/bounswe/bounswe2020group4/blob/master/backend/db_service/mock-product-data/clothing.json)
 
-## Cosmetic (0 products)
+## Cosmetic
 
-[Cosmetic products](https://github.com/bounswe/bounswe2020group4/blob/master/backend/mock-product-data/cosmetic.json)
+[Cosmetic products](https://github.com/bounswe/bounswe2020group4/blob/master/backend/db_service/mock-product-data/cosmetic.json)
+
+## Electronics
+
+[Clothing products](https://github.com/bounswe/bounswe2020group4/blob/master/backend/db_service/mock-product-data/electronics.json)
