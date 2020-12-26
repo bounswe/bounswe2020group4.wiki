@@ -73,7 +73,7 @@ Gets the products of a category
 **Endpoint:** `/products` \
 **Method:** `GET` \
 **Authorization:** None \
-**Parameters(Query):** categories=["Electronics", "Phones"]
+**Parameters(Query):**?categories=["Phones"]
 
 **Response:** `{
     "status": {
