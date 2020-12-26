@@ -186,3 +186,95 @@ This endpoint is created for internal purposes, it can be used when the database
 **Parameters:** None
 
 **Response:** `{ "status": { "code": 200, "message": "OK" } }`
+
+> ## Product Info
+> 
+> ProductInfo is an object where the attributes of a product and the quantity of it is defined. Its schema is 
+> as follows:
+>
+>  > '{"attributes": [Attribute], "quantity": Number}'
+> 
+> where **Attribute's** schema is:
+>
+>  > '{"name": <ATT_NAME>, "value": <ATT_VALUE>}
+>
+> **ATT_NAME:** Name of the attribute the product have. E.g. _size, color, material, diskSizem, ..._
+> **ATT_VALUE:** The value for the attribute specified. E.g. _red, Large, L, wood, 256GB, ..._
+
+### Add Product to Cart
+
+Add a product to customer's cart. Product Info can be created as below:
+
+PRODUCT_INFO = 
+`{"attributes": [{"name": "size","value": "L"},{"name": "color","value": "Blue"}], "quantity": 1}`
+
+
+**Endpoint:** `/cart` \
+**Method:** `POST` \
+**Authorization:** None \
+**Parameters(Query):** customerId=1234567890abc&productId=0987654321abc&productInfo=<PRODUCT_INFO>
+
+**Response:** `{ "status": { "code": 200, "message": "OK" } }`
+
+### Remove Product from Cart
+
+Remove a product from customer's cart. Same endpoint as above is used, except the "quantity" field in ProductInfo should be missing when deletion is made. created as below:
+
+PRODUCT_INFO = 
+`{"attributes": [{"name": "size","value": "L"},{"name": "color","value": "Blue"}]}`
+
+**Endpoint:** `/cart` \
+**Method:** `DELETE` \
+**Authorization:** None \
+**Parameters(Query):** customerId=1234567890abc&productId=0987654321abc&productInfo=<PRODUCT_INFO>
+
+**Response:** `{ "status": { "code": 200, "message": "OK" } }`
+
+### Get Products in the Customer Cart
+
+Gets all products in a customer's cart. Product Info should be created as below:
+
+**Endpoint:** `/cart` \
+**Method:** `GET` \
+**Authorization:** None \
+**Parameters(Query):** customerId=1234567890abc
+
+**Response:** `{ "status": { "code": 200, "message": "OK"}, data: { products } }`
+
+### Checkout Order
+
+Create an order from the products in the cart.
+
+**Endpoint:** `/order` \
+**Method:** `POST` \
+**Authorization:** None \
+**Parameters(Query):** customerId=1234567890abc&creditCard={"name": "712837123","number": 1234666666667777,"expirationMonth": 10,"expirationYear": 2024,"cvc": 999}&address=ADDLATER
+
+**Response:** `{ "status": { "code": 200, "message": "OK" }, data: {
+          cartId: 7821478372,
+          orderedProducts: orderedProducts,
+          unavailableProducts: unavailableProducts,
+          customerId: params.customerId,
+        } }`
+
+## Get Orders
+
+Get the orders of a vendor, or customer.
+
+**Endpoint:** `/order` \
+**Method:** `GET` \
+**Authorization:** None \
+**Parameters(Query):** id=721837123&userType=customer
+
+**Response:** `{ "status": { "code": 200, "message": "OK" }, "data": { orders } }`
+
+## Update Order Status
+
+Update the status of the given order.
+
+**Endpoint:** `/order` \
+**Method:** `PATCH` \
+**Authorization:** None \
+**Parameters(Query):** userType=customer&userId=721837123&status=Approved&orderId=6as7dasdh
+
+**Response:** `{ "status": { "code": 200, "message": "OK" } }`
