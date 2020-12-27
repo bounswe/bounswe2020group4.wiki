@@ -75,7 +75,9 @@ Gets the products of a category
 **Authorization:** None \
 **Parameters(Query):**?categories=["Phones"]
 **Warning:** "filterCriterias" shows that which attributes can we use the current category.
-**Response:** `{
+**Response:** 
+```
+{
     "status": {
         "code": 200,
         "message": "OK"
@@ -132,10 +134,10 @@ Gets the products of a category
                     "rating": 4,
                     "brand": "Samsung",
                     "vendor": {
-                        "name": "Pablos",
-                        "rating": 2.43
+                        "name": "JohnsShop",
+                        "rating": 4.23
                     },
-                    "id": "5fe78c3233fcfe00124d1408"
+                    "id": "5fe86281a17abd0012d601e6"
                 },
                 {
                     "category": [
@@ -186,10 +188,10 @@ Gets the products of a category
                     "rating": 4.4,
                     "brand": "Samsung",
                     "vendor": {
-                        "name": "JohnsShop",
-                        "rating": 4.23
+                        "name": "Ahmet",
+                        "rating": 3.22
                     },
-                    "id": "5fe78c3233fcfe00124d1409"
+                    "id": "5fe86281a17abd0012d601e7"
                 },
                 {
                     "category": [
@@ -240,10 +242,10 @@ Gets the products of a category
                     "rating": 4.4,
                     "brand": "Samsung",
                     "vendor": {
-                        "name": "Ahmet",
-                        "rating": 3.22
+                        "name": "AyseTeyze",
+                        "rating": 3.21
                     },
-                    "id": "5fe78c3233fcfe00124d140a"
+                    "id": "5fe86281a17abd0012d601e8"
                 },
                 {
                     "category": [
@@ -297,7 +299,7 @@ Gets the products of a category
                         "name": "JohnsShop",
                         "rating": 4.23
                     },
-                    "id": "5fe78c3233fcfe00124d140b"
+                    "id": "5fe86281a17abd0012d601e9"
                 },
                 {
                     "category": [
@@ -351,7 +353,7 @@ Gets the products of a category
                         "name": "Pablos",
                         "rating": 2.43
                     },
-                    "id": "5fe78c3233fcfe00124d140c"
+                    "id": "5fe86281a17abd0012d601ea"
                 },
                 {
                     "category": [
@@ -402,20 +404,43 @@ Gets the products of a category
                     "rating": 4,
                     "brand": "Apple",
                     "vendor": {
-                        "name": "AyseTeyze",
-                        "rating": 3.21
+                        "name": "Pablos",
+                        "rating": 2.43
                     },
-                    "id": "5fe78c3233fcfe00124d140d"
+                    "id": "5fe86281a17abd0012d601eb"
                 }
             ],
             "filterCriterias": [
-                "screenSize",
-                "RAM",
-                "diskSize"
+                {
+                    "name": "screenSize",
+                    "displayName": "Screen Size",
+                    "possibleValues": [
+                        "5.5 Inch",
+                        "6 Inch",
+                        "5 Inch"
+                    ]
+                },
+                {
+                    "name": "RAM",
+                    "displayName": "RAM",
+                    "possibleValues": [
+                        "4 GB",
+                        "8 GB"
+                    ]
+                },
+                {
+                    "name": "diskSize",
+                    "displayName": "Disk Size",
+                    "possibleValues": [
+                        "64 GB",
+                        "128 GB"
+                    ]
+                }
             ]
         }
     }
-}`
+}
+```
 
 ### Get Products with Keyword
 
@@ -631,7 +656,10 @@ Update the status of the given order.
 **Authorization:** None \
 **Parameters(Query):** /products?brand=LC Waikiki&color=Green&categories=["Bag"]
 **Warning:** "filterCriterias" shows that which attributes can we use the current category.
-**Response:** `{
+**Response:** 
+
+```
+{
     "status": {
         "code": 200,
         "message": "OK"
@@ -668,19 +696,33 @@ Update the status of the given order.
                     "rating": 3.97,
                     "brand": "LC Waikiki",
                     "vendor": {
-                        "name": "Pablos",
-                        "rating": 2.43
+                        "name": "Ahmet",
+                        "rating": 3.22
                     },
-                    "id": "5fe78c3233fcfe00124d13dd"
+                    "id": "5fe86281a17abd0012d601bb"
                 }
             ],
             "filterCriterias": [
-                "size",
-                "color"
+                {
+                    "name": "size",
+                    "displayName": "Size",
+                    "possibleValues": [
+                        "70L",
+                        "20L"
+                    ]
+                },
+                {
+                    "name": "color",
+                    "displayName": "Color",
+                    "possibleValues": [
+                        "Green"
+                    ]
+                }
             ]
         }
     }
-}`
+}
+```
 
 ## Sort Data
 
@@ -690,8 +732,12 @@ Update the status of the given order.
 **Method:** `GET` \
 **Authorization:** None \
 **Parameters(Query):** ?sortingFactor=name&sortingType=ascending&categories=["Phones"]
-**Warning:** "sortingType" can be "ascending" or "descending". "sortingFactor" can be "name", "rating","originalPrice" & "price"
-**Response:** `{
+** :warning:  Warning:** 
+"sortingType" can be "ascending" or "descending". 
+"sortingFactor" can be "name", "rating","originalPrice" & "price"
+**Response:** 
+```
+{
     "status": {
         "code": 200,
         "message": "OK"
@@ -748,10 +794,10 @@ Update the status of the given order.
                     "rating": 4,
                     "brand": "Apple",
                     "vendor": {
-                        "name": "AyseTeyze",
-                        "rating": 3.21
+                        "name": "Pablos",
+                        "rating": 2.43
                     },
-                    "id": "5fe78c3233fcfe00124d140d"
+                    "id": "5fe86281a17abd0012d601eb"
                 },
                 {
                     "category": [
@@ -805,7 +851,7 @@ Update the status of the given order.
                         "name": "Pablos",
                         "rating": 2.43
                     },
-                    "id": "5fe78c3233fcfe00124d140c"
+                    "id": "5fe86281a17abd0012d601ea"
                 },
                 {
                     "category": [
@@ -856,10 +902,10 @@ Update the status of the given order.
                     "rating": 4.4,
                     "brand": "Samsung",
                     "vendor": {
-                        "name": "Ahmet",
-                        "rating": 3.22
+                        "name": "AyseTeyze",
+                        "rating": 3.21
                     },
-                    "id": "5fe78c3233fcfe00124d140a"
+                    "id": "5fe86281a17abd0012d601e8"
                 },
                 {
                     "category": [
@@ -913,7 +959,7 @@ Update the status of the given order.
                         "name": "JohnsShop",
                         "rating": 4.23
                     },
-                    "id": "5fe78c3233fcfe00124d140b"
+                    "id": "5fe86281a17abd0012d601e9"
                 },
                 {
                     "category": [
@@ -964,10 +1010,10 @@ Update the status of the given order.
                     "rating": 4,
                     "brand": "Samsung",
                     "vendor": {
-                        "name": "Pablos",
-                        "rating": 2.43
+                        "name": "JohnsShop",
+                        "rating": 4.23
                     },
-                    "id": "5fe78c3233fcfe00124d1408"
+                    "id": "5fe86281a17abd0012d601e6"
                 },
                 {
                     "category": [
@@ -1018,18 +1064,41 @@ Update the status of the given order.
                     "rating": 4.4,
                     "brand": "Samsung",
                     "vendor": {
-                        "name": "JohnsShop",
-                        "rating": 4.23
+                        "name": "Ahmet",
+                        "rating": 3.22
                     },
-                    "id": "5fe78c3233fcfe00124d1409"
+                    "id": "5fe86281a17abd0012d601e7"
                 }
             ],
             "filterCriterias": [
-                "screenSize",
-                "RAM",
-                "diskSize"
+                {
+                    "name": "screenSize",
+                    "displayName": "Screen Size",
+                    "possibleValues": [
+                        "5.5 Inch",
+                        "6 Inch",
+                        "5 Inch"
+                    ]
+                },
+                {
+                    "name": "RAM",
+                    "displayName": "RAM",
+                    "possibleValues": [
+                        "4 GB",
+                        "8 GB"
+                    ]
+                },
+                {
+                    "name": "diskSize",
+                    "displayName": "Disk Size",
+                    "possibleValues": [
+                        "64 GB",
+                        "128 GB"
+                    ]
+                }
             ]
         }
     }
-}`
+}
+```
 
