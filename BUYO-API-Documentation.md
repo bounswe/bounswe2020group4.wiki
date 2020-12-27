@@ -1218,6 +1218,6 @@ Deletes a comment from a product.
 **Endpoint:** `/account` \
 **Method:** `POST` \
 **Authorization:** None \
-**Parameters:** userType=customer&email=jim.gmail@hotmail.com&id=5fe79b54500d4000191358c5&name=Jim&surname=Morrison&gender=male
+**Parameters:** userType=customer&email=jim.gmail@hotmail.com&id=5fe79b54500d4000191358c5&name=Jim&surname=Morrison&gender=male&phoneNumber=3244892
 
 **Response:** `{ "status": { "code": 200, "message": "OK" } }`
