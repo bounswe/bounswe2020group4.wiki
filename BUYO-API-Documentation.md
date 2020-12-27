@@ -688,7 +688,7 @@ PRODUCT_INFO =
 `{"attributes": [{"name": "size","value": "L"},{"name": "color","value": "Blue"}]}`
 
 **Endpoint:** `/cart` \
-**Method:** `DELETE` \
+**Method:** `POST` \
 **Authorization:** None \
 **Parameters(Query):** customerId=1234567890abc&productId=0987654321abc&productInfo=<PRODUCT_INFO>
 
@@ -704,6 +704,17 @@ Gets all products in a customer's cart. Product Info should be created as below:
 **Parameters(Query):** customerId=1234567890abc
 
 **Response:** `{ "status": { "code": 200, "message": "OK"}, data: { products } }`
+
+### Empty the Cart
+
+Remove all products in a customer's cart.
+
+**Endpoint:** `/cart` \
+**Method:** `DELETE` \
+**Authorization:** None \
+**Parameters(Query):** customerId=1234567890abc
+
+**Response:** `{ "status": { "code": 200, "message": "OK"} }`
 
 ### Checkout Order
 
