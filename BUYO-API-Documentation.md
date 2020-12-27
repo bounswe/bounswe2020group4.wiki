@@ -490,7 +490,7 @@ Returns the products whose title is the keyword.
 
 Returns the detailed information of a product.
 
-**Endpoint:** `/products` \
+**Endpoint:** `/product` \
 **Method:** `GET` \
 **Authorization:** None \
 **Parameters(Query):** id=5fe86281a17abd0012d601eb
