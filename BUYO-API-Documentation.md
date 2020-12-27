@@ -30,6 +30,39 @@ Deletes a comment from a product.
 
 **Response:** `{ "status": { "code": 200, "message": "OK" } }`
 
+### Add Address to Customer User
+
+Adds an address to a customer. Note: addressTitle must be unique.
+
+**Endpoint:** `/account/address` \
+**Method:** `POST` \
+**Authorization:** None \
+**Parameters:** id=123&address={"addressTitle": "home", "city": "istanbul", "province": "sarıyer", "street": "elm", "address": "dksdssd"}
+
+**Response:** `{ "status": { "code": 200, "message": "OK" }}`
+
+### Update Address of Customer User
+
+Updates adress of a customer with given addressTitle.
+
+**Endpoint:** `/account/address` \
+**Method:** `PATCH` \
+**Authorization:** None \
+**Parameters:** id=123&address={"addressTitle": "home", "city": "denizli", "province": "merkez", "street": "elm", "address": "dksdssd"}
+
+**Response:** `{ "status": { "code": 200, "message": "OK" }}`
+
+### Delete Address of Customer User
+
+Deletes address of a customer with given addressTitle.
+
+**Endpoint:** `/account/address` \
+**Method:** `DELETE` \
+**Authorization:** None \
+**Parameters:** id=123&address={"addressTitle": "home"}
+
+**Response:** `{ "status": { "code": 200, "message": "OK" }}`
+
 ### Add Comment
 
 Adds a comment to a product.
@@ -1200,7 +1233,16 @@ Update the status of the given order.
     }
 }
 ```
+### Change Password
 
+Changes password of a user.
+
+**Endpoint:** `/account-change-password` \
+**Method:** `POST` \
+**Authorization:** None \
+**Parameters:** userType=customer&id=5fe79b54500d4000191358c5&password=3244892
+
+**Response:** `{ "status": { "code": 200, "message": "OK" } }`
 
 ### Update Profile Info
 
