@@ -37,7 +37,7 @@ Adds a comment to a product.
 **Endpoint:** `/comment` \
 **Method:** `POST` \
 **Authorization:** None \
-**Parameters:** userId=123&productId=123&comment=asdadsdsadas
+**Parameters:** userId=123&productId=123&comment=asdadsdsadas&rating=4.23
 
 **Response:** `{ "status": { "code": 200, "message": "OK" }, "data": {"commentId": 324}}`
 
