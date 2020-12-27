@@ -1210,3 +1210,14 @@ Update the status of the given order.
 }
 ```
 
+
+### Update Profile Info
+
+Deletes a comment from a product.
+
+**Endpoint:** `/account` \
+**Method:** `POST` \
+**Authorization:** None \
+**Parameters:** userType=customer&email=jim.gmail@hotmail.com&id=5fe79b54500d4000191358c5&name=Jim&surname=Morrison&gender=male
+
+**Response:** `{ "status": { "code": 200, "message": "OK" } }`
