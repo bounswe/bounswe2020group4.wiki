@@ -460,9 +460,11 @@ Returns the detailed information of a product.
 **Endpoint:** `/products` \
 **Method:** `GET` \
 **Authorization:** None \
-**Parameters(Query):** id=10003
+**Parameters(Query):** id=5fe86281a17abd0012d601eb
 
-**Response:** `{
+**Response:** 
+```
+{
     "status": {
         "code": 200,
         "message": "OK"
@@ -470,97 +472,86 @@ Returns the detailed information of a product.
     "data": {
         "result": {
             "category": [
-                "Women Clothing",
-                "Shoes",
-                "Sneakers"
+                "Electronics",
+                "Phones"
             ],
             "productInfos": [
                 {
                     "attributes": [
                         {
-                            "name": "size",
-                            "value": "42"
+                            "name": "screenSize",
+                            "value": "5 Inch"
                         },
                         {
-                            "name": "color",
-                            "value": "Black"
+                            "name": "RAM",
+                            "value": "4 GB"
+                        },
+                        {
+                            "name": "diskSize",
+                            "value": "64 GB"
                         }
                     ],
-                    "stockValue": 63
+                    "stockValue": 42
                 },
                 {
                     "attributes": [
                         {
-                            "name": "size",
-                            "value": "43"
+                            "name": "screenSize",
+                            "value": "5 Inch"
                         },
                         {
-                            "name": "color",
-                            "value": "Black"
-                        }
-                    ],
-                    "stockValue": 7
-                },
-                {
-                    "attributes": [
-                        {
-                            "name": "size",
-                            "value": "44"
+                            "name": "RAM",
+                            "value": "4 GB"
                         },
                         {
-                            "name": "color",
-                            "value": "Black"
-                        }
-                    ],
-                    "stockValue": 7
-                },
-                {
-                    "attributes": [
-                        {
-                            "name": "size",
-                            "value": "45"
-                        },
-                        {
-                            "name": "color",
-                            "value": "Black"
+                            "name": "diskSize",
+                            "value": "128 GB"
                         }
                     ],
                     "stockValue": 45
                 }
             ],
-            "description": "Black and white women sneakers. Really comfortable and lightweight.",
-            "name": "Nike Black And White Women Sneakers",
-            "price": 200.65,
-            "originalPrice": 422.18,
-            "imageUrl": "https://elasticbeanstalk-us-east-2-334058266782.s3.amazonaws.com/images/16089146596750",
-            "rating": 4.159274745301784,
-            "materials": [
-                "Polyester",
-                "Cotton"
-            ],
-            "brand": "Nike",
-            "__v": 1,
-            "colors": [],
-            "sizes": [],
+            "description": "Uncover the Ultimate Design. Beauty Beyond the Visual",
+            "name": "Iphone 6",
+            "price": 5200,
+            "originalPrice": 5500,
+            "imageUrl": "https://elasticbeanstalk-us-east-2-334058266782.s3.amazonaws.com/images/160899074721211",
+            "rating": 4,
+            "brand": "Apple",
             "vendor": {
-                "name": "JohnsShop",
-                "rating": 3.7428743196153373
+                "name": "Pablos",
+                "rating": 2.43
             },
-            "id": "5fe7966b6f7ea00015845a9b",
-            "comments": [
+            "id": "5fe86281a17abd0012d601eb",
+            "comments": [],
+            "filterCriterias": [
                 {
-                    "id": "5fe869bed52907001b60fa30",
-                    "rating": 3.8,
-                    "text": "Very nice",
-                    "owner": {
-                        "email": "asdasdadsadsadadsdassadsads@hotmail.com"
-                    }
+                    "name": "screenSize",
+                    "displayName": "Screen Size",
+                    "possibleValues": [
+                        "5 Inch"
+                    ]
+                },
+                {
+                    "name": "RAM",
+                    "displayName": "RAM",
+                    "possibleValues": [
+                        "4 GB"
+                    ]
+                },
+                {
+                    "name": "diskSize",
+                    "displayName": "Disk Size",
+                    "possibleValues": [
+                        "64 GB",
+                        "128 GB"
+                    ]
                 }
             ]
         }
     }
-}`
-
+}
+```
 ### Like / Dislike
 
 Triggers the like or dislike event from a user to a product.
