@@ -462,7 +462,104 @@ Returns the detailed information of a product.
 **Authorization:** None \
 **Parameters(Query):** id=10003
 
-**Response:** `{ "status": { "code": 200, "message": "OK" }, "data": { "result": { "category": [ "Bebek", "Erkek Bebek", "Tulum" ], "sizes": null, "colors": [], "name": "Erkek Bebek Baskili Uyku Tulumu", "id": 10003, "imageUrl": "https://img-lcwaikiki.mncdn.com/mnresize/230/-/pim/productimages/20202/4457947/l_20202-0wg929z1-lsf_a.jpg", "rating": 0.53, "price": 89.99, "originalPrice": 89.99, "brand": "Watsons", "vendor": { "name": "Ahmet", "rating": 3.22 } } } }`
+**Response:** `{
+    "status": {
+        "code": 200,
+        "message": "OK"
+    },
+    "data": {
+        "result": {
+            "category": [
+                "Women Clothing",
+                "Shoes",
+                "Sneakers"
+            ],
+            "productInfos": [
+                {
+                    "attributes": [
+                        {
+                            "name": "size",
+                            "value": "42"
+                        },
+                        {
+                            "name": "color",
+                            "value": "Black"
+                        }
+                    ],
+                    "stockValue": 63
+                },
+                {
+                    "attributes": [
+                        {
+                            "name": "size",
+                            "value": "43"
+                        },
+                        {
+                            "name": "color",
+                            "value": "Black"
+                        }
+                    ],
+                    "stockValue": 7
+                },
+                {
+                    "attributes": [
+                        {
+                            "name": "size",
+                            "value": "44"
+                        },
+                        {
+                            "name": "color",
+                            "value": "Black"
+                        }
+                    ],
+                    "stockValue": 7
+                },
+                {
+                    "attributes": [
+                        {
+                            "name": "size",
+                            "value": "45"
+                        },
+                        {
+                            "name": "color",
+                            "value": "Black"
+                        }
+                    ],
+                    "stockValue": 45
+                }
+            ],
+            "description": "Black and white women sneakers. Really comfortable and lightweight.",
+            "name": "Nike Black And White Women Sneakers",
+            "price": 200.65,
+            "originalPrice": 422.18,
+            "imageUrl": "https://elasticbeanstalk-us-east-2-334058266782.s3.amazonaws.com/images/16089146596750",
+            "rating": 4.159274745301784,
+            "materials": [
+                "Polyester",
+                "Cotton"
+            ],
+            "brand": "Nike",
+            "__v": 1,
+            "colors": [],
+            "sizes": [],
+            "vendor": {
+                "name": "JohnsShop",
+                "rating": 3.7428743196153373
+            },
+            "id": "5fe7966b6f7ea00015845a9b",
+            "comments": [
+                {
+                    "id": "5fe869bed52907001b60fa30",
+                    "rating": 3.8,
+                    "text": "Very nice",
+                    "owner": {
+                        "email": "asdasdadsadsadadsdassadsads@hotmail.com"
+                    }
+                }
+            ]
+        }
+    }
+}`
 
 ### Like / Dislike
 
