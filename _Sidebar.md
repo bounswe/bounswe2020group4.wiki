@@ -43,6 +43,8 @@
 
 ### :scroll: Milestone Reports
 * [Milestone Report 1 - 29/11/2020](https://github.com/bounswe/bounswe2020group4/blob/master/CMPE451%20-%20Milestone%20Report%201.pdf)
+* [Milestone Report 2 - 05/01/2021](https://github.com/bounswe/bounswe2020group4/blob/master/Milestone%20Report-2.pdf)
+
 ***
 ### :microscope: Research
 * [Favourite GitHub Repos](https://github.com/bounswe/bounswe2020group4/wiki/Favourite-GitHub-Repos)
