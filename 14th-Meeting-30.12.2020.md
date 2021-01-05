@@ -48,8 +48,8 @@
 |0|Çağrı Çiftçi|Taking meeting notes.|30.12.2020 Wednesday@23.59|30.12.2020 Wednesday@22.45|
 |1|Mehmet Erdinç Oğuz|Table of content.|05.01.2021 Tuesday@17.00||
 |2|Eylül Yalçınkaya |Executive Summary: Summary of project status and any changes that are planned for moving forward.|04.01.2021 Monday@17.00|04.01.2020 Monday @12:00|
-|3|Burak Çuhadar, Mehmet Erdinç Oğuz, Emre Girgin |List and status of deliverables|04.01.2021 Monday@17.00||
-|4|Burak Çuhadar, Mehmet Erdinç Oğuz, Emre Girgin|Evaluation of the status of deliverables and their impact on the plan|04.01.2021 Monday@17.00||
+|3|Burak Çuhadar, Mehmet Erdinç Oğuz, Emre Girgin |List and status of deliverables|04.01.2021 Monday@17.00|Burak Çuhadar: 05.01.2021 Tuesday@10.36|
+|4|Burak Çuhadar, Mehmet Erdinç Oğuz, Emre Girgin|Evaluation of the status of deliverables and their impact on the plan|04.01.2021 Monday@17.00|Burak Çuhadar: 05.01.2021 Tuesday@10.36|
 |5|Everyone|A summary of coding work done by each team member (in tabular format)|04.01.2021 Monday@17.00||
 |6|Muhammed Olcayto Türker, Mehmet Erdinç Oğuz, Koray Çetin, Veli Can Ünal|Each team member should explain the unit tests committed by him/her by referring to the commit SHA (in a separate subsection for each member under the Unit Tests Section).|04.01.2021 Monday@17.00|04.01.2021 Monday|
 |7|Meriç Üngör, Koray Çetin |A detailed explanation of the challenges you met during the deployment, dockerizing, and CI/CD processes.|04.01.2021 Monday@17.00||
