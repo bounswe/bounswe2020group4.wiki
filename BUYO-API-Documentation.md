@@ -1246,7 +1246,7 @@ Changes password of a user.
 
 ### Update Profile Info
 
-Deletes a comment from a product.
+Updates information of a user.
 
 **Endpoint:** `/account` \
 **Method:** `POST` \
