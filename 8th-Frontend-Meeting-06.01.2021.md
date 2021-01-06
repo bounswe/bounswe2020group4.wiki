@@ -19,5 +19,6 @@
 - Vendor orders - Berke
 - Messaging for vendor and customer - Burak
 - Report Comment, Product - Burak
+- Handle bug reports before customer milestone 2 - Everyone
 
 *All deadlines for action items are 12.01.2021 15:00*
