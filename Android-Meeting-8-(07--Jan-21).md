@@ -37,3 +37,9 @@
   3. Sign in with google -> Berkay
   4. Login sharedpref for vendor -> Alperen
 
+- For The Next Week
+  1. Email verification
+  2. Notification
+
+
+
