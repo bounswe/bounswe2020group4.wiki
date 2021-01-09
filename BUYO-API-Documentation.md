@@ -513,7 +513,7 @@ Returns the detailed information of a product.
                     "attributes": [
                         {
                             "name": "screenSize",
-                            "value": "5 Inch"
+                            "value": "5.5 Inch"
                         },
                         {
                             "name": "RAM",
@@ -524,13 +524,13 @@ Returns the detailed information of a product.
                             "value": "64 GB"
                         }
                     ],
-                    "stockValue": 42
+                    "stockValue": 21
                 },
                 {
                     "attributes": [
                         {
                             "name": "screenSize",
-                            "value": "5 Inch"
+                            "value": "5.5 Inch"
                         },
                         {
                             "name": "RAM",
@@ -541,28 +541,38 @@ Returns the detailed information of a product.
                             "value": "128 GB"
                         }
                     ],
-                    "stockValue": 45
+                    "stockValue": 18
                 }
             ],
             "description": "Uncover the Ultimate Design. Beauty Beyond the Visual",
-            "name": "Iphone 6",
-            "price": 5200,
-            "originalPrice": 5500,
-            "imageUrl": "https://elasticbeanstalk-us-east-2-334058266782.s3.amazonaws.com/images/160899074721211",
+            "name": "Samsung S8",
+            "price": 2800,
+            "originalPrice": 3000,
+            "imageUrl": "https://elasticbeanstalk-us-east-2-334058266782.s3.amazonaws.com/images/16089907472046",
             "rating": 4,
-            "brand": "Apple",
+            "brand": "Samsung",
             "vendor": {
                 "name": "Pablos",
                 "rating": 2.43
             },
-            "id": "5fe86281a17abd0012d601eb",
-            "comments": [],
+            "id": "5ff37169542dbb0012339131",
+            "comments": [
+                {
+                    "id": "5fe8af602e7b430019d8004c",
+                    "rating": 4.23,
+                    "text": "niceee",
+                    "owner": {
+                        "username": "Koray Cetin",
+                        "email": "koray@gmail.com"
+                    }
+                }
+            ],
             "filterCriterias": [
                 {
                     "name": "screenSize",
                     "displayName": "Screen Size",
                     "possibleValues": [
-                        "5 Inch"
+                        "5.5 Inch"
                     ]
                 },
                 {
