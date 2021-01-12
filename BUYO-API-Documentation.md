@@ -1264,3 +1264,28 @@ Updates information of a user.
 **Parameters:** userType=customer&email=jim.gmail@hotmail.com&id=5fe79b54500d4000191358c5&name=Jim&surname=Morrison&gender=male&phoneNumber=3244892
 
 **Response:** `{ "status": { "code": 200, "message": "OK" } }`
+
+## Socket Messaging
+
+### Server URL
+http://3.138.113.101:5003/
+
+Server gets user id with this event.
+
+**Event name:** `discover` \
+**Parameters:** (payload, responseFn)
+
+Payload: `{ "userType": "customer" | "vendor" | "admin", "id": "5ff37169542dbb00123390fd" }`
+Response function: function (response) { // handle response}
+
+**Response:** `{ "status": { "code": 200, "message": "OK" } }`
+
+Send message
+
+**Event name:** `message` \
+**Parameters:** (payload, responseFn)
+
+Payload: `{ "userType": "customer" | "vendor" | "admin", "id": "5ff37169542dbb00123390fd", "withType": "customer" | "vendor" | "admin", "withId": "5ff37169542dbb00123390fd", "message": "Some message" }`
+Response function: function (response) { // handle response}
+
+**Response:** `{ "status": { "code": 200, "message": "OK" } }`
