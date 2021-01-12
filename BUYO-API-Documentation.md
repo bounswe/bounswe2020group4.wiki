@@ -1276,6 +1276,7 @@ Server gets user id with this event.
 **Parameters:** (payload, responseFn)
 
 Payload: `{ "userType": "customer" | "vendor" | "admin", "id": "5ff37169542dbb00123390fd" }`
+
 Response function: function (response) { // handle response}
 
 **Response:** `{ "status": { "code": 200, "message": "OK" } }`
@@ -1286,6 +1287,7 @@ Send message
 **Parameters:** (payload, responseFn)
 
 Payload: `{ "userType": "customer" | "vendor" | "admin", "id": "5ff37169542dbb00123390fd", "withType": "customer" | "vendor" | "admin", "withId": "5ff37169542dbb00123390fd", "message": "Some message" }`
+
 Response function: function (response) { // handle response}
 
 **Response:** `{ "status": { "code": 200, "message": "OK" } }`
