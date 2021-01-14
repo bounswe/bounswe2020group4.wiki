@@ -21,4 +21,4 @@
 - Add a banned alert to sign in page for banned users which tells them to check out their mail for the cause. - Eylul
 
 
-*All deadlines for action items are 12.01.2021 15:00*
+*All deadlines for action items are 19.01.2021 15:00*
