@@ -5,20 +5,20 @@ Welcome to our wiki page! We are Group 4 of CMPE352/451. We will be documenting 
 
 ### :bulb: Backend Team (w/NodeJS)
 - [Mehmet Erdinç Oğuz](Mehmet-Erdin%C3%A7-O%C4%9Fuz)
-- Veli Can Ünal
-- Koray Çetin
-- M. Olcayto Türker
+- [Veli Can Ünal](Veli-Can-Ünal)
+- [Koray Çetin](Koray-Cetin)
+- [M. Olcayto Türker](M.Olcayto-Türker)
 
 ### 📊 Frontend Team (w/React)
-- Meriç Üngör
-- Berke Can Gürer
-- Eylül Yalçınkaya
-- [Burak Çuhadar](https://github.com/bounswe/bounswe2020group4/wiki/Burak-%C3%87uhadar)
+- [Meriç Üngör](Meriç-Üngör)
+- [Berke Can Gürer](Berke-Can-Gürer)
+- [Eylül Yalçınkaya](Eylül-Yalçınkaya)
+- [Burak Çuhadar](Burak-%C3%87uhadar)
 
 
 ### 📱 Android Team (w/Kotlin)
-- Çağrı Çiftçi
-- Berkay Alkan
-- Alperen Bağ
-- Emre Girgin
+- [Çağrı Çiftçi](Çağrı-Çiftçi)
+- [Berkay Alkan](Berkay-Alkan)
+- [Alperen Bağ](Alperen-Bağ)
+- [Emre Girgin](Emre-Girgin)
 
