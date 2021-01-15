@@ -18,7 +18,7 @@
 - Notification - Burak
 - Password Encryption - Burak
 - Vendor Profile Information - Berke
-- Add a banned alert to sign in page for banned users which tells them to check out their mail for the cause. - Eylul
+- Add a banned alert to sign in page for banned users which tells them to check out their mail for the cause. - Berke
 
 
 *All deadlines for action items are 19.01.2021 15:00*
