@@ -13,7 +13,7 @@ Welcome to our wiki page! We are Group 4 of CMPE352/451. We will be documenting 
 - Meriç Üngör
 - Berke Can Gürer
 - Eylül Yalçınkaya
-- Burak Çuhadar
+- [Burak Çuhadar] (https://github.com/bounswe/bounswe2020group4/wiki/Burak-%C3%87uhadar)
 
 
 ### 📱 Android Team (w/Kotlin)
