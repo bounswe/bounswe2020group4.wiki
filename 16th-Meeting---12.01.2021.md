@@ -62,27 +62,29 @@ List of
 - Product Model
 
 ### Get Messages: GET /messages?userId=123912u312&withId=129382u1312
-```json
-Status: {
-Message: Success
-Code: 200
-}, 
-Data: {
-Messages: [
-			{
-				sender: “Koray”,
-				receiver: “Olcay”,
-				message: “asdasdsada”,
-				Date: Date()
-},
+```js
 {
-				sender: “Olcay”,
-				receiver: “Koray”,
-				message: “sdfasdfdsfds”,
-				Date: Date()
+  status: {
+    message: "Success",
+    code: 200,
+  },
+  data: {
+    messages: [
+      {
+        sender: "Koray",
+        receiver: "Olcay",
+        message: "Test message",
+        Date: Date(),
+      },
+      {
+        sender: "Olcay",
+        receiver: "Koray",
+        message: "Test message",
+        Date: Date(),
+      },
+    ],
+  },
 }
-]
-	}
 ```
 
 ### Get orders response: 
