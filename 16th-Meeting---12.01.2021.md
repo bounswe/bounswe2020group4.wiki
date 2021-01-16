@@ -98,10 +98,10 @@ List of
 - status: not verified, verified, banned field to login
 
 ### Checkout response if user is not verified:
-```json
+```js
 {
-code: 500
-messafe: USER_NOT_VERIFIED
+code: 500,
+message: "USER_NOT_VERIFIED"
 }	
 ```
 
@@ -109,7 +109,7 @@ messafe: USER_NOT_VERIFIED
 Request body form-data:
   photoName(unused): file object
 Response:
-```json
+```js
 {
   status: { code: 200, message: "Success" },
   data: {
