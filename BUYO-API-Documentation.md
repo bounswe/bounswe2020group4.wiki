@@ -1265,6 +1265,101 @@ Updates information of a user.
 
 **Response:** `{ "status": { "code": 200, "message": "OK" } }`
 
+### Get Last Messages
+
+**Endpoint:** `/messages/last` \
+**Method:** `GET` \
+**Authorization:** None \
+**Parameters:** userType=customer&id=5fff448a04ba0e00144ec688
+
+**Response:** `{
+    "status": {
+        "code": 200,
+        "message": "OK"
+    },
+    "data": {
+        "lastMessages": [
+            {
+                "user": {
+                    "name": "Koray",
+                    "userType": "customer",
+                    "id": "5fff449804ba0e00144ec689"
+                },
+                "lastMessage": "Test message",
+                "date": "2021-01-13T19:18:00.345Z"
+            }
+        ]
+    }
+}`
+
+### Get Messages
+
+**Endpoint:** `/messages` \
+**Method:** `GET` \
+**Authorization:** None \
+**Parameters:** id=5fff448a04ba0e00144ec688&userType=customer&withId=5fff449804ba0e00144ec689&withType=customer
+
+**Response:** `{
+    "status": {
+        "code": 200,
+        "message": "OK"
+    },
+    "data": {
+        "messages": [
+            {
+                "message": "Test message",
+                "date": "2021-01-13T19:18:00.345Z",
+                "id": "5fff4768773c3e001488eb75",
+                "user": {
+                    "id": "5fff448a04ba0e00144ec688",
+                    "name": "Koray",
+                    "userType": "customer"
+                }
+            },
+            {
+                "message": "Test message",
+                "date": "2021-01-13T19:17:28.002Z",
+                "id": "5fff4748773c3e001488eb74",
+                "user": {
+                    "id": "5fff449804ba0e00144ec689",
+                    "name": "Olcay",
+                    "userType": "customer"
+                }
+            },
+            {
+                "message": "Test message",
+                "date": "2021-01-13T19:16:31.660Z",
+                "id": "5fff470fd3e781001467add6",
+                "user": {
+                    "id": "5fff449804ba0e00144ec689",
+                    "name": "Olcay",
+                    "userType": "customer"
+                }
+            },
+            {
+                "message": "Test message",
+                "date": "2021-01-13T19:15:13.527Z",
+                "id": "5fff46c1ac554e0013ce59e6",
+                "user": {
+                    "id": "5fff449804ba0e00144ec689",
+                    "name": "Koray",
+                    "userType": "customer"
+                }
+            },
+            {
+                "message": "Test message",
+                "date": "2021-01-13T19:14:07.595Z",
+                "id": "5fff467fa0a8ce00141ec450",
+                "user": {
+                    "id": "5fff449804ba0e00144ec689",
+                    "name": "Koray",
+                    "userType": "customer"
+                }
+            }
+        ]
+    }
+}`
+
 ## Socket Messaging
 
 ### Server URL
