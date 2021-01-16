@@ -1272,8 +1272,9 @@ Updates information of a user.
 **Authorization:** None \
 **Parameters:** userType=customer&id=5fff448a04ba0e00144ec688
 
-**Response:** ```
-json{
+**Response:** 
+```json
+{
     "status": {
         "code": 200,
         "message": "OK"
@@ -1301,7 +1302,8 @@ json{
 **Authorization:** None \
 **Parameters:** id=5fff448a04ba0e00144ec688&userType=customer&withId=5fff449804ba0e00144ec689&withType=customer
 
-**Response:** ```json
+**Response:** 
+```json
 {
     "status": {
         "code": 200,
