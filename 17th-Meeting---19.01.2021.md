@@ -45,8 +45,9 @@
 - See complaint as admin (product, comment)
 - Delete product
 
-- To do: Update the API page on the wiki
-- To do: New endpoint? Updating(& canceling) products (not orders).
+## Other Backend Tasks
+- Endpoint for: Updating/canceling products (individual products, not orders)
+- Updating the API page on wiki
 
 ## Mongoose Problem
 - Mongoose has a bug that prevents nested objects to be updated.
