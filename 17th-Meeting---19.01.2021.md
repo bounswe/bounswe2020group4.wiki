@@ -7,13 +7,13 @@
 - [x] Berkay Alkan
 - [x] Berke Can Gürer
 - [x] Burak Çuhadar
-- [] Çağrı Çiftçi
+- [ ] Çağrı Çiftçi
 - [x] Emre Girgin
 - [x] Eylül Yalçınkaya
 - [x] Koray Çetin
-- [] Mehmet Erdinç Oğuz
+- [ ] Mehmet Erdinç Oğuz
 - [x] Meriç Üngör
-- [] Muhammed Olcayto Türker
+- [ ] Muhammed Olcayto Türker
 - [x] Veli Can Ünal
 
 ## Agenda
