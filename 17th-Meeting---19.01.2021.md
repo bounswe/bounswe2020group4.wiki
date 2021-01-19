@@ -83,10 +83,10 @@
 - Standardize with Activity Stream (W3C Standard) (see below for details)
 - Other relevant requirements:
 
-- Customers shall be able to choose notified if the price of a wishlisted product changes.
-- Customers shall be able to choose notified if a product that is out of stock is available again.
-- Customers shall be notified when the order is delivered.
-- Vendors shall be notified if an order is canceled.
+-- Customers shall be able to choose notified if the price of a wishlisted product changes.
+-- Customers shall be able to choose notified if a product that is out of stock is available again.
+-- Customers shall be notified when the order is delivered.
+-- Vendors shall be notified if an order is canceled.
 
 ## Activity Stream Resources
 - [Medium Article](https://medium.com/@jasnell/activity-streams-2-0-70881f866935)
@@ -128,3 +128,6 @@
   ]
 }
 ```
+
+## Next Scenario Meeting
+- Sunday
