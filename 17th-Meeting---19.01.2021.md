@@ -60,7 +60,7 @@
 - Backend is already testing.
 - Frontend (Web & Android) should look into testing tools (if time permits).
 
-## Ongoing
+## Tasks (Ongoing)
 - Admin - ban, remove
 - Remaining vendor features (see 15th meeting for more details)
 - Email verification
@@ -72,7 +72,7 @@
 - Messaging
 - Notifications (see below)
 
-## Looking into / Still on the docket
+## Tasks (Looking into / Still on the docket)
 - Semantic Search (backend)
 - Recommendations (backend) (if time permits)
 
