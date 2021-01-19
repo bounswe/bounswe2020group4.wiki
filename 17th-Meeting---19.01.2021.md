@@ -18,9 +18,8 @@
 
 ## Agenda
 - Preparing for the final milestone & presentation
-- Going over backend tasks in-progress
+- Going over all tasks (ongoing, to-be-implemented, etc.)
 - Talking about a mongoose problem (see below)
-- Going over products structure to see what can/can't be updated
 - General communication about frontend-backend integration
 - Activity Streams!
 
