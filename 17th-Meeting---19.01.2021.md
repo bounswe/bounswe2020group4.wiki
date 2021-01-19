@@ -89,11 +89,12 @@
 - Vendors shall be notified if an order is canceled.
 
 ## Activity Stream Resources
-- [Medium Article](https://medium.com/@jasnell/activity-streams-2-0-70881f866935))
+- [Medium Article](https://medium.com/@jasnell/activity-streams-2-0-70881f866935)
 - [Activity Vocabulary](https://www.w3.org/TR/2017/REC-activitystreams-vocabulary-20170523/)
 - [ACtivityStreams 2.0 Terms](https://www.w3.org/ns/activitystreams)
 
-## Activity Streams (Format / Usage)
+## Our Activity Streams Protocol (Format / Usage)
+```
 {
   "@context": "https://www.w3.org/ns/activitystreams",
   "summary": "BUYO Notifications",
@@ -126,3 +127,4 @@
     }
   ]
 }
+```
