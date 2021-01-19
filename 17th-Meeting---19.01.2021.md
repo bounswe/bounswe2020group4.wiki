@@ -63,7 +63,7 @@
 
 ## Tasks (Ongoing)
 - Admin - ban, remove
-- Remaining vendor features (see 15th meeting for more details)
+- Remaining vendor features (see [15th meeting](15th-Meeting---05.01.2021) for more details)
 - Email verification
 - Google sign-in
 - Password encryption
