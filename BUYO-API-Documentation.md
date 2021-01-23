@@ -1608,8 +1608,9 @@ http://3.138.113.101:8080/
 **Endpoint:** `/file` \
 **Method:** `POST` \
 **Authorization:** None \
-**Parameters:** 600bdf7f496a03001ce0e071
-**Request body form-data:** photoName(unused): file object
+**Request body form-data:** 
+
+photoName(unused): file object
 Response:
 ```js
 {
