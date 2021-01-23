@@ -1392,3 +1392,104 @@ Payload: `{ "userType": "customer" | "vendor" | "admin", "id": "5ff37169542dbb00
 Response function: function (response) { // handle response}
 
 **Response:** `{ "status": { "code": 200, "message": "OK" } }`
+
+
+
+
+
+## Vendor : Get Products
+
+http://3.138.113.101:5003/
+
+**Endpoint:** `/vendor/products` \
+**Method:** `GET` \
+**Authorization:** None \
+**Parameters:** 600bdf7f496a03001ce0e071
+**Body:**  {"categories": ["Earphone"]}  (You can filter by using other attributes as well)
+** Example request: http://3.138.113.101:5003/vendor/products/600bdf7f496a03001ce0e071. (This id might not exist in deployed one.)
+
+```
+{
+    "status": {
+        "code": 200,
+        "message": "OK"
+    },
+    "data": {
+        "result": {
+            "productList": [
+                {
+                    "category": [
+                        "Electronics",
+                        "Earphone"
+                    ],
+                    "sizes": [],
+                    "colors": [],
+                    "description": "Poweful sound & unique enjoyment!",
+                    "name": "Sony Earphone XS-II",
+                    "price": 400,
+                    "originalPrice": 600,
+                    "imageUrl": "https://elasticbeanstalk-us-east-2-334058266782.s3.amazonaws.com/images/160899074722117",
+                    "rating": 4.3,
+                    "brand": "Sony",
+                    "productInfos": [
+                        {
+                            "attributes": [
+                                {
+                                    "name": "noiseCancelling",
+                                    "value": "No"
+                                }
+                            ],
+                            "stockValue": 38
+                        }
+                    ],
+                    "vendor": {
+                        "name": "Pablos",
+                        "rating": 2.43
+                    },
+                    "id": "600bdf7f496a03001ce0e0b0"
+                },
+                {
+                    "category": [
+                        "Electronics",
+                        "Earphone"
+                    ],
+                    "sizes": [],
+                    "colors": [],
+                    "description": "Poweful sound & unique enjoyment!",
+                    "name": "Philips Earphone P-I",
+                    "price": 400,
+                    "originalPrice": 400,
+                    "imageUrl": "https://elasticbeanstalk-us-east-2-334058266782.s3.amazonaws.com/images/160899074722318",
+                    "rating": 4.1,
+                    "brand": "Philips",
+                    "productInfos": [
+                        {
+                            "attributes": [
+                                {
+                                    "name": "noiseCancelling",
+                                    "value": "No"
+                                }
+                            ],
+                            "stockValue": 31
+                        }
+                    ],
+                    "vendor": {
+                        "name": "Pablos",
+                        "rating": 2.43
+                    },
+                    "id": "600bdf7f496a03001ce0e0b1"
+                }
+            ],
+            "filterCriterias": [
+                {
+                    "name": "noiseCancelling",
+                    "displayName": "Noise Cancelling",
+                    "possibleValues": [
+                        "No"
+                    ]
+                }
+            ]
+        }
+    }
+}
+```
