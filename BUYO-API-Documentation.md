@@ -1601,3 +1601,16 @@ http://3.138.113.101:5003/
     }
 }
 ```
+
+### Upload photo:
+Request body form-data:
+  photoName(unused): file object
+Response:
+```js
+{
+  status: { code: 200, message: "Success" },
+  data: {
+    urls: ["https: //19283u9128ejjasidklasmdsa.com/tr"],
+  },
+}
+```
