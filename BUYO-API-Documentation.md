@@ -1647,6 +1647,7 @@ http://3.138.113.101:8080/
 **Request Params:**
 
 userId: String,
+
 type: alsoPurchased | alsoLiked
 
 Response:
