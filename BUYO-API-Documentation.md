@@ -1619,6 +1619,108 @@ http://3.138.113.101:5003/
 }
 ```
 
+
+## Vendor : Add Products
+
+http://3.138.113.101:5003/
+
+**Endpoint:** `/vendor/products` \
+**Method:** `POST` \
+**Authorization:** None \
+**Parameters:** 600bdf7f496a03001ce0e071   (vendorId)
+**Body:**  It should be product list
+``` 
+ [{
+            "category": [
+                "Electronics",
+                "Computers"
+            ],
+            "description": "Engineered for long-lasting performance. Comfortable confidence.",
+            "name": "Macbook Pro",
+            "price": 6000,
+            "originalPrice": 6200,
+            "imageUrl": "",
+            "rating": 4.8,
+            "brand": "Macbook",
+            "productInfos": [
+                {
+                    "attributes": [
+                        {
+                            "name": "screenSize",
+                            "value": "13 Inch"
+                        },
+                        {
+                            "name": "RAM",
+                            "value": "8 GB"
+                        },
+                        {
+                            "name": "diskSize",
+                            "value": "256 GB"
+                        }
+                    ],
+                    "stockValue": 53
+                },
+                {
+                    "attributes": [
+                        {
+                            "name": "screenSize",
+                            "value": "13 Inch"
+                        },
+                        {
+                            "name": "RAM",
+                            "value": "8 GB"
+                        },
+                        {
+                            "name": "diskSize",
+                            "value": "512 GB"
+                        }
+                    ],
+                    "stockValue": 29
+                },
+                {
+                    "attributes": [
+                        {
+                            "name": "screenSize",
+                            "value": "13 Inch"
+                        },
+                        {
+                            "name": "RAM",
+                            "value": "16 GB"
+                        },
+                        {
+                            "name": "diskSize",
+                            "value": "256 GB"
+                        }
+                    ],
+                    "stockValue": 92
+                },
+                {
+                    "attributes": [
+                        {
+                            "name": "screenSize",
+                            "value": "13 Inch"
+                        },
+                        {
+                            "name": "RAM",
+                            "value": "16 GB"
+                        },
+                        {
+                            "name": "diskSize",
+                            "value": "512 GB"
+                        }
+                    ],
+                    "stockValue": 46
+                }
+            ],
+            "vendorId": "600bdf7f496a03001ce0e06e"
+        }]
+```
+  (You can change other first nested attributes as  well)
+** Example request: http://3.138.113.101:5003/vendor/products/600bdf7f496a03001ce0e071  (This id might not exist in deployed one.)
+```
+{"idList" :["1","2"]  (Ids of added products) 
+```
+
 ### Upload photo:
 http://3.138.113.101:8080/
 
