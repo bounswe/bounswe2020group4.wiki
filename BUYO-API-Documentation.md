@@ -2504,3 +2504,41 @@ Response:
 ```
 
 
+
+### Admin : Get Comment Reports
+
+**Endpoint:** `/admin/report/comment` \
+**Method:** `GET` \
+**Authorization:** None \
+**Parameters:** No Parameter \
+** Example Request ** :  http://3.138.113.101:8080/admin/report/comment
+
+```
+{"status" : "banned"}  
+```
+
+**Response:**
+```
+{
+    "status": {
+        "code": 200,
+        "message": "OK"
+    },
+    "data": {
+        "productReport": [
+            {
+                "message": "\"This is  abusive comment \"",
+                "commentDetails": {
+                    "userId": "600dasf3fe34t3tf01911ea0d"
+                    "productId": "600de877ce666a001911ea25"
+                    "vendorId": "600de877ce666a001911ea0d"
+                    "rating": 4.23
+                    "text": "I hate kids."
+                }
+            }
+        ]
+    }
+}
+```
+
+
