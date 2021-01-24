@@ -2327,6 +2327,11 @@ Response:
 **Response:**
 ```json
 {
+    "status": {
+        "code": 200,
+        "message": "OK"
+    },
+    "data": {
   "@context": "https://www.w3.org/ns/activitystreams",
   "summary": "BUYO Notifications",
   "type": "Collection",
@@ -2357,5 +2362,6 @@ Response:
       "target": "<order_id>",
     }
   ]
+}
 }
 ```
