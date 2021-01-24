@@ -2453,3 +2453,54 @@ Response:
 }
 ```
 
+
+
+### Admin : Get Comment Reports
+
+**Endpoint:** `/admin/report/product` \
+**Method:** `GET` \
+**Authorization:** None \
+**Parameters:** No Parameter \
+** Example Request ** :  http://3.138.113.101:8080/admin/report/product
+
+```
+{"status" : "banned"}  
+```
+
+**Response:**
+```
+{
+    "status": {
+        "code": 200,
+        "message": "OK"
+    },
+    "data": {
+        "productReport": [
+            {
+                "message": "\"This is an old product. Do better job!\"",
+                "productDetails": {
+                    "category": [
+                        "Women Clothing",
+                        "Shoes",
+                        "Sneakers"
+                    ],
+                    "sizes": [],
+                    "colors": [],
+                    "_id": "600de877ce666a001911ea25",
+                    "description": "Women adidas shoes. It's most classic sneakers of adidas and proved itself since 2001.",
+                    "name": "Women Adidas Black and White Sneakers",
+                    "price": 253.99,
+                    "originalPrice": 353.99,
+                    "imageUrl": "https://elasticbeanstalk-us-east-2-334058266782.s3.amazonaws.com/images/160891465972020",
+                    "rating": 4.92,
+                    "brand": "Adidas",
+                    "productInfos": "[{\"attributes\":[{\"name\":\"size\",\"value\":\"38\"},{\"name\":\"color\",\"value\":\"Black\"}],\"stockValue\":13},{\"attributes\":[{\"name\":\"size\",\"value\":\"39\"},{\"name\":\"color\",\"value\":\"Black\"}],\"stockValue\":38},{\"attributes\":[{\"name\":\"size\",\"value\":\"40\"},{\"name\":\"color\",\"value\":\"Black\"}],\"stockValue\":63}]",
+                    "vendorId": "600de877ce666a001911ea0d"
+                }
+            }
+        ]
+    }
+}
+```
+
+
