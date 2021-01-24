@@ -1520,7 +1520,7 @@ http://3.138.113.101:5003/
 **Authorization:** None \
 **Parameters:** 600bdf7f496a03001ce0e071
 **Body:**  {"name": "Iphone 12"}  (You can change other first nested attributes as  well)
-** Example request: http://3.138.113.101:5003/vendor/products/600bdf7f496a03001ce0e071. (This id might not exist in deployed one.)
+** Example request: http://3.138.113.101:5003/vendor/products/600bdf7f496a03001ce0e071. (This vendor id might not exist in deployed one.)
 ```
 {
     "status": {
@@ -1628,7 +1628,7 @@ http://3.138.113.101:5003/
 **Method:** `POST` \
 **Authorization:** None \
 **Parameters:** 600bdf7f496a03001ce0e071   (vendorId)
-**Body:**  It should be product list
+**Body:**  It should be product list. You should add this exact product array to the body.
 ``` 
  [{
             "category": [
@@ -1716,10 +1716,47 @@ http://3.138.113.101:5003/
         }]
 ```
   (You can change other first nested attributes as  well)
-** Example request: http://3.138.113.101:5003/vendor/products/600bdf7f496a03001ce0e071  (This id might not exist in deployed one.)
+** Example request: http://3.138.113.101:5003/vendor/products/600bdf7f496a03001ce0e071  (This vendor id might not exist in deployed one.)
+** Response:
 ```
 {"idList" :["1","2"]  (Ids of added products) 
 ```
+
+
+## Vendor : Add Products
+
+http://3.138.113.101:5003/
+
+**Endpoint:** `/vendor/product` \
+**Method:** `DELETE` \
+**Authorization:** None \
+**Parameters:** 600bdf7f496a03001ce0e071   (vendorId)
+**Body:**  It should be product list. You should add this exact product array to the body.
+``` 
+ {
+            "productId": "t3f243434g3"
+}
+```
+  (You can change other first nested attributes as  well)
+** Example request: http://3.138.113.101:5003/vendor/product/600bdf7f496a03001ce0e071  (This vendor id might not exist in deployed one.)
+```
+{
+    "status": {
+        "code": 200,
+        "message": "The product is deleted successfully"
+    }
+}
+```
+
+```
+{
+    "status": {
+        "code": 400,
+        "message": "Please check your product information. It has never existed or been already deleted"
+    }
+}
+```
+
 
 ### Upload photo:
 http://3.138.113.101:8080/
