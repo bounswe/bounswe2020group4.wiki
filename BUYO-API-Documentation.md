@@ -1618,6 +1618,44 @@ http://3.138.113.101:5003/
 **Parameters:** 600bdf7f496a03001ce0e071
 **Body:**  {"name": "Iphone 12"}  (You can change other first nested attributes as  well)
 ** Example request: http://3.138.113.101:5003/vendor/products/600bdf7f496a03001ce0e071. (This product id might not exist in deployed one.)
+**Body Parameter1:**
+
+```
+{
+                            "attributes": [
+                                {
+                                    "name": "size",
+                                    "value": "42"
+                                },
+                                {
+                                    "name": "color",
+                                    "value": "Black"
+                                }
+                            ],
+                            "stockValue": 1000000
+                        }
+```
+
+
+**Body Parameter2 - AS an alternative:**
+
+```
+{
+                            "name": "Buyo Best Product"
+                        }
+```
+
+**Body Parameter3 - As an alternative:**
+
+```
+{
+                            "price": 99999
+                        }
+```
+
+
+**Response:**
+
 ```
 {
     "status": {
