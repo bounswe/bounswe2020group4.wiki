@@ -1617,7 +1617,7 @@ http://3.138.113.101:5003/
 **Authorization:** None \
 **Parameters:** 600bdf7f496a03001ce0e071
 **Body:**  {"name": "Iphone 12"}  (You can change other first nested attributes as  well)
-** Example request: http://3.138.113.101:5003/vendor/products/600bdf7f496a03001ce0e071. (This vendor id might not exist in deployed one.)
+** Example request: http://3.138.113.101:5003/vendor/products/600bdf7f496a03001ce0e071. (This product id might not exist in deployed one.)
 ```
 {
     "status": {
