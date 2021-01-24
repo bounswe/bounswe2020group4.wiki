@@ -69,6 +69,7 @@ Gets user email and send an email to that user for changing his/her password.
 **Method:** `POST` \
 **Authorization:** None \
 **Parameters:** email=molcaytoturker@gmail.com
+
 **Response:** `{ "status": { "code": 200, "message": "OK"}}`
 
 ### Add Address to Customer User
