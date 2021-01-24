@@ -2305,3 +2305,46 @@ Response:
     }
 }
 ```
+
+### Get Notifications
+
+**Endpoint:** `/notifications` \
+**Method:** `GET` \
+**Authorization:** None \
+**Parameters:** userType=customer&id=5fe79b54500d4000191358c5
+
+**Response:**
+```json
+{
+  "@context": "https://www.w3.org/ns/activitystreams",
+  "summary": "BUYO Notifications",
+  "type": "Collection",
+  "totalItems": 2,
+  "items": [
+    {
+      "type": "Update",
+      "name": "Discount",
+      "startTime": "2014-12-31T23:00:00-08:00",
+      "summary": "<vendor>'s <productName> price dropped from <originalPrice> to <price>",
+      "actor": {
+    		"type": "Organization",
+                "name": <vendor_name>,
+    		"id": "<vendor_id>"
+  		},
+      "target": "<product_id>",
+    },
+    {
+      "type": "Update",
+      "name": "Cancel Order",
+      "startTime": "2014-12-31T23:00:00-08:00",
+      "summary": "Your order <order_id> is cancelled by the customer!",
+      "actor": {
+    		"type": "Person",
+                "name": <customer_email>,
+    		"id": "<customer_id>"
+  		},
+      "target": "<order_id>",
+    }
+  ]
+}
+```
