@@ -2378,7 +2378,7 @@ Response:
 ** Example Request ** :  http://3.138.113.101:8080/admin/vendor/changeStatus/600db67dc0283100194f7ed8
 **Body Parameter**: Status can be "verified", "not-verified", "banned"
 ```
-{"status" : "not-verified"}
+{"status" : "verified"}
 ```
 
 **Response:**
@@ -2387,6 +2387,30 @@ Response:
     "status": {
         "code": 200,
         "message": "The vendor status is changed"
+    }
+}
+```
+
+
+
+### Admin : Customer Change Status
+
+**Endpoint:** `/admin/customer/changeStatus` \
+**Method:** `POST` \
+**Authorization:** None \
+**Parameters:** /600db67dc0283100194f7ed8 \
+** Example Request ** :  http://3.138.113.101:8080/admin/customer/changeStatus/600db67dc0283100194f7ed8
+**Body Parameter** : Status can be "verified", "not-verified", "banned"
+```
+{"status" : "banned"}  
+```
+
+**Response:**
+```
+{
+    "status": {
+        "code": 200,
+        "message": "The customer status is changed"
     }
 }
 ```
