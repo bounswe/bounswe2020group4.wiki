@@ -789,17 +789,50 @@ Get the orders of a vendor, or customer.
 
 Update the status of the given order.
 
+Available Status for client to use:
+* For vendor:
+* * Approved(automatically approved in 5 days)
+* * Shipped(automatically shipped in 1 day)
+* * Cancelled(if not shipped)
+* For customer:
+* * Approved(automatically approved in 5 days)
+* * Returned(if the product is delivered)
+* * Cancelled(if not shipped)
+* For both(experimental):
+* * Allows any other string, but not sure about its use case.
+
 **Endpoint:** `/order` \
 **Method:** `PATCH` \
 **Authorization:** None \
 **Parameters(Query):** userType=customer&userId=721837123&status=Approved&orderId=6as7dasdh
 
-**Response:** `{ "status": { "code": 200, "message": "OK" } }`
+**Response:** `{ "status": { "code": 200, "message": "Order status is successfully changed." } }`
+
+## Update OrderProduct Status
+
+Update the status of the given product in an order.
+
+Available Status for client to use:
+* For vendor:
+* * Approved(automatically approved in 5 days)
+* * Shipped(automatically shipped in 1 day)
+* * Cancelled(if not shipped)
+* For customer:
+* * Approved(automatically approved in 5 days)
+* * Returned(if the product is delivered)
+* * Cancelled(if not shipped)
+* For both(experimental):
+* * Allows any other string, but not sure about its use case.
+
+**Endpoint:** `/order` \
+**Method:** `PATCH` \
+**Authorization:** None \
+**Parameters(Query):** userType=customer&userId=721837123&status=Approved&orderId=6as7dasdh&productId=6gashgdash26178867
 
 
 ## Filter Data
 
-Update the status of the given order.
+Filters the data according to given criterias.
 
 **Endpoint:** `/products` \
 **Method:** `GET` \
