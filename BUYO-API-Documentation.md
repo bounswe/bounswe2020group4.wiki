@@ -636,6 +636,17 @@ Gets a customer user's information.
 
 **Response:** `{"status": {"code": 200,  "message": "OK"},  "data": {"result": {"address": [],"email": "customer@mail.com", "id": 1024,  "password" = "1234", "gender" = "male"}}}`
 
+### Get Vendor List
+
+Gets a vendor user's information.
+
+**Endpoint:** `/vendor/vendorlist` \
+**Method:** `GET` \
+**Authorization:** None \
+**Warning:** This endpoint added for development purposes. It makes easy to check vendorId.  If you want to create a featureby using vendor list please communicate with backend team \
+**Response:** `{"status":{"code":200,"message":"OK"},"data":{"result":[{"_id":"600d56a63bf84a001266eda4","name":"JohnsShop","email":"john@gmail.com","longitude":"41.0082° N","address":"Rumelihisari mah. Cami sk. No:123/32","latitude":"28.9784° E","rating":4.23,"website":"www.johns.com"},{"_id":"600d56a63bf84a001266eda5","name":"Ahmet","email":"ahmet@gmail.com","longitude":"41.1082° N","address":"Rumelihisari mah. 6. sk. No:123/32","latitude":"28.9284° E","rating":3.22,"website":"www.ahmets.com"},{"_id":"600d56a63bf84a001266eda6","name":"AyseTeyze","email":"ayse.teyze@gmail.com","address":"Rumelihisari mah. 11. sk. No:123/32","longitude":"41.3082° N","latitude":"28.9484° E","rating":3.21,"website":"www.ayseteyzeshop.com"},{"_id":"600d56a63bf84a001266eda7","name":"Pablos","email":"pablos@gmail.com","longitude":"41.6082° N","address":"Rumelihisari mah. 14. sk. No:123/32","latitude":"28.9184° E","rating":2.43,"website":"www.pablos.com"}]}}`
+
+
 ### Get Vendor User Information
 
 Gets a vendor user's information.
