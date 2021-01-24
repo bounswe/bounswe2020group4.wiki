@@ -19,6 +19,17 @@ Web app is available on the base URL, you can query the app with any request too
 
 All of the endpoints returns responses in JSON format.
 
+### Google Signin
+
+Allows users to signin/signup to the platform using Google Signin.
+
+**Endpoint:** `/google-signin` \
+**Method:** `POST` \
+**Authorization:** None \
+**Parameters:** email=google_email@gmail.com&name=erdincoguz&token=HASd879ahs(RECEIVED_TOKEN_FROM_GOOGLE)
+
+**Response:** `{ "status": { "code": 200, "message": "OK" }, "data": { "userId": 10 } 
+
 ### Delete Comment
 
 Deletes a comment from a product.
