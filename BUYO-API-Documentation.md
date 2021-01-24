@@ -30,6 +30,47 @@ Deletes a comment from a product.
 
 **Response:** `{ "status": { "code": 200, "message": "OK" } }`
 
+### Report Comment
+
+Reports a comment with a message.
+
+**Endpoint:** `/report/comment` \
+**Method:** `POST` \
+**Authorization:** None \
+**Parameters:** commentId=600c42d45b75b5001906d833&message=mymessage
+
+**Response:** `{ "status": { "code": 200, "message": "OK" , "commentReportId":"5fcf71186e8db70012a8e2f3"}}`
+
+### Report Product
+
+Reports a product with a message.
+
+**Endpoint:** `/report/product` \
+**Method:** `POST` \
+**Authorization:** None \
+**Parameters:** productId=600c42d45b75b5001906d833&message=mymessage
+
+**Response:** `{ "status": { "code": 200, "message": "OK" , "productReportId":"5fcf71186e8db70012a8e2f3"}}`
+
+### Verify Account
+
+Verifies an account with given id and user type.
+**Endpoint:** `/account/verify` \
+**Method:** `GET` \
+**Authorization:** None \
+**Parameters:** userType=customer&id=5ffb0ac4d94c150012bf7d3d
+
+**Response:** `{ "status": { "code": 200, "message": "OK"}}`
+
+### Forgot Password
+
+Gets user email and send an email to that user for changing his/her password.
+**Endpoint:** `/account/forgotPassword` \
+**Method:** `POST` \
+**Authorization:** None \
+**Parameters:** email=molcaytoturker@gmail.com
+**Response:** `{ "status": { "code": 200, "message": "OK"}}`
+
 ### Add Address to Customer User
 
 Adds an address to a customer. Note: addressTitle must be unique.
