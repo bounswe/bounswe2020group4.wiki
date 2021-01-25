@@ -1755,6 +1755,85 @@ http://3.138.113.101:5003/
 ```
 
 
+
+## Vendor : WHOLE Products : It takes whole product for updating product information
+
+http://3.138.113.101:5003/
+
+**Endpoint:** `/vendor/products` \
+**Method:** `PATCH` \
+**Authorization:** None \
+**Parameters:** 600bdf7f496a03001ce0e071
+  
+** Example request: http://3.138.113.101:5003/vendor/products/600bdf7f496a03001ce0e071. (This product id might not exist in deployed one.)
+**Body Parameter:**
+
+```
+{"category":["Women Clothing","987987"],"description":"Nice orange blouse. It's a causal and comfortable product you'll use in daily life. 987987 lo lo lo ","name":"Women Orange Casual Blouse olsun 987 987 ","price":987987,"originalPrice":180.12,"imag3eUrl":"https://elasticbeanstalk-us-east-2-334058266782.s3.amazonaws.com/images/16089146596972","rating":4.86,"brand":"Coco Chanel","id":"600de877ce666a001911ea13","productInfos":[{"attributes":[{"name":"size","value":"XS"},{"name":"color","value":"Orange"}],"stockValue":987987},{"attributes":[{"name":"size","value":"S987987"},{"name":"color","value":"Orange"}],"stock4Value":987987}],"vendor":{"name":"JohnsShop","ratin4g":4.23}}
+```
+
+
+
+
+**Response:**
+
+```
+{
+    "status": {
+        "code": 200,
+        "message": "OK"
+    },
+    "data": {
+        "result": {
+            "category": [
+                "Women Clothing",
+                "987987"
+            ],
+            "description": "Nice orange blouse. It's a causal and comfortable product you'll use in daily life. 987987 lo lo lo ",
+            "name": "Women Orange Casual Blouse olsun 987 987 ",
+            "price": 987987,
+            "originalPrice": 180.12,
+            "imageUrl": "https://elasticbeanstalk-us-east-2-334058266782.s3.amazonaws.com/images/16089146596972",
+            "rating": 4.86,
+            "brand": "Coco Chanel",
+            "id": "600de877ce666a001911ea13",
+            "productInfos": [
+                {
+                    "attributes": [
+                        {
+                            "name": "size",
+                            "value": "XS"
+                        },
+                        {
+                            "name": "color",
+                            "value": "Orange"
+                        }
+                    ],
+                    "stockValue": 987987
+                },
+                {
+                    "attributes": [
+                        {
+                            "name": "size",
+                            "value": "S987987"
+                        },
+                        {
+                            "name": "color",
+                            "value": "Orange"
+                        }
+                    ],
+                    "stock4Value": 987987
+                }
+            ],
+            "vendor": {
+                "name": "JohnsShop",
+                "rating": 4.23
+            }
+        }
+    }
+}
+```
+
 ## Vendor : Add Products
 
 http://3.138.113.101:5003/
