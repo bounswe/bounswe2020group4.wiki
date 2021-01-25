@@ -729,7 +729,7 @@ Performs the sign-up event for a vendor user.
 **Endpoint:** `/signup` \
 **Method:** `POST` \
 **Authorization:** API key from .env file \
-**Parameters(Query):**userType=vendor&email=mark@zucker.org&password=1234&longitude=long&latitude=lang&website=website.com&company=company
+**Parameters(Query):**userType=vendor&email=mark@zucker.org&password=1234&longitude=long&latitude=lang&website=website.com&company=company&name=Mark Zuckerberg
 
 **Response:** `{ "status": { "code": 200, "message": "OK" }, "data": { "userId": 10 } }`
 
