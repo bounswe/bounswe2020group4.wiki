@@ -1760,12 +1760,12 @@ http://3.138.113.101:5003/
 
 http://3.138.113.101:5003/
 
-**Endpoint:** `/vendor/products` \
+**Endpoint:** `/vendor/wholeproducts` \
 **Method:** `PATCH` \
 **Authorization:** None \
 **Parameters:** 600bdf7f496a03001ce0e071
   
-** Example request: http://3.138.113.101:5003/vendor/products/600bdf7f496a03001ce0e071. (This product id might not exist in deployed one.)
+** Example request: http://3.138.113.101:5003/vendor/wholeproducts/600bdf7f496a03001ce0e071. (This product id might not exist in deployed one.)
 **Body Parameter:**
 
 ```
