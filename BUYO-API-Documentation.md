@@ -2439,7 +2439,7 @@ Response:
 **Endpoint:** `/notifications` \
 **Method:** `GET` \
 **Authorization:** None \
-**Parameters:** userType=customer&id=5fe79b54500d4000191358c5
+**Parameters:** userType=customer&userId=5fe79b54500d4000191358c5
 
 **Response:**
 ```json
