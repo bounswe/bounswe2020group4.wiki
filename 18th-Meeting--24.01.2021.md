@@ -21,54 +21,66 @@
 - Preparing customer scenarios and general discussion about final milestone
 
 ## Android Scenario
-- Normal Signup
-- Email verification
-- Sign in to email and verify
-- Get back in to buyo and sign in
-- Check recommendations and click product X
-- Go through comments and see a malicous one.
-- Report the comment
-- Put product X to wishlist
-- Add another product Y to cart and proceed to checkout
+Alperen is a senior Computer Engineering student in Bogazici University. He realized he started to spend his entire life on his desk at home and decided to invest in a more comfortable desk. Then he saw an ad for Buyo and decides to try it out by downloading the application to his phone.
+
+Osman is a local furniture manufacturer. He recently decided to take his business online so the entire Turkey can reach his products. And after a research, he decided to try out Buyo.
+
+- Alperen signs up
+- He checks his email for a verification
+- He sees the email and clicks the verification link
+- Gets back in to the Buyo app and signs in with his new account
+- Check recommendations before searching for a desk, clicks product X
+- Goes through comments and sees a malicious comment
+- Reports the comment
+- Put product X to wishlist to decide later
+- He already has a model in mind so searches for Fjork'
+- Adds Fjork to cart and proceeds to checkout
 ***
 - Sign out
-- Sign in as a vendor
-- Check orders and see that Product Y has been ordered
-- Write a thank you note to the customer who ordered
-- Update the price of Product X
+- Osman signs in as vendor
+- He checks orders and see that Fjork has been ordered
+- He writes a thank you note to the customer who ordered
+- Update the price of Product X because he has a lot left in his hand
+
 ***
-- Sign out and sign back in as the first customer
-- Go to notifications tab
-- See that Product X in our wishlist has been discounted
+- Sign out and sign back in as Alperen
+- Alperen goes to notifications tab
+- Sees that Product X in our wishlist has been discounted
 - Dont like the discount
 - Go to messages, see that you have already received a message from that vendor and write back a mean one
-- Someone else writes back to the customer to show the realtime messaging (Korona bizi de vurdu bize gelişi bu kadar)
 
 ## Web Scenario
-- Sign in as vendor
-- Delete an old product
-- Add a new product
-- Check total earnings
-- Update stock
-- Cancel an order
+Burak is a senior Computer Engineering student who hasn't slept for 2 nights trying to prepare for a presentation and is feeling a bit grumpy because of that. His phone broke during finals and has ordered another one.
+
+Veli is the owner of a phone dealership on the verge of bankruptcy and shifted his business to Buyo as a last hope.
+
+- Veli signs in as vendor
+- He deletes an old model phone
+- He adds a new phone product
+- Check total earnings to see if he is still almost bankrupt
+- He updates the stock of a product since somebody stole some phones last night
+- He cancels an order because he realized the orders description was wrong
 - Notify the customer why we are cancelling his order
 ***
-- Switch to customer
-- Sign in with google
-- Check notifications
-- Go to messages
-- Ask vendor somwthing that is written about the description 
-- Then get mad and report the product for misleading description
+- Switch to Burak
+- He signs in with Google
+- Checks notifications
+- See that his order is cancelled and goes to messages to see why
+- Messages vendor, 'how can you do this, it was my finals week'
+- Someone else answers as osman to show realtime messaging: 'We are sorry about the inconvenience'
+- Then Burak gets mad and reports the product for misleading description
 ***
 - Switch to admin
 - Check reported comments
+- See the comment reported by Alperen
+- Ban the customer
 - Check reported products
-- See the report 
-- Realize that the customer is right and ban the vendor
+- See the product reported by Burak
+- Realize that the customer is right but only remove the product since it was just a mistake
 ***
-- Switch to vendor
-- Try to sign in but can’t because banned
-- See the message 
+- Switch to Alperen
+- Alperen tries to sign in but can’t because he's banned
+- Sees the message 
 - That's it
 
 ***
