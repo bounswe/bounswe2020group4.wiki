@@ -1937,7 +1937,7 @@ http://3.138.113.101:5003/
 ```
 
 
-## Vendor : Add Products
+## Vendor : Delete Products
 
 http://3.138.113.101:5003/
 
