@@ -2449,6 +2449,7 @@ Response:
         "message": "OK"
     },
     "data": {
+  "notifications" : {
   "@context": "https://www.w3.org/ns/activitystreams",
   "summary": "BUYO Notifications",
   "type": "Collection",
@@ -2477,9 +2478,10 @@ Response:
     		"id": "<customer_id>"
   		},
       "target": "<order_id>",
+      }
+     ]
     }
-  ]
-}
+  }
 }
 ```
 
