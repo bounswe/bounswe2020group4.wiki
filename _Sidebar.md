@@ -75,6 +75,7 @@
 * [15<sup>th</sup> Meeting - 05.01.2021](https://github.com/bounswe/bounswe2020group4/wiki/15th-Meeting---05.01.2021)
 * [16<sup>th</sup> Meeting - 12.01.2021](https://github.com/bounswe/bounswe2020group4/wiki/16th-Meeting---12.01.2021)
 * [17<sup>th</sup> Meeting - 19.01.2021](https://github.com/bounswe/bounswe2020group4/wiki/17th-Meeting---19.01.2021)
+* [18<sup>th</sup> Meeting - 24.01.2021](https://github.com/bounswe/bounswe2020group4/wiki/18th-Meeting--24.01.2021)
 
 
 <ins>Backend Meetings</ins>
