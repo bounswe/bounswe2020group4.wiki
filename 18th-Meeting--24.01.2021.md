@@ -52,20 +52,20 @@
 - Update stock
 - Cancel an order
 - Notify the customer why we are cancelling his order
-
+***
 - Switch to customer
 - Sign in with google
 - Check notifications
 - Go to messages
 - Ask vendor somwthing that is written about the description 
 - Then get mad and report the product for misleading description
-
+***
 - Switch to admin
 - Check reported comments
 - Check reported products
 - See the report 
 - Realize that the customer is right and ban the vendor
-
+***
 - Switch to vendor
 - Try to sign in but can’t because banned
 - See the message 
