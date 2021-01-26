@@ -73,13 +73,13 @@ Orhan is the owner of a phone dealership on the verge of bankruptcy and shifted 
 - Switch to admin
 - Check reported comments
 - See the comment reported by Alperen
-- Ban the customer
+- Removes the comment
 - Check reported products
 - See the product reported by Burak
-- Realize that the customer is right but only remove the product since it was just a mistake
+- Realize that the customer is right and bans Orhan
 ***
-- Switch to Alperen
-- Alperen tries to sign in but can’t because he's banned
+- Switch to Orhan
+- Orhan tries to sign in but can’t because he's banned
 - Sees the message 
 - That's it
 
