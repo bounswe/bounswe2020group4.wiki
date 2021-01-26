@@ -52,9 +52,9 @@ Osman is a local furniture manufacturer. He recently decided to take his busines
 ## Web Scenario
 Burak is a senior Computer Engineering student who hasn't slept for 2 nights trying to prepare for a presentation and is feeling a bit grumpy because of that. His phone broke during finals and has ordered another one.
 
-Veli is the owner of a phone dealership on the verge of bankruptcy and shifted his business to Buyo as a last hope.
+Orhan is the owner of a phone dealership on the verge of bankruptcy and shifted his business to Buyo as a last hope.
 
-- Veli signs in as vendor
+- Orhan signs in as vendor
 - He deletes an old model phone
 - He adds a new phone product
 - Check total earnings to see if he is still almost bankrupt
