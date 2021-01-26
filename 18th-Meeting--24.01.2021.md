@@ -58,7 +58,8 @@ Orhan is the owner of a phone dealership on the verge of bankruptcy and shifted 
 - He deletes an old model phone
 - He adds a new phone product
 - Check total earnings to see if he is still almost bankrupt
-- He updates the stock of a product since somebody stole some phones last night
+- He updates the name and stock of a product because he wants to try a marketing trick and somebody stole some phones last night
+- He sees that the orders is succesfully updated by checking the updated name
 - He cancels an order because he realized the orders description was wrong
 - Notify the customer why we are cancelling his order
 ***
@@ -67,10 +68,9 @@ Orhan is the owner of a phone dealership on the verge of bankruptcy and shifted 
 - Checks notifications
 - See that his order is cancelled and goes to messages to see why
 - Messages vendor, 'how can you do this, it was my finals week'
-- Someone else answers as osman to show realtime messaging: 'We are sorry about the inconvenience'
 - Then Burak gets mad and reports the product for misleading description
 ***
-- Switch to admin
+- Switch to admin panel
 - Check reported comments
 - See the comment reported by Alperen
 - Removes the comment
