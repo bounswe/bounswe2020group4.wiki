@@ -847,7 +847,8 @@ Get the orders of a vendor, or customer.
 **Authorization:** None \
 **Parameters(Query):** id=721837123&userType=customer
 
-**Response:** `{ "status": { "code": 200, "message": "OK" }, "data": { orders } }`
+**Response for customer:** `{ "status": { "code": 200, "message": "OK" }, "data": { orders: orders } }`
+**Response for vendor:** `{ "status": { "code": 200, "message": "OK" }, "data": { orders: orders, totalEarnings: totalEarnings } }`
 
 ## Update Order Status
 
@@ -893,6 +894,7 @@ Available Status for client to use:
 **Authorization:** None \
 **Parameters(Query):** userType=customer&userId=721837123&status=Approved&orderId=6as7dasdh&productId=6gashgdash26178867
 
+**Response:** `{ "status": { "code": 200, "message": "Product status is successfully changed." } }`
 
 ## Filter Data
 
