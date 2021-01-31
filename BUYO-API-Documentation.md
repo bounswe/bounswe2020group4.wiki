@@ -2498,6 +2498,7 @@ Response:
 **Parameters:** /600db67dc0283100194f7ed8 \
 ** Example Request ** :  http://3.138.113.101:8080/admin/vendor/changeStatus/600db67dc0283100194f7ed8
 **Body Parameter**: Status can be "verified", "not-verified", "banned"
+**Warning**: If users status is already "banned" or "verified", our function will returned  "Please check your parameters"
 ```
 {"status" : "verified"}
 ```
@@ -2522,6 +2523,8 @@ Response:
 **Parameters:** /600db67dc0283100194f7ed8 \
 ** Example Request ** :  http://3.138.113.101:8080/admin/customer/changeStatus/600db67dc0283100194f7ed8
 **Body Parameter** : Status can be "verified", "not-verified", "banned"
+**Warning**: If users status is already "banned" or "verified", our function will returned  "Please check your parameters"
+
 ```
 {"status" : "banned"}  
 ```
