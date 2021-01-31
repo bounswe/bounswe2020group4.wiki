@@ -1944,7 +1944,7 @@ http://3.138.113.101:5003/
 http://3.138.113.101:5003/
 
 **Endpoint:** `/vendor/product` \
-**Method:** `DELETE` \
+**Method:** `POST` \
 **Authorization:** None \
 **Parameters:** 600bdf7f496a03001ce0e071   (vendorId)
 **Body:**  It should be product list. You should add this exact product array to the body.
