@@ -2500,7 +2500,7 @@ Response:
 **Body Parameter**: Status can be "verified", "not-verified", "banned"
 **Warning**: If users status is already "banned" or "verified", our function will returned  "Please check your parameters"
 ```
-{"status" : "verified"}
+{"status" : "verified", "productId": "1wqeqwe"}
 ```
 
 **Response:**
@@ -2526,7 +2526,7 @@ Response:
 **Warning**: If users status is already "banned" or "verified", our function will returned  "Please check your parameters"
 
 ```
-{"status" : "banned"}  
+{"status" : "banned", "commentId" : "23werefwfwf"}  
 ```
 
 **Response:**
