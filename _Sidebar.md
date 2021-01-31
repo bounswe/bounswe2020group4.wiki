@@ -41,9 +41,15 @@
 * [Katariina Korolainen](https://github.com/bounswe/bounswe2020group4/wiki/Katariina-Korolainen)
 ***
 
+### :scroll: Manuals
+* [User Manual](https://github.com/bounswe/bounswe2020group4/blob/master/manuals/BUYO%20User%20Manual.pdf)
+* [System Manual](https://github.com/bounswe/bounswe2020group4/blob/master/manuals/BUYO%20System%20Manual.pdf)
+***
+
 ### :scroll: Milestone Reports
-* [Milestone Report 1 - 29/11/2020](https://github.com/bounswe/bounswe2020group4/blob/master/CMPE451%20-%20Milestone%20Report%201.pdf)
-* [Milestone Report 2 - 05/01/2021](https://github.com/bounswe/bounswe2020group4/blob/master/Milestone%20Report-2.pdf)
+* [Milestone Report 1 - 29/11/2020](https://github.com/bounswe/bounswe2020group4/blob/master/milestone_reports/CMPE451%20-%20Milestone%20Report%201.pdf)
+* [Milestone Report 2 - 05/01/2021](https://github.com/bounswe/bounswe2020group4/blob/master/milestone_reports/Milestone%20Report-2.pdf)
+* [Final Milestone Report - 31/01/2021](https://github.com/bounswe/bounswe2020group4/blob/master/milestone_reports/CMPE451%20Final%20Milestone%20Report%20Group%204.pdf)
 
 ***
 ### :microscope: Research
